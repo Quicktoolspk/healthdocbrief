@@ -23,8 +23,61 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type": "Organization","@id": "https://healthdocbrief.com/#organization","name": "HealthDocBrief","url": "https://healthdocbrief.com/","logo": "https://healthdocbrief.com/assets/images/logo/healthdocbrief-horizontal.png","email": "contact.healthdocbrief@gmail.com"},
-    {"@type": "WebSite","@id": "https://healthdocbrief.com/#website","url": "https://healthdocbrief.com/","name": "HealthDocBrief","description": "Clear, plain-language health information: conditions, symptoms, prevention, wellness and medical updates.","publisher": {"@id": "https://healthdocbrief.com/#organization"},"inLanguage": "en"}
+    {
+      "@type": "Organization",
+      "@id": "https://healthdocbrief.com/#organization",
+      "name": "HealthDocBrief",
+      "url": "https://healthdocbrief.com/",
+      "logo": "https://healthdocbrief.com/assets/images/logo/healthdocbrief-horizontal.png",
+      "email": "contact.healthdocbrief@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://healthdocbrief.com/#website",
+      "url": "https://healthdocbrief.com/",
+      "name": "HealthDocBrief",
+      "description": "Clear, plain-language health information: conditions, symptoms, prevention, wellness and medical updates.",
+      "publisher": {"@id": "https://healthdocbrief.com/#organization"},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://healthdocbrief.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is HealthDocBrief?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HealthDocBrief is an educational health publication providing short, plain-language guides on medical conditions, everyday symptoms, preventive health screenings, and wellness habits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are HealthDocBrief articles researched?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every brief is written using information from recognized public health organizations, peer-reviewed studies, and established clinical resources, with clear explanations of what is known and when to seek professional medical care."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use HealthDocBrief articles for medical diagnosis or treatment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All content on HealthDocBrief is strictly for informational and educational purposes and does not replace personalized advice, diagnosis, or treatment from a licensed doctor or healthcare provider."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does HealthDocBrief accept guest posts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Health writers, clinicians, and subject-matter experts can submit original, evidence-based article pitches by reviewing our Guest Post Guidelines."
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
@@ -35,7 +88,7 @@
   <div class="wrap header-inner">
     <a class="brand" href="./" aria-label="HealthDocBrief home"><img src="assets/images/logo/healthdocbrief-horizontal.png" alt="HealthDocBrief" width="208" height="40"></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="" aria-current="page">Home</a></li><li><a href="briefs/">Briefs</a></li><li><a href="about/">About</a></li><li><a href="guest-post-guidelines/">Guest Posts</a></li><li><a href="contact/">Contact</a></li></ul></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="./" aria-current="page">Home</a></li><li><a href="briefs/">Briefs</a></li><li><a href="about/">About</a></li><li><a href="guest-post-guidelines/">Guest Posts</a></li><li><a href="contact/">Contact</a></li></ul></nav>
   </div>
 </header>
 <main id="main">
@@ -60,63 +113,55 @@
 
   <section id="topics" aria-labelledby="topics-title"><div class="wrap">
     <div class="section-head"><h2 id="topics-title">Explore by category</h2><p>Start with the area that matters to you. Each section collects briefs written in the same clear, careful style.</p></div>
-    <div class="cat-grid"><a class="cat-card" href="conditions/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-9.2-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.2 6C19 16.6 12 21 12 21z"/></svg></span><h3>Conditions</h3><p>Overviews of common health conditions: what they are, who they affect and how they are typically managed.</p><span class="more">Explore &rarr;</span></a><a class="cat-card" href="symptoms-guides/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/></svg></span><h3>Symptoms &amp; Guides</h3><p>What common symptoms may mean, and practical guidance on when it is time to see a doctor.</p><span class="more">Explore &rarr;</span></a><a class="cat-card" href="prevention/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Prevention</h3><p>Screenings, vaccines and everyday habits that help lower your risk.</p><span class="more">Explore &rarr;</span></a><a class="cat-card" href="wellness/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-3-7-6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4-3 7-7 10z"/><path d="M12 8v6M9 11h6"/></svg></span><h3>Wellness</h3><p>Sleep, nutrition, movement and mental wellbeing, with realistic, practical tips.</p><span class="more">Explore &rarr;</span></a><a class="cat-card" href="medical-updates/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><h3>Medical Updates</h3><p>Short, readable summaries of notable medical news, guidelines and research.</p><span class="more">Explore &rarr;</span></a></div>
+    <div class="cat-grid"><a class="cat-card" href="conditions/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-9.2-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.2 6C19 16.6 12 21 12 21z"/></svg></span><h3>Conditions</h3><p>Overviews of common health conditions: what they are, who they affect and how they are typically managed.</p><span class="more">Explore →</span></a><a class="cat-card" href="symptoms-guides/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/></svg></span><h3>Symptoms & Guides</h3><p>What common symptoms may mean, and practical guidance on when it is time to see a doctor.</p><span class="more">Explore →</span></a><a class="cat-card" href="prevention/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Prevention</h3><p>Screenings, vaccines and everyday habits that help lower your risk.</p><span class="more">Explore →</span></a><a class="cat-card" href="wellness/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-3-7-6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4-3 7-7 10z"/><path d="M12 8v6M9 11h6"/></svg></span><h3>Wellness</h3><p>Sleep, nutrition, movement and mental wellbeing, with realistic, practical tips.</p><span class="more">Explore →</span></a><a class="cat-card" href="medical-updates/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><h3>Medical Updates</h3><p>Short, readable summaries of notable medical news, guidelines and research.</p><span class="more">Explore →</span></a></div>
   </div></section>
 
-  
-<section aria-labelledby="latest-title" class="alt">
-  <div class="wrap">
+        <section aria-labelledby="latest-title" class="alt">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="latest-title">Latest & featured briefs</h2>
+            <p>Start reading our plain-language guides on everyday health conditions, symptoms, and preventive care.</p>
+          </div>
 
-    <div class="section-head">
-      <h2 id="latest-title">Latest &amp; featured briefs</h2>
-      <p>Our first articles are on the way. Here is a preview of what is coming.</p>
-    </div>
+          <div class="post-grid">
+            <a href="briefs/understanding-high-blood-pressure.html" class="post">
+              <div class="post-thumb">
+                <img class="post-image" src="assets/images/blog/01.webp" alt="Understanding high blood pressure" width="640" height="400" loading="lazy">
+              </div>
+              <div class="post-body">
+                <span class="tag">Conditions</span>
+                <h3>Understanding high blood pressure</h3>
+                <p>What the numbers mean, common risk factors and how it is usually monitored.</p>
+                <span class="more">Read brief →</span>
+              </div>
+            </a>
 
-    <div class="post-grid">
+            <a href="briefs/headaches-common-types-when-to-seek-help.html" class="post">
+              <div class="post-thumb">
+                <img class="post-image" src="assets/images/blog/02.webp" alt="Headaches: common types and when to seek help" width="640" height="400" loading="lazy">
+              </div>
+              <div class="post-body">
+                <span class="tag">Symptoms & Guides</span>
+                <h3>Headaches: common types and when to seek help</h3>
+                <p>A simple guide to the usual causes and the warning signs worth acting on.</p>
+                <span class="more">Read brief →</span>
+              </div>
+            </a>
 
-      <a href="briefs/understanding-high-blood-pressure.html" class="post">
-        <div class="post-thumb">
-          <img class="post-image" src="assets/images/blog/01.webp"
-               alt="Understanding high blood pressure">
+            <a href="briefs/routine-health-screenings-by-age.html" class="post">
+              <div class="post-thumb">
+                <img class="post-image" src="assets/images/blog/03.webp" alt="Routine health screenings by age" width="640" height="400" loading="lazy">
+              </div>
+              <div class="post-body">
+                <span class="tag">Prevention</span>
+                <h3>Routine health screenings by age: a plain-language overview</h3>
+                <p>Which checks are commonly recommended and why they matter.</p>
+                <span class="more">Read brief →</span>
+              </div>
+            </a>
+          </div>
         </div>
-        <div class="post-body">
-          <span class="tag">Conditions</span>
-          <h3>Understanding high blood pressure</h3>
-          <p>What the numbers mean, common risk factors and how it is usually monitored.</p>
-          <span class="more">Read brief &rarr;</span>
-        </div>
-      </a>
-
-      <a href="briefs/headaches-common-types-when-to-seek-help.html" class="post">
-        <div class="post-thumb">
-          <img class="post-image" src="assets/images/blog/02.webp"
-               alt="Headaches: common types and when to seek help">
-        </div>
-        <div class="post-body">
-          <span class="tag">Symptoms &amp; Guides</span>
-          <h3>Headaches: common types and when to seek help</h3>
-          <p>A simple guide to the usual causes and the warning signs worth acting on.</p>
-          <span class="more">Read brief &rarr;</span>
-        </div>
-      </a>
-
-      <a href="briefs/routine-health-screenings-by-age.html" class="post">
-        <div class="post-thumb">
-          <img class="post-image" src="assets/images/blog/03.webp"
-               alt="Routine health screenings by age">
-        </div>
-        <div class="post-body">
-          <span class="tag">Prevention</span>
-          <h3>Routine health screenings by age: a plain-language overview</h3>
-          <p>Which checks are commonly recommended and why they matter.</p>
-          <span class="more">Read brief &rarr;</span>
-        </div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
+      </section>
 
   <section aria-labelledby="std-title"><div class="wrap">
     <div class="section-head"><h2 id="std-title">How we write</h2><p>Health content deserves care. These are the principles every HealthDocBrief article is written to follow.</p></div>
@@ -126,10 +171,66 @@
       <div class="std"><div class="num">03</div><h3>Honest about limits</h3><p>We explain what is known, what is uncertain, and when you should speak to a qualified healthcare professional.</p></div>
       <div class="std"><div class="num">04</div><h3>Education, not diagnosis</h3><p>Our briefs help you understand a topic. They do not replace personal medical advice, diagnosis or treatment.</p></div>
     </div>
-    <p style="margin-top:24px"><a href="about/">Read about our editorial approach &rarr;</a></p>
+    <p style="margin-top:24px"><a href="about/">Read about our editorial approach →</a></p>
   </div></section>
 
-  <section class="alt" aria-labelledby="guest-title"><div class="wrap">
+  <section class="alt" aria-labelledby="popular-topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="popular-topics-title">Popular health topics & quick guides</h2>
+        <p>Jump straight into common health questions, preventive checks, and everyday symptom guides.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <a class="btn btn-ghost" href="briefs/understanding-high-blood-pressure.html">High Blood Pressure (Hypertension)</a>
+        <a class="btn btn-ghost" href="briefs/headaches-common-types-when-to-seek-help.html">Headaches & Migraines</a>
+        <a class="btn btn-ghost" href="briefs/routine-health-screenings-by-age.html">Routine Screenings by Age</a>
+        <a class="btn btn-ghost" href="conditions/">Heart & Metabolic Conditions</a>
+        <a class="btn btn-ghost" href="prevention/">Preventive Care & Vaccines</a>
+        <a class="btn btn-ghost" href="wellness/">Sleep, Nutrition & Recovery</a>
+        <a class="btn btn-ghost" href="symptoms-guides/">When to See a Doctor</a>
+        <a class="btn btn-ghost" href="medical-updates/">Clinical & Research Updates</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="why-briefs-title">
+    <div class="wrap" style="max-width:780px;">
+      <div class="section-head">
+        <h2 id="why-briefs-title">Reliable medical information without the overwhelm</h2>
+      </div>
+      <p style="margin-bottom:16px;">Searching for health answers online often leads to confusing medical terminology, sensational headlines, or conflicting advice. <strong>HealthDocBrief</strong> bridges that gap by translating established clinical guidelines and public health research into concise, structured health briefs you can read in just a few minutes.</p>
+      <p>Whether you are trying to understand blood pressure readings, recognize warning signs behind common symptoms, or plan routine preventive checkups with your physician, every guide is organized for clarity, accuracy, and everyday usefulness.</p>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="faq-title">
+    <div class="wrap" style="max-width:780px;">
+      <div class="section-head">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <p>Quick answers about how HealthDocBrief works, our editorial standards, and contributor guidelines.</p>
+      </div>
+      <div style="display:grid;gap:16px;">
+        <details style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px 20px;" open>
+          <summary style="font-weight:700;color:#0F172A;cursor:pointer;">What is HealthDocBrief?</summary>
+          <p style="margin-top:10px;color:#334155;">HealthDocBrief is an educational health publication providing short, plain-language guides on medical conditions, everyday symptoms, preventive health screenings, and wellness habits.</p>
+        </details>
+        <details style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px 20px;">
+          <summary style="font-weight:700;color:#0F172A;cursor:pointer;">How are HealthDocBrief articles researched?</summary>
+          <p style="margin-top:10px;color:#334155;">Every brief is written using information from recognized public health organizations, peer-reviewed studies, and established clinical resources, with clear explanations of what is known and when to seek professional medical care.</p>
+        </details>
+        <details style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px 20px;">
+          <summary style="font-weight:700;color:#0F172A;cursor:pointer;">Can I use HealthDocBrief articles for medical diagnosis or treatment?</summary>
+          <p style="margin-top:10px;color:#334155;">No. All content on HealthDocBrief is strictly for informational and educational purposes and does not replace personalized advice, diagnosis, or treatment from a licensed doctor or healthcare provider.</p>
+        </details>
+        <details style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px 20px;">
+          <summary style="font-weight:700;color:#0F172A;cursor:pointer;">Does HealthDocBrief accept guest posts?</summary>
+          <p style="margin-top:10px;color:#334155;">Yes. Health writers, clinicians, and subject-matter experts can submit original, evidence-based article pitches by reviewing our <a href="guest-post-guidelines/">Guest Post Guidelines</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="guest-title"><div class="wrap">
     <div class="cta-band">
       <div><h2 id="guest-title">Write for HealthDocBrief</h2><p>Are you a health writer, clinician or subject-matter expert? We welcome well-researched, original guest contributions that help readers understand their health.</p></div>
       <a class="btn btn-primary" href="guest-post-guidelines/">Read the guidelines</a>
@@ -138,7 +239,7 @@
 
   <section style="padding-top:48px;padding-bottom:56px"><div class="wrap"><div class="disclaimer block" role="note" aria-label="Medical disclaimer">
   <div class="d-title"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>Medical disclaimer</div>
-  <p>The information on HealthDocBrief is provided for general informational and educational purposes only. It is not medical advice, diagnosis or treatment, and it does not create a doctor&ndash;patient relationship. Always talk to a qualified healthcare professional about your own situation. If you think you may have a medical emergency, call your local emergency number immediately (911 in the US, 999 in the UK). <a href="medical-disclaimer/">Read the full medical disclaimer</a>.</p>
+  <p>The information on HealthDocBrief is provided for general informational and educational purposes only. It is not medical advice, diagnosis or treatment, and it does not create a doctor–patient relationship. Always talk to a qualified healthcare professional about your own situation. If you think you may have a medical emergency, call your local emergency number immediately (911 in the US, 999 in the UK). <a href="medical-disclaimer/">Read the full medical disclaimer</a>.</p>
 </div></div></section>
 </main>
 <footer class="site-footer">
@@ -148,7 +249,7 @@
         <img src="assets/images/logo/healthdocbrief-horizontal-light.png" alt="HealthDocBrief" width="198" height="38">
         <p>HealthDocBrief explains health topics in clear, plain language. Our content is for education only and never replaces advice from a qualified healthcare professional.</p>
       </div>
-      <div><h4>Categories</h4><ul><li><a href="conditions/">Conditions</a></li><li><a href="symptoms-guides/">Symptoms &amp; Guides</a></li><li><a href="prevention/">Prevention</a></li><li><a href="wellness/">Wellness</a></li><li><a href="medical-updates/">Medical Updates</a></li></ul></div>
+      <div><h4>Categories</h4><ul><li><a href="conditions/">Conditions</a></li><li><a href="symptoms-guides/">Symptoms & Guides</a></li><li><a href="prevention/">Prevention</a></li><li><a href="wellness/">Wellness</a></li><li><a href="medical-updates/">Medical Updates</a></li></ul></div>
       <div><h4>Company</h4><ul>
         <li><a href="about/">About Us</a></li>
         <li><a href="editorial-policy/">Editorial Policy</a></li>
@@ -159,7 +260,7 @@
         <li><a href="medical-disclaimer/">Medical Disclaimer</a></li></ul></div>
     </div>
     <div class="footer-base">
-      <span>&copy; <span id="year">2026</span> HealthDocBrief. All rights reserved.</span>
+      <span>© <span id="year">2026</span> HealthDocBrief. All rights reserved.</span>
       <span><a href="mailto:contact.healthdocbrief@gmail.com">contact.healthdocbrief@gmail.com</a></span>
     </div>
   </div>

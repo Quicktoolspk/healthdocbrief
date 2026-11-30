@@ -322,6 +322,114 @@
   .type-card { transition: none; }
   .type-card:hover { transform: none; }
 }
+
+/* Match the editorial layout used by the routine-screenings brief. */
+.article-shell { max-width: 840px; }
+.article-hero { padding-block: 56px 52px; }
+.article-hero .breadcrumb { margin-bottom: 16px; }
+.article-title {
+  font-size: clamp(28px, 4.2vw, 44px);
+  line-height: 1.12;
+  margin: 10px 0 16px;
+}
+.article-title .hdb-accent {
+  background: linear-gradient(90deg, #0ea5e9, #2563eb);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.article-lead { margin-bottom: 22px; }
+.article-actions { gap: 10px; }
+.article-actions .btn {
+  padding: 8px 14px;
+  border: 1px solid rgba(15, 23, 42, .12);
+  border-radius: 10px;
+  background: #fff;
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 600;
+  transition: border-color .2s ease, color .2s ease, transform .2s ease;
+}
+.article-actions .btn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+  transform: translateY(-1px);
+}
+.quick-summary { padding-block: 32px; }
+.quick-summary .hero-card { border-radius: 16px; }
+.quick-summary h2 { font-size: 20px; letter-spacing: 0; text-transform: none; }
+.hdb-layout { display: grid; gap: 36px; grid-template-columns: minmax(0, 1fr); }
+.article-toc {
+  display: none;
+  position: sticky;
+  top: 90px;
+  align-self: start;
+  padding-left: 16px;
+  border-left: 3px solid rgba(15, 23, 42, .1);
+  font-size: 14px;
+}
+.article-toc strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #64748b;
+  font-size: 13px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.article-toc a {
+  display: block;
+  padding: 6px 0;
+  color: #334155;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: color .2s ease, transform .2s ease;
+}
+.article-toc a:hover { color: #2563eb; transform: translateX(3px); }
+.article-body { max-width: none; margin-inline: auto; padding-block: 52px 64px; }
+.article-body h2 { margin: 0 0 18px; }
+.article-body h2:not(:first-child) { margin-top: 40px; }
+.article-body h2:first-child { margin-bottom: 18px; }
+.type-card { border-radius: 16px; }
+.article-body .ease-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+.article-body .ease-list li {
+  padding: 14px 16px 14px 40px;
+  border: 1px solid rgba(15, 23, 42, .09);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+}
+.article-body .ease-list li::before {
+  left: 17px;
+  top: 1.25em;
+  width: 8px;
+  height: 8px;
+}
+.red-flag { border-radius: 16px; }
+.continue-section { padding-block: 56px; }
+.article-disclaimer { padding-block: 48px 56px; }
+
+@media (min-width: 1024px) {
+  .hdb-layout { grid-template-columns: minmax(0, 1fr) 210px; align-items: start; }
+  .article-toc { display: block; }
+}
+@media (max-width: 820px) {
+  .article-hero { padding-block: 40px 36px; }
+  .quick-summary { padding-block: 24px; }
+  .article-body { padding-block: 40px 48px; }
+}
+@media (max-width: 560px) {
+  .article-hero { padding-block: 32px 30px; }
+  .article-hero .breadcrumb { margin-bottom: 12px; }
+  .article-actions .btn { flex: 1 1 100%; justify-content: center; }
+  .article-body { padding-block: 36px 44px; }
+  .article-body h2:not(:first-child) { margin-top: 32px; }
+  .type-grid { grid-template-columns: 1fr; gap: 10px; }
+  .type-card { padding: 16px 15px; }
+}
 </style>
 </head>
 <body>
@@ -347,11 +455,12 @@
         <a href="../symptoms-guides/">Symptoms &amp; Guides</a>
       </nav>
       <span class="eyebrow">Symptoms &amp; Guides</span>
-      <h1 id="article-title" class="article-title">Headaches: Common Types and When to Seek Medical Help</h1>
+      <h1 id="article-title" class="article-title">Headaches: Common Types and <span class="hdb-accent">When to Seek Medical Help</span></h1>
       <p class="article-lead">Most headaches are temporary and linked to everyday factors like stress, dehydration, or eye strain. Knowing the common headache patterns—and recognizing red-flag symptoms—helps you manage mild pain safely and know when to consult a doctor.</p>
-      <div class="article-actions">
-        <a class="btn btn-primary" href="#quick-facts">Quick facts</a>
-        <a class="btn btn-ghost" href="#red-flags">When to seek help</a>
+      <div class="article-actions" aria-label="Jump to section">
+        <a class="btn" href="#body-title">Types of headaches</a>
+        <a class="btn" href="#ease">Ease mild pain</a>
+        <a class="btn" href="#red-flags">Red flags</a>
       </div>
     </div>
   </section>
@@ -373,6 +482,8 @@
   <!-- ===== Article Body ===== -->
   <article class="article-body" aria-labelledby="body-title">
     <div class="wrap article-shell">
+      <div class="hdb-layout">
+        <div>
 
       <h2 id="body-title">Common Types of Headaches</h2>
 
@@ -399,9 +510,9 @@
         </div>
       </div>
 
-      <h2>Practical Ways to Ease Mild Headaches</h2>
+      <h2 id="ease">Practical Ways to Ease Mild Headaches</h2>
       <p>For occasional, mild headaches without warning signs:</p>
-      <ul>
+      <ul class="ease-list">
         <li>Drink water steadily if you may be dehydrated</li>
         <li>Rest in a quiet, dimly lit room</li>
         <li>Apply a cool or warm compress to your forehead or neck</li>
@@ -426,6 +537,14 @@
 
       <p style="margin-top:18px;font-size:14.5px;color:var(--muted, #5B6577)">This guide is educational and cannot confirm a diagnosis. If you are worried about a symptom, contact a qualified healthcare professional.</p>
 
+        </div>
+        <aside class="article-toc" aria-label="On this page">
+          <strong>On this page</strong>
+          <a href="#body-title">Common types</a>
+          <a href="#ease">Ease mild pain</a>
+          <a href="#red-flags">Red flags</a>
+        </aside>
+      </div>
     </div>
   </article>
 
