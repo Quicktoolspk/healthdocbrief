@@ -30,7 +30,7 @@
       var f = new FormData(form);
       var subject = '[' + f.get('topic') + '] ' + (f.get('subject') || 'Message from HealthDocBrief website');
       var body = 'Name: ' + f.get('name') + '\nEmail: ' + f.get('email') + '\n\n' + f.get('message');
-      window.location.href = 'mailto:contact@healthdocbrief.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      window.location.href = 'mailto:contact.healthdocbrief@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   }
 
