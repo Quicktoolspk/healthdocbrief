@@ -23,6 +23,22 @@
   }
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
+  var topicSearch = document.getElementById('topic-search');
+  var topicGrid = document.getElementById('topic-grid');
+  var topicEmpty = document.getElementById('topic-empty');
+  if (topicSearch && topicGrid && topicEmpty) {
+    var topicCards = topicGrid.querySelectorAll('.topic-card');
+    topicSearch.addEventListener('input', function () {
+      var query = topicSearch.value.trim().toLowerCase();
+      var visibleCount = 0;
+      topicCards.forEach(function (card) {
+        var matches = card.textContent.toLowerCase().indexOf(query) !== -1;
+        card.hidden = !matches;
+        if (matches) visibleCount++;
+      });
+      topicEmpty.hidden = visibleCount > 0;
+    });
+  }
   var form = document.getElementById('contact-form');
   if (form) {
     form.addEventListener('submit', function (e) {
