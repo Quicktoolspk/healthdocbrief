@@ -65,7 +65,7 @@
   .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
   .reveal.is-visible{opacity:1;transform:none}
   .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
-  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hdb-progress{transition:none}.hdb-red .pulse::after{animation:none}}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hdb-progress{transition:none}}
   /* Hero headline gradient accent */
   .hdb-hero h1 span.hdb-accent{background:linear-gradient(90deg,#0ea5e9,#2563eb);-webkit-background-clip:text;background-clip:text;color:transparent}
   /* Pill chips */
@@ -73,26 +73,24 @@
   .hdb-chip{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(15,23,42,.06);color:#0F172A;text-decoration:none;transition:transform .2s ease,background .2s ease}
   .hdb-chip:hover{transform:translateY(-2px);background:rgba(37,99,235,.12)}
   /* Headache type cards */
-  .hdb-type-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:22px 0 8px}
+  .hdb-type-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:20px 0 18px}
   .hdb-type{position:relative;padding:22px 20px;border-radius:16px;background:#fff;border:1px solid rgba(15,23,42,.08);box-shadow:0 1px 2px rgba(15,23,42,.04);transition:transform .25s ease,box-shadow .25s ease;overflow:hidden}
   .hdb-type::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,#0ea5e9,#2563eb);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
   .hdb-type:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,23,42,.10)}
   .hdb-type:hover::before{transform:scaleX(1)}
-  .hdb-type h3{margin:0 0 8px;font-size:18px;display:flex;align-items:center;gap:10px}
+  .hdb-type h3{margin:0 0 12px;font-size:18px;line-height:1.35;display:flex;align-items:flex-start;gap:10px}
   .hdb-type .hdb-ico{width:34px;height:34px;flex:0 0 34px;border-radius:10px;display:grid;place-items:center;background:rgba(37,99,235,.10);color:#2563eb}
   .hdb-type .hdb-ico svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .hdb-type h3 .hdb-ico{margin-top:1px}
   .hdb-type p{margin:0;font-size:15px;line-height:1.6;color:#334155}
   /* Ease steps */
-  .hdb-steps{display:grid;gap:12px;margin:18px 0 8px}
+  .hdb-steps{display:grid;gap:12px;margin:16px 0 0}
   .hdb-step{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:rgba(14,165,233,.06);border:1px solid rgba(14,165,233,.15);transition:transform .2s ease}
   .hdb-step:hover{transform:translateX(4px)}
   .hdb-step .n{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#0ea5e9;color:#fff;font-weight:700;font-size:14px}
   .hdb-step p{margin:0;font-size:15px;line-height:1.55;color:#0F172A}
   /* Red flag alert */
-  .hdb-red{margin:26px 0 8px;padding:22px 22px 18px;border-radius:16px;background:linear-gradient(180deg,#fff5f5,#fff);border:1px solid #fecaca;box-shadow:0 10px 30px rgba(220,38,38,.08);position:relative;overflow:hidden}
-  .hdb-red .pulse{position:absolute;top:18px;right:18px;width:10px;height:10px;border-radius:50%;background:#dc2626}
-  .hdb-red .pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:#dc2626;animation:hdbPulse 1.8s ease-out infinite}
-  @keyframes hdbPulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+  .hdb-red{margin:20px 0 0;padding:22px 22px 18px;border-radius:16px;background:linear-gradient(180deg,#fff5f5,#fff);border:1px solid #fecaca;box-shadow:0 10px 30px rgba(220,38,38,.08);position:relative;overflow:hidden}
   .hdb-red h3{margin:0 0 4px;color:#991b1b;display:flex;align-items:center;gap:10px;font-size:19px}
   .hdb-red h3 svg{width:20px;height:20px;fill:none;stroke:#dc2626;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
   .hdb-red ul{margin:12px 0 0;padding-left:0;list-style:none}
@@ -106,16 +104,18 @@
   .hdb-emergency h3{margin:0 0 8px;color:#9f1239;font-size:20px;display:flex;align-items:center;gap:8px}
   .hdb-emergency h3 svg{width:21px;height:21px;flex:0 0 21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   .hdb-emergency p{margin:0 0 10px;color:#881337}
-  .hdb-emergency ul{margin:0;padding-left:22px}
-  .hdb-emergency li{padding:4px 0;color:#881337;line-height:1.55}
+  .hdb-emergency ul{margin:0;padding:0}
+  .hdb-emergency li{padding:7px 0 7px 30px;color:#881337;line-height:1.55}
   .hdb-region{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
   .hdb-region div{padding:14px 16px;border:1px solid #fecdd3;border-radius:12px;background:#fff;color:#881337;line-height:1.55}
-  .hdb-region strong{display:block;color:#9f1239}
-  .hdb-meta{font-size:14px;color:#475569;line-height:1.7}
-  .hdb-meta p{margin:0 0 6px}
+  .hdb-region strong{display:block;margin-bottom:4px;color:#9f1239}
+  .hdb-meta{margin-bottom:24px;padding:14px 16px;border-left:3px solid #0ea5e9;border-radius:0 10px 10px 0;background:#f8fafc;font-size:14px;color:#475569;line-height:1.7}
+  .hdb-meta p{margin:0}
+  .hdb-meta p+p{margin-top:5px}
+  .hdb-meta:last-child{margin:24px 0 0}
   .hdb-references{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:18px 0}
-  .hdb-reference{padding:16px;border:1px solid #dbeafe;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(15,23,42,.04)}
-  .hdb-reference a{font-weight:700;color:#1d4ed8;text-decoration:underline;text-underline-offset:2px}
+  .hdb-reference{height:100%;padding:18px 16px;border:1px solid #dbeafe;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(15,23,42,.04)}
+  .hdb-reference a{display:block;font-weight:700;line-height:1.45;color:#1d4ed8;text-decoration:underline;text-underline-offset:2px}
   .hdb-reference p{margin:7px 0 0;font-size:14px;line-height:1.55;color:#334155}
   .hdb-section-note{font-size:14px;color:#475569}
   /* Jump links row */
@@ -152,10 +152,6 @@
   main > article h2[id="references"]{margin-top:46px}
   main > article p{margin-bottom:18px}
   main > article p:last-child{margin-bottom:0}
-  .hdb-type-grid{margin:20px 0 0}
-  .hdb-steps{margin:16px 0 0}
-  .hdb-red{margin:20px 0 0}
-
   @media(max-width:820px){
     .hdb-hero{padding:40px 0 36px}
     .hdb-hero h1{margin:8px 0 14px}
@@ -275,10 +271,10 @@
           <h2 id="triggers" class="reveal">Common Headache Triggers</h2>
           <p class="reveal">A trigger may contribute to an attack, but it does not explain every headache. Triggers vary between individuals, and noticing one does not prove it caused the pain. Commonly reported associations include:</p>
           <div class="hdb-type-grid">
-            <section class="hdb-type reveal"><h3>Daily routines</h3><p>Stress or anxiety, poor or irregular sleep, dehydration, and skipping or delaying meals may be associated with headaches.</p></section>
-            <section class="hdb-type reveal"><h3>Caffeine and hormones</h3><p>Changes in caffeine intake may trigger withdrawal headache for some people. Hormonal changes, including around menstruation, may be associated with headache or migraine in some individuals.</p></section>
-            <section class="hdb-type reveal"><h3>Screens, eyes and posture</h3><p>Long periods of screen use, eye strain, glare, sustained posture or neck tension may contribute to discomfort. Take breaks and arrange an eye check if vision problems persist.</p></section>
-            <section class="hdb-type reveal"><h3>Foods and surroundings</h3><p>Some people report links with particular foods, alcohol, bright light, strong smells, noise or weather changes. There is no single trigger list that applies to everyone.</p></section>
+            <section class="hdb-type reveal"><h3><span class="hdb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Daily routines</h3><p>Stress or anxiety, poor or irregular sleep, dehydration, and skipping or delaying meals may be associated with headaches.</p></section>
+            <section class="hdb-type reveal"><h3><span class="hdb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10l1 12H6L7 8zM9 8a3 3 0 0 1 6 0M9 12h.01M15 12h.01"/></svg></span>Caffeine and hormones</h3><p>Changes in caffeine intake may trigger withdrawal headache for some people. Hormonal changes, including around menstruation, may be associated with headache or migraine in some individuals.</p></section>
+            <section class="hdb-type reveal"><h3><span class="hdb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg></span>Screens, eyes and posture</h3><p>Long periods of screen use, eye strain, glare, sustained posture or neck tension may contribute to discomfort. Take breaks and arrange an eye check if vision problems persist.</p></section>
+            <section class="hdb-type reveal"><h3><span class="hdb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></span>Foods and surroundings</h3><p>Some people report links with particular foods, alcohol, bright light, strong smells, noise or weather changes. There is no single trigger list that applies to everyone.</p></section>
           </div>
           <p class="hdb-section-note reveal">A headache diary can help you record timing, symptoms, sleep, meals, caffeine, menstrual cycle if relevant, medicines and possible exposures. Look for patterns over time rather than making major restrictions based on one episode.</p>
 
