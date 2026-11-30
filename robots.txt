@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /articles/article-template/
+
+Sitemap: https://healthdocbrief.com/sitemap.xml
