@@ -3,24 +3,370 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Health Briefs &amp; Categories | HealthDocBrief</title>
-<meta name="description" content="Browse HealthDocBrief by category: conditions, symptoms and guides, prevention, wellness and medical updates.">
-<link rel="canonical" href="https://healthdocbrief.com/briefs/">
+<title>Health Information & Medical Guides | HealthDocBrief</title>
+<meta name="description" content="Explore reliable health information, medical guides, health tips, disease prevention, nutrition and wellness articles. Understand health topics with HealthDocBrief.">
+<link rel="canonical" href="https://healthdocbrief.com/health-information/">
 <meta name="theme-color" content="#0F172A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HealthDocBrief">
-<meta property="og:title" content="Health Briefs &amp; Categories | HealthDocBrief">
-<meta property="og:description" content="Browse HealthDocBrief by category: conditions, symptoms and guides, prevention, wellness and medical updates.">
-<meta property="og:url" content="https://healthdocbrief.com/briefs/">
+<meta property="og:title" content="Health Information & Medical Guides | HealthDocBrief">
+<meta property="og:description" content="Explore reliable health information, medical guides, health tips, disease prevention, nutrition and wellness articles.">
+<meta property="og:url" content="https://healthdocbrief.com/health-information/">
 <meta property="og:image" content="https://healthdocbrief.com/assets/images/logo/healthdocbrief-stacked.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="../assets/images/favicon/favicon-32.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/images/favicon/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<style>
+  /* =========================================================
+     NEW CUSTOM STYLES (Based on provided image style)
+     ========================================================= */
+  
+  /* Container for the whole styled section */
+  .health-info-section {
+    background-color: #f4f7fb; /* Light blueish background from image */
+    border-radius: 32px;
+    padding: 64px 24px;
+    margin: 40px auto;
+    max-width: 1200px;
+  }
 
+  @media (max-width: 768px) {
+    .health-info-section {
+      border-radius: 0;
+      padding: 40px 16px;
+      margin: 0;
+    }
+  }
+
+  .health-info-header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .health-info-header h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    color: #0F172A;
+    margin: 0 0 16px;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  .health-info-header p {
+    font-size: 18px;
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  /* Navigation Tabs (Search bar) */
+  .health-tabs-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+
+  .health-tabs {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 999px;
+    padding: 8px;
+    box-shadow: 0 4px 20px rgba(15,23,42,.05);
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: none; /* Firefox */
+  }
+  .health-tabs::-webkit-scrollbar { display: none; } /* Chrome */
+
+  .health-tab {
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #334155;
+    text-decoration: none;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .health-tab svg {
+    width: 18px;
+    height: 18px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+  }
+
+  .health-tab:hover {
+    color: #1e40af;
+    background: #f1f5f9;
+  }
+
+  .health-tab.active {
+    background: #1d4ed8; /* Deep blue from image */
+    color: #fff;
+  }
+
+  .health-tab.search-btn {
+    background: #1d4ed8;
+    color: #fff;
+    padding: 12px;
+    border-radius: 50%;
+    margin-left: 8px;
+  }
+
+  /* Grid Layout */
+  .health-content-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 992px) {
+    .health-content-grid {
+      grid-template-columns: 2fr 1fr; /* Left is 2x wider than Right */
+    }
+  }
+
+  /* Featured Card (Left) */
+  .featured-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(15,23,42,.08);
+    display: flex;
+    flex-direction: column;
+    min-height: 400px;
+    text-decoration: none;
+  }
+
+  .featured-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+    transition: transform 0.5s ease;
+  }
+
+  .featured-card:hover img {
+    transform: scale(1.03);
+  }
+
+  .featured-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%);
+  }
+
+  .featured-badge {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    background: #1d4ed8;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 6px 12px;
+    border-radius: 6px;
+    z-index: 2;
+  }
+
+  .featured-content {
+    position: relative;
+    z-index: 2;
+    margin-top: auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 16px;
+    margin: 24px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  }
+
+  .featured-content h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0 0 10px;
+    line-height: 1.3;
+  }
+
+  .featured-content p {
+    font-size: 15px;
+    color: #475569;
+    margin: 0 0 16px;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #64748b;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 14px;
+  }
+
+  .meta-info {
+    display: flex;
+    gap: 16px;
+  }
+  
+  .meta-info span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .meta-info svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+  .read-more {
+    color: #1d4ed8;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* Latest Posts Sidebar (Right) */
+  .latest-posts-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(15,23,42,.05);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .latest-posts-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0 0 8px;
+  }
+
+  .post-item {
+    display: flex;
+    gap: 16px;
+    text-decoration: none;
+    align-items: flex-start;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  .post-item:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .post-img {
+    flex: 0 0 100px;
+    height: 80px;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .post-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .post-item:hover .post-img img {
+    transform: scale(1.05);
+  }
+
+  .post-text h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0 0 8px;
+    line-height: 1.4;
+    transition: color 0.2s ease;
+  }
+
+  .post-item:hover .post-text h4 {
+    color: #1d4ed8;
+  }
+
+  .post-meta {
+    font-size: 12px;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .post-meta svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; margin-right: 4px; }
+
+  /* Custom Categories Grid */
+  .category-section { margin-top: 80px; }
+  .category-section h2 { font-size: 32px; font-weight: 800; color: #0F172A; margin-bottom: 32px; }
+  
+  .custom-cat-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+
+  .custom-cat-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 32px;
+    text-decoration: none;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .custom-cat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(15,23,42,.06);
+    border-color: #bfdbfe;
+  }
+
+  .custom-cat-icon {
+    width: 48px;
+    height: 48px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .custom-cat-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  .custom-cat-card h3 { font-size: 20px; font-weight: 700; color: #0F172A; margin: 0 0 12px; }
+  .custom-cat-card p { font-size: 15px; color: #64748b; line-height: 1.6; margin: 0 0 20px; flex-grow: 1; }
+  .custom-cat-link { font-size: 14px; font-weight: 700; color: #1d4ed8; display: flex; align-items: center; gap: 6px; }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,20 +377,191 @@
     <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../briefs/" aria-current="page">Briefs</a></li><li><a href="../about/">About</a></li><li><a href="../guest-post-guidelines/">Guest Posts</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
   </div>
 </header>
+
 <main id="main">
-  <section class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><span>Briefs</span></nav>
-    <h1>Health briefs by category</h1>
-    <p class="lead">Pick a topic area to find short, plain-language briefs on the health questions that matter to you.</p>
-  </div></section>
-  <div class="page-body"><div class="wrap">
-<div class="cat-grid"><a class="cat-card" href="../conditions/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-9.2-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.2 6C19 16.6 12 21 12 21z"/></svg></span><h3>Conditions</h3><p>Overviews of common health conditions: what they are, who they affect and how they are typically managed.</p><span class="more">Explore &rarr;</span></a><a class="cat-card" href="../symptoms-guides/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/></svg></span><h3>Symptoms &amp; Guides</h3><p>What common symptoms may mean, and practical guidance on when it is time to see a doctor.</p><span class="more">Explore &rarr;</span></a><a class="cat-card" href="../prevention/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Prevention</h3><p>Screenings, vaccines and everyday habits that help lower your risk.</p><span class="more">Explore &rarr;</span></a><a class="cat-card" href="../wellness/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-3-7-6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4-3 7-7 10z"/><path d="M12 8v6M9 11h6"/></svg></span><h3>Wellness</h3><p>Sleep, nutrition, movement and mental wellbeing, with realistic, practical tips.</p><span class="more">Explore &rarr;</span></a><a class="cat-card" href="../medical-updates/"><span class="cat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><h3>Medical Updates</h3><p>Short, readable summaries of notable medical news, guidelines and research.</p><span class="more">Explore &rarr;</span></a></div>
-<div style="margin-top:40px"><div class="disclaimer block" role="note" aria-label="Medical disclaimer">
-  <div class="d-title"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>Medical disclaimer</div>
-  <p>The information on HealthDocBrief is provided for general informational and educational purposes only. It is not medical advice, diagnosis or treatment, and it does not create a doctor&ndash;patient relationship. Always talk to a qualified healthcare professional about your own situation. If you think you may have a medical emergency, call your local emergency number immediately (911 in the US, 999 in the UK). <a href="../medical-disclaimer/">Read the full medical disclaimer</a>.</p>
-</div></div>
-  </div></div>
+  <!-- ===== Standard Page Hero ===== -->
+  <section class="page-hero" style="padding-bottom:20px;background:transparent">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb" style="font-size:14px;margin-bottom:16px;color:#64748b">
+        <a href="../" style="color:#1d4ed8;text-decoration:none">Home</a> <span aria-hidden="true" style="margin:0 8px">/</span> <span>Health Information</span>
+      </nav>
+      <h1 style="font-family:'Manrope',sans-serif;font-size:clamp(32px,5vw,48px);font-weight:800;color:#0F172A;margin:0">Health Information</h1>
+    </div>
+  </section>
+
+  <!-- ===== NEW CUSTOM UI SECTION (Inspired by image) ===== -->
+  <section class="health-info-section">
+    <div class="health-info-header">
+      <h2>HEALTH INFORMATION</h2>
+      <p>Stay informed with clear, reliable and easy-to-understand health information. Explore helpful articles, practical wellness tips, and medical guides.</p>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="health-tabs-wrapper">
+      <div class="health-tabs">
+        <a href="#" class="health-tab active">All Articles</a>
+        <a href="#conditions" class="health-tab">
+          <svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          Conditions
+        </a>
+        <a href="#symptoms" class="health-tab">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          Symptoms
+        </a>
+        <a href="#wellness" class="health-tab">
+          <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          Wellness
+        </a>
+        <a href="#" class="health-tab search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Grid: Featured & Latest -->
+    <div class="health-content-grid">
+      
+      <!-- Left: Featured Article -->
+      <a href="../briefs/type-2-diabetes-early-signs-blood-sugar-daily-care.html" class="featured-card">
+        <img src="../assets/images/briefs/blood-tests/hero-blood-test.jpg" alt="Featured Health Article">
+        <div class="featured-overlay"></div>
+        <span class="featured-badge">Featured Article</span>
+        
+        <div class="featured-content">
+          <h3>Complete Guide to Better Health and Wellness</h3>
+          <p>Explore practical health information, everyday wellness habits and evidence-informed guidance to help you understand your health better.</p>
+          <div class="meta-row">
+            <div class="meta-info">
+              <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> May 20, 2026</span>
+              <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 8 min read</span>
+            </div>
+            <span class="read-more">Read Article &rarr;</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Right: Latest Posts -->
+      <div class="latest-posts-card">
+        <h3>Latest Health Articles</h3>
+        
+        <a href="../briefs/understanding-high-blood-pressure.html" class="post-item">
+          <div class="post-img"><img src="../assets/images/briefs/cholesterol/hero-heart-health.jpg" alt="Heart Health"></div>
+          <div class="post-text">
+            <h4>10 Essential Tips for a Healthy Heart</h4>
+            <div class="post-meta">
+              <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> May 18, 2026</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="../briefs/better-sleep-hygiene-practical-habits-restful-nights.html" class="post-item">
+          <div class="post-img"><img src="../assets/images/briefs/sleep-hygiene/hero-sleep.jpg" alt="Sleep Health"></div>
+          <div class="post-text">
+            <h4>How Much Sleep Do Adults Really Need?</h4>
+            <div class="post-meta">
+              <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> May 15, 2026</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="../briefs/fiber-hydration-everyday-gut-health.html" class="post-item">
+          <div class="post-img"><img src="../assets/images/briefs/gut-health/hero-gut-health.jpg" alt="Nutrition"></div>
+          <div class="post-text">
+            <h4>Healthy Eating Habits for Better Health</h4>
+            <div class="post-meta">
+              <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> May 12, 2026</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Categories Grid (Detailed Content) -->
+    <div class="category-section">
+      <h2>Explore Health Topics</h2>
+      <div class="custom-cat-grid">
+        
+        <!-- Conditions -->
+        <a href="../conditions/" id="conditions" class="custom-cat-card">
+          <div class="custom-cat-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.2-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.2 6C19 16.6 12 21 12 21z"/></svg></div>
+          <h3>Conditions</h3>
+          <p>Learn about common health conditions, their possible causes, symptoms, risk factors and commonly used management approaches.</p>
+          <span class="custom-cat-link">Explore Conditions &rarr;</span>
+        </a>
+
+        <!-- Symptoms & Guides -->
+        <a href="../symptoms-guides/" id="symptoms" class="custom-cat-card">
+          <div class="custom-cat-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/></svg></div>
+          <h3>Symptoms &amp; Guides</h3>
+          <p>Explore common symptoms and understand what they may indicate. Find helpful information about possible causes and warning signs.</p>
+          <span class="custom-cat-link">Explore Symptoms &rarr;</span>
+        </a>
+
+        <!-- Prevention -->
+        <a href="../prevention/" class="custom-cat-card">
+          <div class="custom-cat-icon"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Prevention</h3>
+          <p>Discover practical disease prevention tips, preventive healthcare guidance, screening information and everyday habits.</p>
+          <span class="custom-cat-link">Explore Prevention &rarr;</span>
+        </a>
+
+        <!-- Wellness -->
+        <a href="../wellness/" id="wellness" class="custom-cat-card">
+          <div class="custom-cat-icon"><svg viewBox="0 0 24 24"><path d="M12 21c-4-3-7-6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4-3 7-7 10z"/><path d="M12 8v6M9 11h6"/></svg></div>
+          <h3>Wellness</h3>
+          <p>Learn about healthy eating, better sleep, physical activity, stress management and simple lifestyle habits.</p>
+          <span class="custom-cat-link">Explore Wellness &rarr;</span>
+        </a>
+
+        <!-- Medical Updates -->
+        <a href="../medical-updates/" class="custom-cat-card">
+          <div class="custom-cat-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+          <h3>Medical Updates</h3>
+          <p>Stay informed about important medical research, healthcare developments and updated health guidelines.</p>
+          <span class="custom-cat-link">Explore Updates &rarr;</span>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Additional Text Content (Why Choose, About, etc.) -->
+    <div style="margin-top:80px;max-width:900px;margin-left:auto;margin-right:auto">
+      <div style="display:grid;gap:40px;grid-template-columns:1fr">
+        
+        <div class="reveal">
+          <h2 style="font-family:'Manrope',sans-serif;font-size:28px;font-weight:800;color:#0F172A;margin-bottom:16px">Why Choose HealthDocBrief?</h2>
+          <p style="font-size:16.5px;line-height:1.7;color:#475569;margin-bottom:16px">At HealthDocBrief, our goal is to make health information easier to access, understand and explore. We believe that reliable health education should be presented in clear language without unnecessary medical complexity.</p>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:12px">
+            <li style="display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#334155"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1d4ed8" stroke-width="2.5" style="flex-shrink:0"><path d="m5 12 5 5 9-10"/></svg><span><strong>Clear Health Information:</strong> We explain health topics in straightforward, reader-friendly language.</span></li>
+            <li style="display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#334155"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1d4ed8" stroke-width="2.5" style="flex-shrink:0"><path d="m5 12 5 5 9-10"/></svg><span><strong>Educational Resources:</strong> We cover common health conditions, symptoms, prevention and wellness.</span></li>
+            <li style="display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#334155"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1d4ed8" stroke-width="2.5" style="flex-shrink:0"><path d="m5 12 5 5 9-10"/></svg><span><strong>Evidence-Informed Content:</strong> We aim to use reputable medical and public health sources.</span></li>
+            <li style="display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#334155"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1d4ed8" stroke-width="2.5" style="flex-shrink:0"><path d="m5 12 5 5 9-10"/></svg><span><strong>Practical Health Guidance:</strong> We focus on useful information that helps readers better understand everyday health topics.</span></li>
+            <li style="display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#334155"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1d4ed8" stroke-width="2.5" style="flex-shrink:0"><path d="m5 12 5 5 9-10"/></svg><span><strong>Responsible Health Communication:</strong> We distinguish general educational information from personalized medical advice.</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <h2 style="font-family:'Manrope',sans-serif;font-size:28px;font-weight:800;color:#0F172A;margin-bottom:16px">About HealthDocBrief</h2>
+          <p style="font-size:16.5px;line-height:1.7;color:#475569;margin-bottom:16px">HealthDocBrief is an online health information resource dedicated to explaining medical and wellness topics in simple, accessible language. Our content covers health conditions, symptoms, preventive healthcare, nutrition, lifestyle habits and medical developments.</p>
+          <p style="font-size:16.5px;line-height:1.7;color:#475569">Our mission is to make general health information easier to understand while encouraging readers to seek guidance from qualified healthcare professionals when making decisions about their personal health.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Disclaimer ===== -->
+  <section style="padding-top:40px;padding-bottom:80px;background:#fff">
+    <div class="wrap" style="max-width:1040px">
+      <div class="disclaimer block" role="note" aria-label="Medical disclaimer" style="background:#f8fafc;border-radius:16px;padding:32px;border:1px solid rgba(15,23,42,.08)">
+        <div class="d-title" style="font-weight:700;font-size:18px;color:#0F172A;display:flex;align-items:center;gap:12px;margin-bottom:16px"><svg viewBox="0 0 24 24" aria-hidden="true" width="24" height="24" fill="none" stroke="#2563eb" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>Important Medical Disclaimer</div>
+        <p style="font-size:15.5px;line-height:1.7;color:#475569;margin:0">The information published on HealthDocBrief is intended for general educational and informational purposes only. It is not a substitute for professional medical advice, diagnosis or treatment. Health information may not apply to every individual or medical situation. Always consult a qualified healthcare professional regarding personal symptoms, medical conditions, treatment options or health concerns. If you think you are experiencing a medical emergency, contact your local emergency services immediately. <a href="../medical-disclaimer/" style="color:#1d4ed8;font-weight:600">Read the full medical disclaimer</a>.</p>
+      </div>
+    </div>
+  </section>
+
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
