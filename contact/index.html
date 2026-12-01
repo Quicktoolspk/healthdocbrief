@@ -255,23 +255,26 @@
   }
 
   /* =========================================================
-     CATEGORY CARDS (How Can We Help You?)
+     CATEGORY CARDS (What Can We Help You With?)
      ========================================================= */
   .help-cards-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
     margin-top: 40px;
   }
   .help-card {
     position: relative;
     overflow: hidden;
-    padding: 28px;
+    display: flex;
+    min-height: 280px;
+    flex-direction: column;
+    padding: 32px;
     border: 1px solid var(--border-light);
-    border-radius: 20px;
+    border-radius: 24px;
     background: #ffffff;
     box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   }
   .help-card::before {
     position: absolute;
@@ -284,6 +287,7 @@
   }
   .help-card:hover {
     transform: translateY(-4px);
+    border-color: #bfdbfe;
     box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
   }
   .help-card-top {
@@ -317,24 +321,58 @@
     letter-spacing: 0.12em;
   }
   .help-card h3 {
-    margin: 0 0 12px;
-    font-size: 20px;
+    margin: 0 0 10px;
+    font-size: 22px;
     line-height: 1.25;
   }
   .help-card p {
     margin: 0;
     color: var(--text-muted);
-    font-size: 15px;
+    font-size: 15.5px;
     line-height: 1.7;
   }
   .help-card ul {
-    margin: 12px 0 0;
-    padding-left: 18px;
+    display: grid;
+    gap: 8px;
+    margin: 18px 0 24px;
+    padding: 0;
     color: var(--text-muted);
     font-size: 15px;
     line-height: 1.7;
+    list-style: none;
   }
-  .help-card ul li { margin-bottom: 6px; }
+  .help-card ul li {
+    position: relative;
+    padding-left: 18px;
+  }
+  .help-card ul li::before {
+    position: absolute;
+    top: 0.72em;
+    left: 0;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #60a5fa;
+    content: "";
+  }
+  .help-card-action {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    margin-top: auto;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+  }
+  .help-card-action::after {
+    margin-left: 8px;
+    content: "\2192";
+    transition: transform 0.2s ease;
+  }
+  .help-card-action:hover::after {
+    transform: translateX(4px);
+  }
   @media (max-width: 900px) {
     .help-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
@@ -727,8 +765,8 @@
   <!-- HOW CAN WE HELP YOU? (CATEGORY CARDS) -->
   <section class="cond-section light-alt">
     <div class="wrap">
-      <h2 class="section-title">How Can We Help You?</h2>
-      <p class="content-block" style="margin-top: -8px; font-size: 18px;">Choose the enquiry category that best describes your reason for contacting us.</p>
+      <h2 class="section-title">What can we help you with?</h2>
+      <p class="content-block" style="margin-top: -8px; max-width: 680px; font-size: 18px;">Choose a category and tell us what you need. It helps us respond more quickly and accurately.</p>
 
       <div class="help-cards-grid">
 
@@ -739,17 +777,14 @@
             </span>
             <span class="help-number">01</span>
           </div>
-          <h3>Reader Questions and General Enquiries</h3>
-          <p>Have a question about HealthDocBrief, our published content, or the topics we cover? We welcome general questions, suggestions, and feedback from readers who want to help us make health information more accessible.</p>
-          <p style="margin-top: 12px; font-weight: 600; color: var(--text-dark); font-size: 14px;">You can contact us about:</p>
+          <h3>Questions and feedback</h3>
+          <p>Ask about our articles, suggest a topic, or share feedback about the website.</p>
           <ul>
-            <li>Questions regarding website content and navigation.</li>
-            <li>Suggestions for new health topics.</li>
-            <li>Feedback about article clarity and readability.</li>
-            <li>Requests for clarification about published information.</li>
-            <li>General questions about HealthDocBrief and its editorial approach.</li>
+            <li>Content or website questions</li>
+            <li>Topic suggestions</li>
+            <li>Article feedback</li>
           </ul>
-          <p style="margin-top: 16px; font-size: 14px; color: var(--text-muted); font-style: italic;">Please note that we cannot interpret your personal symptoms, diagnose medical conditions, recommend individual treatments, or provide personal medical consultations.</p>
+          <a class="help-card-action" href="mailto:contact.healthdocbrief@gmail.com?subject=General%20Reader%20Enquiry">Ask a question</a>
         </article>
 
         <article class="help-card">
@@ -759,17 +794,14 @@
             </span>
             <span class="help-number">02</span>
           </div>
-          <h3>Report an Error or Request a Correction</h3>
-          <p>Accuracy matters when publishing health information. Medical recommendations, research findings, and public health guidance can change. If you notice an outdated statement, an incorrect reference, a factual error, or an explanation that may be misleading, we encourage you to let us know.</p>
-          <p style="margin-top: 12px; font-weight: 600; color: var(--text-dark); font-size: 14px;">When reporting a correction, please include:</p>
+          <h3>Report a correction</h3>
+          <p>Help us keep our health information accurate and up to date.</p>
           <ul>
-            <li>The URL of the article.</li>
-            <li>The specific sentence or section you are referring to.</li>
-            <li>A brief explanation of the issue.</li>
-            <li>A reliable medical reference or supporting source, if available.</li>
-            <li>Any relevant publication or guideline date.</li>
+            <li>Article link</li>
+            <li>Section that needs review</li>
+            <li>Supporting source, if available</li>
           </ul>
-          <p style="margin-top: 16px; font-size: 14px; color: var(--text-muted); font-style: italic;">Our editorial team can then assess the information and determine whether a correction, clarification, or content update is appropriate. Submitting a correction request does not automatically guarantee that an article will be changed. All reports are evaluated based on their accuracy and supporting evidence.</p>
+          <a class="help-card-action" href="mailto:contact.healthdocbrief@gmail.com?subject=Article%20Correction%20Request">Report an error</a>
         </article>
 
         <article class="help-card">
@@ -779,17 +811,14 @@
             </span>
             <span class="help-number">03</span>
           </div>
-          <h3>Healthcare Professionals and Medical Experts</h3>
-          <p>HealthDocBrief welcomes relevant professional perspectives that can improve the accuracy and clarity of health education. If you are a qualified healthcare professional, researcher, or subject-matter expert interested in contributing to our educational content, you may contact us with details about your professional background and areas of expertise.</p>
-          <p style="margin-top: 12px; font-weight: 600; color: var(--text-dark); font-size: 14px;">Please include:</p>
+          <h3>Healthcare professionals</h3>
+          <p>Share your expertise, propose an expert review, or discuss a healthcare collaboration.</p>
           <ul>
-            <li>Your professional name.</li>
-            <li>Relevant qualifications and credentials.</li>
-            <li>Your area of specialization or research.</li>
-            <li>A professional profile or institutional webpage, if available.</li>
-            <li>The subject you would like to discuss.</li>
+            <li>Your professional background</li>
+            <li>Area of expertise</li>
+            <li>Link to a professional profile</li>
           </ul>
-          <p style="margin-top: 16px; font-size: 14px; color: var(--text-muted); font-style: italic;">We verify professional information before presenting credentials or medical review claims. Contacting us does not automatically establish a medical review arrangement, employment relationship, or professional affiliation.</p>
+          <a class="help-card-action" href="mailto:contact.healthdocbrief@gmail.com?subject=Healthcare%20Professional%20Enquiry">Contact our editorial team</a>
         </article>
 
         <article class="help-card">
@@ -799,18 +828,14 @@
             </span>
             <span class="help-number">04</span>
           </div>
-          <h3>Guest Contributions and Article Submissions</h3>
-          <p>Interested in writing for HealthDocBrief? We welcome original educational contributions that align with our editorial standards and provide meaningful value to readers.</p>
-          <p style="margin-top: 12px; font-weight: 600; color: var(--text-dark); font-size: 14px;">Potential topics may include:</p>
+          <h3>Write for us</h3>
+          <p>Pitch an original health education article or submit a relevant guest contribution.</p>
           <ul>
-            <li>Health conditions and disease education.</li>
-            <li>Symptoms and general health guides.</li>
-            <li>Preventive healthcare and public health.</li>
-            <li>Evidence-informed wellness.</li>
-            <li>Medical research and healthcare developments.</li>
-            <li>Patient education and health literacy.</li>
+            <li>Article topic</li>
+            <li>Short summary or outline</li>
+            <li>Writing experience</li>
           </ul>
-          <p style="margin-top: 16px; font-size: 14px; color: var(--text-muted); font-style: italic;">We prioritize original writing, accurate medical information, clear explanations, and credible supporting references. Before submitting an idea, please review our <a href="../guest-post-guidelines/" style="color: var(--primary); font-weight: 600;">Guest Post Guidelines</a> to understand our editorial requirements, submission process, and content standards. Guest submissions are subject to editorial evaluation. Submission does not guarantee publication.</p>
+          <a class="help-card-action" href="../guest-post-guidelines/">Review submission guidelines</a>
         </article>
 
         <article class="help-card">
@@ -820,18 +845,14 @@
             </span>
             <span class="help-number">05</span>
           </div>
-          <h3>Advertising, Sponsorship, and Business Partnerships</h3>
-          <p>HealthDocBrief may consider relevant advertising opportunities, sponsorship proposals, and professional partnerships that align with our educational purpose. Organizations interested in reaching an audience interested in health education may contact us with details about their proposed collaboration.</p>
-          <p style="margin-top: 12px; font-weight: 600; color: var(--text-dark); font-size: 14px;">For advertising or partnership enquiries, please provide:</p>
+          <h3>Advertising and partnerships</h3>
+          <p>Explore transparent advertising, sponsorship, or business opportunities.</p>
           <ul>
-            <li>Organization or business name.</li>
-            <li>Official website.</li>
-            <li>Contact person's name and professional role.</li>
-            <li>Description of the proposed opportunity.</li>
-            <li>Relevant product, service, or campaign information.</li>
-            <li>Any requested publication or collaboration details.</li>
+            <li>Organization and website</li>
+            <li>Proposal details</li>
+            <li>Campaign or timeline</li>
           </ul>
-          <p style="margin-top: 16px; font-size: 14px; color: var(--text-muted); font-style: italic;">We maintain a distinction between independent editorial content and commercial material. Sponsored content and advertising must be clearly identified where applicable. Commercial relationships do not automatically represent medical endorsement or independent editorial approval by HealthDocBrief. We reserve the right to decline proposals that do not meet our editorial, transparency, or suitability standards.</p>
+          <a class="help-card-action" href="mailto:contact.healthdocbrief@gmail.com?subject=Advertising%20and%20Sponsorship%20Enquiry">Discuss a partnership</a>
         </article>
 
         <article class="help-card">
@@ -841,9 +862,14 @@
             </span>
             <span class="help-number">06</span>
           </div>
-          <h3>Media, Research, and Publishing Enquiries</h3>
-          <p>Journalists, publishers, researchers, and educational organizations may contact us regarding relevant media enquiries, research discussions, content references, and publishing collaborations.</p>
-          <p style="margin-top: 16px; font-size: 14px; color: var(--text-muted); font-style: italic;">Please explain the purpose of your enquiry, the subject involved, and any relevant deadlines or supporting information. We review these requests based on their relevance and available resources.</p>
+          <h3>Media and research</h3>
+          <p>Contact us for interviews, research discussions, references, or publishing enquiries.</p>
+          <ul>
+            <li>Purpose of the enquiry</li>
+            <li>Topic or organization</li>
+            <li>Deadline, if applicable</li>
+          </ul>
+          <a class="help-card-action" href="mailto:contact.healthdocbrief@gmail.com?subject=Media%20and%20Research%20Enquiry">Start an enquiry</a>
         </article>
 
       </div>
