@@ -18,8 +18,480 @@
 <link rel="icon" type="image/svg+xml" href="../assets/images/favicon/favicon-32.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/images/favicon/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+  /* =========================================================
+     GLOBAL TYPOGRAPHY & RESET (Based on Reference Image)
+     ========================================================= */
+  
+  :root {
+    --primary: #1d4ed8;
+    --primary-light: #eff6ff;
+    --dark-bg: #0F172A;
+    --light-bg: #f8fafc;
+    --text-main: #334155;
+    --text-dark: #0F172A;
+    --text-muted: #64748b;
+    --border-light: #e2e8f0;
+  }
+
+  /* Force Serif Font for all Headings to match the image */
+  h1, h2, h3, h4, h5, h6, .section-title {
+    font-family: 'Newsreader', serif !important;
+    font-weight: 600 !important;
+    color: var(--text-dark);
+    line-height: 1.2;
+  }
+
+  p, li, span, a, strong, div {
+    font-family: 'Manrope', sans-serif;
+  }
+
+  /* =========================================================
+     SECTION & LAYOUT SPACING
+     ========================================================= */
+  
+  .cond-section {
+    padding: 96px 24px; /* Generous top/bottom spacing */
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .cond-section .wrap {
+    max-width: 1040px; /* Perfect reading width, not too wide */
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cond-section.light { background-color: #ffffff; }
+  .cond-section.light-alt { background-color: var(--light-bg); }
+  .cond-section.dark { background-color: var(--dark-bg); color: #cbd5e1; }
+  
+  .cond-section.dark h1, 
+  .cond-section.dark h2, 
+  .cond-section.dark h3, 
+  .cond-section.dark h4 { color: #ffffff; }
+
+  /* Headings inside sections */
+  .section-title {
+    font-size: clamp(32px, 4vw, 42px);
+    margin-bottom: 32px;
+  }
+
+  .section-subtitle {
+    font-size: 18px;
+    color: var(--text-muted);
+    margin-bottom: 48px;
+    line-height: 1.7;
+    max-width: 800px;
+  }
+
+  .content-block p {
+    font-size: 17.5px;
+    line-height: 1.8;
+    margin-bottom: 24px;
+    color: var(--text-main);
+  }
+  .cond-section.dark .content-block p { color: #cbd5e1; }
+
+  /* =========================================================
+     HERO SECTION (Specific styling for heading)
+     ========================================================= */
+  .cond-hero {
+    background: #ffffff;
+    padding: 120px 24px 48px;
+    text-align: left;
+  }
+  .cond-hero .wrap {
+    max-width: 1040px;
+  }
+  .cond-hero h1 {
+    font-size: clamp(2rem, 4.4vw, 3rem);
+    font-weight: 700 !important;
+    color: var(--text-dark);
+    margin: 0 0 28px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .cond-hero h1 span {
+    color: #3b82f6; /* Matches the blue in your reference image */
+    font-style: italic;
+  }
+  .cond-hero p {
+    font-size: 21px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    max-width: 850px;
+  }
+
+  .cond-intro {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    padding: 48px 24px 76px;
+  }
+  .cond-intro-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+  }
+  .cond-intro-heading {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .cond-intro-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 14px;
+    border: 1px solid #dbeafe;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+  .cond-intro-kicker::before {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #3b82f6;
+    content: "";
+  }
+  .cond-intro-heading h2 {
+    margin: 18px 0 14px;
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.12;
+  }
+  .cond-intro-heading p {
+    max-width: 720px;
+    margin: 0 auto;
+    color: var(--text-muted);
+    font-size: 17.5px;
+    line-height: 1.75;
+  }
+  .cond-intro-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+  .cond-intro-card {
+    position: relative;
+    overflow: hidden;
+    padding: 26px;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .cond-intro-card::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #2563eb, #60a5fa);
+    content: "";
+  }
+  .cond-intro-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+  }
+  .cond-intro-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+  }
+  .cond-intro-icon {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    place-items: center;
+    border-radius: 14px;
+    background: #eff6ff;
+    color: var(--primary);
+  }
+  .cond-intro-icon svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+  }
+  .cond-intro-number {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+  }
+  .cond-intro-card h3 {
+    margin: 0 0 12px;
+    font-size: 21px;
+    line-height: 1.25;
+  }
+  .cond-intro-card p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 15.5px;
+    line-height: 1.75;
+  }
+  .cond-intro-disclaimer {
+    max-width: 820px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 26px auto 0;
+    padding: 16px 20px;
+    border: 1px solid #dbeafe;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.8);
+    color: var(--text-main);
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .cond-intro-disclaimer svg {
+    width: 19px;
+    height: 19px;
+    flex: 0 0 19px;
+    margin-top: 1px;
+    fill: none;
+    stroke: var(--primary);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+  }
+  @media (max-width: 800px) {
+    .cond-intro-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .cond-intro-card:last-child {
+      grid-column: 1 / -1;
+    }
+  }
+  @media (max-width: 600px) {
+    .cond-intro {
+      padding: 40px 20px 52px;
+    }
+    .cond-intro-heading h2 {
+      font-size: clamp(29px, 8vw, 36px);
+    }
+    .cond-intro-heading p {
+      font-size: 16.5px;
+    }
+    .cond-intro-cards {
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 30px;
+    }
+    .cond-intro-card:last-child {
+      grid-column: auto;
+    }
+    .cond-intro-card {
+      padding: 22px;
+    }
+    .cond-intro-card-top {
+      margin-bottom: 16px;
+    }
+  }
+
+  /* =========================================================
+     CUSTOM UI COMPONENTS
+     ========================================================= */
+
+  /* Custom Lists */
+  .custom-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 32px 0;
+    display: grid;
+    gap: 16px;
+  }
+  .custom-list li {
+    position: relative;
+    padding-left: 32px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text-main);
+  }
+  .cond-section.dark .custom-list li { color: #cbd5e1; }
+  .custom-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary);
+  }
+
+  /* Category Numbered Headings */
+  .cat-number-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 28px;
+    margin: 64px 0 24px;
+  }
+  .cond-section.dark .cat-number-title { color: #ffffff; }
+  
+  .cat-number-title .num {
+    background: var(--primary-light);
+    color: var(--primary);
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Manrope', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  /* Beautiful Highlight Boxes */
+  .highlight-box {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(15,23,42,.04);
+    margin: 40px 0;
+  }
+  .cond-section.dark .highlight-box {
+    background: rgba(255,255,255,0.03);
+    border-color: rgba(255,255,255,0.1);
+  }
+
+  /* Featured Guides Grid */
+  .featured-grid {
+    display: grid;
+    gap: 32px;
+    grid-template-columns: 1fr;
+    margin-top: 48px;
+  }
+  @media(min-width: 768px) {
+    .featured-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  .featured-card {
+    background: #fff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(15,23,42,.06);
+    border: 1px solid var(--border-light);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+  }
+  .featured-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 24px 48px rgba(15,23,42,.12);
+  }
+  
+  .featured-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+  }
+
+  .featured-body {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+  }
+  
+  .featured-body h3 {
+    font-size: 26px;
+    margin: 0 0 16px;
+  }
+  .featured-body p {
+    font-size: 16.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+
+  /* FAQ Accordion */
+  .faq-item {
+    background: #fff;
+    border-radius: 16px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border-light);
+    overflow: hidden;
+  }
+  .faq-q {
+    padding: 24px 32px;
+    font-size: 19px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+  }
+  .faq-q::-webkit-details-marker { display: none; }
+  .faq-a {
+    padding: 0 32px 24px;
+    font-size: 16.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* =========================================================
+     SIDE ANIMATIONS
+     ========================================================= */
+  .side-animations {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+  }
+  
+  .side-icon {
+    position: absolute;
+    opacity: 0.08;
+    animation: floatAnim 10s ease-in-out infinite;
+  }
+  
+  .side-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* Positioning */
+  .icon-heart-1 { top: 10%; left: 3%; width: 140px; height: 140px; color: #ef4444; animation-delay: 0s; }
+  .icon-pulse-1 { top: 40%; left: 6%; width: 100px; height: 100px; color: #3b82f6; animation-delay: 2.5s; }
+  .icon-shield-1 { top: 25%; right: 4%; width: 120px; height: 120px; color: #10b981; animation-delay: 1.5s; }
+  .icon-steth-1 { top: 70%; right: 3%; width: 130px; height: 130px; color: #8b5cf6; animation-delay: 3.5s; }
+
+  @keyframes floatAnim {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(10deg); }
+  }
+
+  @media (max-width: 1200px) {
+    .side-animations { display: none; }
+  }
+</style>
 
 </head>
 <body>
@@ -31,55 +503,459 @@
     <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../briefs/" aria-current="page">Briefs</a></li><li><a href="../about/">About</a></li><li><a href="../guest-post-guidelines/">Guest Posts</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
   </div>
 </header>
+
 <main id="main">
-  <section class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><span><a href="../briefs/">Briefs</a><span aria-hidden="true">/</span><span>Conditions</span></span></nav>
-    <h1>Conditions</h1>
-    <p class="lead">Overviews of common health conditions: what they are, who they affect and how they are typically managed.</p>
-  </div></section>
 
+  <!-- SIDE ANIMATED ICONS -->
+  <div class="side-animations" aria-hidden="true">
+    <div class="side-icon icon-heart-1">
+      <svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+    </div>
+    <div class="side-icon icon-pulse-1">
+      <svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+    </div>
+    <div class="side-icon icon-shield-1">
+      <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+    </div>
+    <div class="side-icon icon-steth-1">
+      <svg viewBox="0 0 24 24"><path d="M6 9v3a4 4 0 0 0 8 0V9M10 17v2a4 4 0 0 0 8 0v-1"/><circle cx="18" cy="15" r="2"/><circle cx="6" cy="6" r="2"/></svg>
+    </div>
+  </div>
 
-  <section aria-labelledby="latest-title" class="alt">
-        <div class="wrap">
+  <!-- HERO SECTION -->
+  <section class="cond-hero">
+    <div class="wrap">
+      <h1>Health Conditions: Understand Symptoms, Risk Factors, Diagnosis, and <span>Treatment</span></h1>
+      <p>Health conditions can affect how you feel, think, move, and experience everyday life. Some develop gradually over several years, while others may appear suddenly or become noticeable only during a routine medical checkup.</p>
+    </div>
+  </section>
 
-          <div class="post-grid">
+  <!-- INTRO BLOCK -->
+  <section class="cond-intro">
+      <div class="cond-intro-inner">
+        <header class="cond-intro-heading">
+        <span class="cond-intro-kicker">A clear place to start</span>
+          <h2>Understand your health. Explore what comes next.</h2>
+          <p>Understanding a health condition is an important first step toward making informed decisions about your health.</p>
+        </header>
+        <div class="cond-intro-cards">
+          <article class="cond-intro-card">
+            <div class="cond-intro-card-top">
+              <span class="cond-intro-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 12h4l2.2-4.5 3.2 9L15 12h6"/></svg>
+              </span>
+              <span class="cond-intro-number">01</span>
+            </div>
+            <h3>Recognize the signs</h3>
+            <p>Whether you are learning about high blood pressure, high cholesterol, heart disease, prediabetes, or type 2 diabetes, clear and reliable information can help you recognize potential warning signs and understand available care options.</p>
+          </article>
+          <article class="cond-intro-card">
+            <div class="cond-intro-card-top">
+              <span class="cond-intro-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/><path d="M14 3.5V8h4M9 12h6M9 16h6"/></svg>
+              </span>
+              <span class="cond-intro-number">02</span>
+            </div>
+            <h3>Make sense of your condition</h3>
+            <p>At HealthDocBrief, our guides make complex medical topics easier to understand. Learn what conditions mean, why they develop, which symptoms deserve attention, how healthcare professionals evaluate them, and what treatment and prevention may involve.</p>
+          </article>
+          <article class="cond-intro-card">
+            <div class="cond-intro-card-top">
+              <span class="cond-intro-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.2 3.2 7.3 7.5 9.5 4.3-2.2 7.5-5.3 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <span class="cond-intro-number">03</span>
+            </div>
+            <h3>Take part in your care</h3>
+            <p>Our goal is to help readers become more informed participants in their healthcare.</p>
+          </article>
+        </div>
+        <p class="cond-intro-disclaimer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <span>HealthDocBrief provides educational information to support, not replace, advice from a qualified healthcare professional.</span>
+        </p>
+      </div>
+    </div>
+  </section>
 
-                <a href="high-cholesterol-what-numbers-mean-heart-healthy-habits.html" class="post">
-                    <div class="post-thumb">
-                      <img class="post-image" src="../assets/images/blog/05.webp" alt="Heart and metabolic conditions" width="640" height="400" loading="lazy">
-                    </div>
-                    <div class="post-body">
-                      <span class="tag">Conditions</span>
-                      <h3>Heart and metabolic conditions: what the numbers mean and healthy habits</h3>
-                      <p>Understanding cholesterol, blood sugar, blood pressure and other common health markers, plus practical tips for everyday care.</p>
-                      <span class="more">Read brief →</span>
-                    </div>
-                  </a>
+  <!-- EXPLORE BY CATEGORY -->
+  <section class="cond-section light-alt">
+    <div class="wrap content-block">
+      <h2 class="section-title">Explore Health Conditions by Category</h2>
+      <p style="font-size: 19px;">Health conditions can involve different organs, body systems, and biological processes. Some conditions are closely connected, meaning that one health concern may influence the development or progression of another. Explore our main health topics below.</p>
 
-                  <a href="type-2-diabetes-early-signs-blood-sugar-daily-care.html" class="post">
-                    <div class="post-thumb">
-                      <img class="post-image" src="../assets/images/blog/04.webp" alt="Healthy foods and a blood glucose meter" width="640" height="400" loading="lazy">
-                    </div>
-                    <div class="post-body">
-                      <span class="tag">Conditions</span>
-                      <h3>Type 2 diabetes: early signs, blood sugar and daily care</h3>
-                      <p>What to look for, how blood sugar is monitored, and practical tips for daily management.</p>
-                      <span class="more">Read brief →</span>
-                    </div>
-                  </a>
-                  
+      <!-- Category 1 -->
+      <div style="margin-top: 56px;">
+        <div class="cat-number-title"><span class="num">1</span> Heart and Metabolic Conditions</div>
+        <p>Heart and metabolic conditions affect how the body manages blood circulation, cholesterol, blood glucose, blood pressure, and energy. These conditions often develop through a combination of genetics, lifestyle factors, aging, and other medical influences.</p>
+        <p>Some common conditions in this category include:</p>
+        <ul class="custom-list">
+          <li><strong>Heart Disease:</strong> A group of conditions that affect the heart and its ability to function properly.</li>
+          <li><strong>High Blood Pressure (Hypertension):</strong> A condition in which blood consistently pushes against artery walls with excessive force.</li>
+          <li><strong>High Cholesterol:</strong> An imbalance of blood lipids that can contribute to plaque buildup in arteries.</li>
+          <li><strong>Type 2 Diabetes:</strong> A chronic condition that affects how the body uses insulin and regulates blood glucose.</li>
+          <li><strong>Prediabetes:</strong> A condition in which blood glucose levels are higher than normal but not yet within the diabetes range.</li>
+          <li><strong>Metabolic Syndrome:</strong> A combination of health risk factors that increases the likelihood of developing cardiovascular disease and type 2 diabetes.</li>
+        </ul>
+        
+        <div class="highlight-box">
+          <h4 style="font-size: 20px; margin: 0 0 12px; color: var(--primary);">Why these conditions matter</h4>
+          <p style="margin: 0; font-size: 16.5px;">Heart and metabolic health are closely connected. For example, diabetes can increase cardiovascular risk, while excess body weight and physical inactivity can contribute to both high blood pressure and insulin resistance.</p>
+        </div>
+        <p>Understanding these connections can help people recognize why managing one health marker may benefit several aspects of overall health. Explore our guides to understand how blood pressure, cholesterol, blood sugar, and other health markers work together.</p>
+      </div>
+
+      <!-- Category 2 -->
+      <div style="margin-top: 64px;">
+        <div class="cat-number-title"><span class="num">2</span> Symptoms and Health Warning Signs</div>
+        <p>Symptoms are changes in the body that may indicate an underlying health concern. Some symptoms are temporary, while others may require medical evaluation.</p>
+        <p>Common symptoms worth understanding include:</p>
+        <ul class="custom-list">
+          <li>Persistent fatigue or unexplained weakness</li>
+          <li>Frequent urination or increased thirst</li>
+          <li>Unusual changes in body weight</li>
+          <li>Blurred vision</li>
+          <li>Chest discomfort or shortness of breath</li>
+          <li>Persistent headaches</li>
+          <li>Swelling in the legs or feet</li>
+          <li>Numbness or tingling in the hands or feet</li>
+          <li>Changes in appetite or sleep patterns</li>
+        </ul>
+        <p>Not every symptom indicates a serious medical condition. However, persistent, unexplained, or worsening symptoms should not be ignored.</p>
+        <p>One important detail is that some chronic conditions, particularly high blood pressure and early-stage type 2 diabetes, may develop without noticeable symptoms. This is one reason routine health screenings and appropriate medical checkups matter.</p>
+      </div>
+
+      <!-- Category 3 -->
+      <div style="margin-top: 64px;">
+        <div class="cat-number-title"><span class="num">3</span> Chronic Health Conditions</div>
+        <p>Chronic conditions are health problems that generally last for an extended period and often require ongoing management. Unlike many short-term illnesses, chronic diseases may not have a simple or immediate cure. However, appropriate treatment, regular monitoring, and healthy lifestyle habits can help people manage symptoms and reduce the risk of complications.</p>
+        <p>Examples include:</p>
+        <ul class="custom-list">
+          <li>Type 2 diabetes</li>
+          <li>Cardiovascular disease</li>
+          <li>Chronic kidney disease</li>
+          <li>Asthma</li>
+          <li>Arthritis</li>
+          <li>Chronic obstructive pulmonary disease (COPD)</li>
+          <li>Thyroid disorders</li>
+        </ul>
+        <p>Living with a chronic condition does not mean giving up an active or fulfilling lifestyle. Many people continue working, exercising, traveling, and enjoying everyday activities while following an individualized healthcare plan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNDERSTANDING HEALTH NUMBERS (DARK) -->
+  <section class="cond-section dark">
+    <div class="wrap content-block">
+      <h2 class="section-title">Understanding Your Health Numbers</h2>
+      <p>Medical test results can provide valuable information about what is happening inside your body. However, understanding what those numbers mean is just as important as knowing the results themselves. Several measurements are commonly used to evaluate heart and metabolic health.</p>
+
+      <div style="margin-top: 48px; display: grid; gap: 40px;">
+        <div class="highlight-box">
+          <h3 style="font-size: 24px; margin-bottom: 16px; color: #60a5fa;">Blood Pressure</h3>
+          <p style="font-size: 16.5px;">Blood pressure measures the force of blood against the walls of your arteries. A reading contains two numbers:</p>
+          <ul class="custom-list" style="margin-bottom: 16px;">
+            <li><strong>Systolic pressure:</strong> The upper number, which measures pressure when the heart contracts.</li>
+            <li><strong>Diastolic pressure:</strong> The lower number, which measures pressure when the heart relaxes between beats.</li>
+          </ul>
+          <p style="font-size: 16.5px; margin: 0;">Blood pressure is recorded in millimeters of mercury (mm Hg). High blood pressure, also known as hypertension, often develops without obvious symptoms. Regular measurements can help identify changes before complications develop.</p>
+        </div>
+
+        <div class="highlight-box">
+          <h3 style="font-size: 24px; margin-bottom: 16px; color: #60a5fa;">Cholesterol</h3>
+          <p style="font-size: 16.5px;">Cholesterol is a waxy substance that the body needs to build cells and produce certain hormones. However, unhealthy blood lipid levels can increase cardiovascular risk. A lipid panel may include:</p>
+          <ul class="custom-list" style="margin-bottom: 16px;">
+            <li><strong>LDL cholesterol:</strong> Often called bad cholesterol because elevated levels can contribute to plaque buildup in arteries.</li>
+            <li><strong>HDL cholesterol:</strong> Often called good cholesterol because it helps transport cholesterol away from arteries.</li>
+            <li><strong>Triglycerides:</strong> A type of fat found in the blood that can contribute to cardiovascular risk when elevated.</li>
+            <li><strong>Total cholesterol:</strong> A measurement of cholesterol in the blood.</li>
+          </ul>
+          <p style="font-size: 16.5px; margin: 0;">A healthcare professional considers the complete lipid profile alongside personal risk factors rather than relying on one number alone.</p>
+        </div>
+
+        <div class="highlight-box">
+          <h3 style="font-size: 24px; margin-bottom: 16px; color: #60a5fa;">Blood Sugar</h3>
+          <p style="font-size: 16.5px;">Blood glucose, commonly called blood sugar, is the main type of sugar circulating in the bloodstream. Your body uses glucose as an important energy source. Insulin helps move glucose from the bloodstream into cells. When insulin production or insulin response becomes impaired, blood glucose levels can rise. Healthcare professionals commonly use these tests to evaluate glucose regulation:</p>
+          <ul class="custom-list" style="margin-bottom: 16px;">
+            <li>Fasting blood glucose test</li>
+            <li>Hemoglobin A1C test</li>
+            <li>Oral glucose tolerance test</li>
+            <li>Random blood glucose test</li>
+          </ul>
+          <p style="font-size: 16.5px; margin: 0;">The A1C test is particularly useful because it estimates average blood glucose levels over approximately the previous three months.</p>
+        </div>
+      </div>
+
+      <div class="highlight-box" style="margin-top: 56px; border-color: #3b82f6;">
+        <h4 style="font-size: 22px; margin: 0 0 12px; color: #60a5fa;">Why One Health Number Does Not Tell the Whole Story</h4>
+        <p style="margin: 0; font-size: 16.5px;">Imagine two adults who receive the same blood pressure reading during a doctor's appointment. One person may have a history of diabetes, while the other has no known medical conditions. Their overall cardiovascular risk may be different even though the measurement is identical.</p>
+      </div>
+      <p>This is why healthcare professionals consider multiple factors, including: Age and family history, Blood pressure patterns, Cholesterol levels, Blood glucose results, Smoking history, Physical activity, Existing medical conditions, Current medications. Health measurements are most useful when interpreted as part of a complete health picture.</p>
+    </div>
+  </section>
+
+  <!-- CAUSES & DIAGNOSIS (LIGHT) -->
+  <section class="cond-section light">
+    <div class="wrap content-block">
+      <h2 class="section-title">What Causes Common Health Conditions?</h2>
+      <p>Most chronic health conditions do not develop because of one isolated factor. Instead, they often result from a combination of biological, environmental, genetic, and behavioral influences.</p>
+      
+      <h3 style="font-size: 26px; margin: 40px 0 16px; color: var(--primary);">Genetic and Family History</h3>
+      <p>Some people inherit genetic characteristics that increase their likelihood of developing certain conditions. A family history of heart disease, high cholesterol, hypertension, or diabetes may indicate an increased risk. However, having a family history does not automatically mean someone will develop the same condition.</p>
+
+      <h3 style="font-size: 26px; margin: 40px 0 16px; color: var(--primary);">Lifestyle and Daily Habits</h3>
+      <p>Everyday habits can influence several aspects of health. Examples include:</p>
+      <ul class="custom-list">
+        <li>Frequently consuming highly processed foods</li>
+        <li>Eating excessive amounts of sodium or added sugar</li>
+        <li>Spending long periods sitting</li>
+        <li>Getting insufficient sleep</li>
+        <li>Smoking or using nicotine products</li>
+        <li>Consuming more alcohol than recommended</li>
+        <li>Not getting regular physical activity</li>
+      </ul>
+      <p>These factors may contribute to metabolic changes over time.</p>
+
+      <h3 style="font-size: 26px; margin: 40px 0 16px; color: var(--primary);">Age and Biological Changes</h3>
+      <p>The likelihood of developing certain health conditions changes with age. For example, cardiovascular risk generally increases as people get older. Changes in metabolism, hormone levels, muscle mass, and blood vessel function can also influence long-term health.</p>
+
+      <h3 style="font-size: 26px; margin: 40px 0 16px; color: var(--primary);">Other Medical Conditions</h3>
+      <p>Some health problems can increase the likelihood of developing additional conditions. For example:</p>
+      <ul class="custom-list">
+        <li>Type 2 diabetes is associated with increased cardiovascular risk.</li>
+        <li>Obesity can contribute to insulin resistance and abnormal cholesterol levels.</li>
+        <li>Chronic kidney disease can affect blood pressure regulation.</li>
+        <li>Sleep-related breathing disorders may contribute to cardiovascular problems.</li>
+      </ul>
+      <p>Understanding these relationships helps explain why healthcare professionals sometimes evaluate several health concerns together.</p>
+
+      <h2 class="section-title" style="margin-top: 96px;">How Are Health Conditions Diagnosed?</h2>
+      <p>A diagnosis usually involves more than identifying a single symptom or reviewing one laboratory result. Healthcare professionals consider medical history, physical findings, symptoms, and appropriate diagnostic tests.</p>
+      
+      <div style="display: grid; gap: 24px; margin-top: 48px;">
+        <div class="highlight-box" style="margin: 0; display: flex; gap: 24px; align-items: flex-start;">
+          <div style="background: var(--primary); color: #fff; width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; flex-shrink: 0;">1</div>
+          <div>
+            <h4 style="font-size: 20px; margin: 0 0 12px;">Medical History</h4>
+            <p style="margin: 0; font-size: 16.5px;">A healthcare professional may ask about: Current symptoms and when they started, Previous medical diagnoses, Family medical history, Current medications and supplements, Smoking and alcohol use, Diet and physical activity, Previous laboratory results. This information helps identify possible risk factors and determine which evaluations may be appropriate.</p>
           </div>
         </div>
-      </section>
+        
+        <div class="highlight-box" style="margin: 0; display: flex; gap: 24px; align-items: flex-start;">
+          <div style="background: var(--primary); color: #fff; width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; flex-shrink: 0;">2</div>
+          <div>
+            <h4 style="font-size: 20px; margin: 0 0 12px;">Physical Examination</h4>
+            <p style="margin: 0; font-size: 16.5px;">A physical examination may include checking blood pressure, heart rate, body weight, and other measurements. Depending on the suspected condition, a clinician may also examine the heart, lungs, abdomen, skin, or nervous system.</p>
+          </div>
+        </div>
+        
+        <div class="highlight-box" style="margin: 0; display: flex; gap: 24px; align-items: flex-start;">
+          <div style="background: var(--primary); color: #fff; width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; flex-shrink: 0;">3</div>
+          <div>
+            <h4 style="font-size: 20px; margin: 0 0 12px;">Laboratory Testing</h4>
+            <p style="margin: 0; font-size: 16.5px;">Blood and urine tests can help evaluate different aspects of health. Common examples include: Complete blood count (CBC), Comprehensive metabolic panel (CMP), Lipid panel, Hemoglobin A1C, Fasting blood glucose, Kidney function tests, Thyroid function tests.</p>
+            <p style="margin: 12px 0 0; font-size: 16.5px;">Not every person needs every test. The appropriate tests depend on symptoms, age, medical history, and individual risk factors.</p>
+          </div>
+        </div>
+        
+        <div class="highlight-box" style="margin: 0; display: flex; gap: 24px; align-items: flex-start;">
+          <div style="background: var(--primary); color: #fff; width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; flex-shrink: 0;">4</div>
+          <div>
+            <h4 style="font-size: 20px; margin: 0 0 12px;">Imaging and Specialized Testing</h4>
+            <p style="margin: 0; font-size: 16.5px;">Some conditions require additional diagnostic procedures. Examples include: Electrocardiogram (ECG or EKG), Echocardiogram, Ultrasound, X-ray, CT scan, MRI. A healthcare professional determines whether these tests are necessary.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <div class="page-body"><div class="wrap">
-<div class="cat-hero-note"><h2>Our first Conditions briefs are on the way</h2><p>We are preparing carefully written, well-sourced articles for this section. Check back soon, or explore another category.</p><a class="btn btn-primary" href="../briefs/">Browse all categories</a></div>
-<div class="disclaimer block" role="note" aria-label="Medical disclaimer">
-  <div class="d-title"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>Medical disclaimer</div>
-  <p>The information on HealthDocBrief is provided for general informational and educational purposes only. It is not medical advice, diagnosis or treatment, and it does not create a doctor&ndash;patient relationship. Always talk to a qualified healthcare professional about your own situation. If you think you may have a medical emergency, call your local emergency number immediately (911 in the US, 999 in the UK). <a href="../medical-disclaimer/">Read the full medical disclaimer</a>.</p>
-</div>
-  </div></div>
+  <!-- TREATMENT & PREVENTION (DARK) -->
+  <section class="cond-section dark">
+    <div class="wrap content-block">
+      <h2 class="section-title">Treatment and Management of Health Conditions</h2>
+      <p>Treatment depends on the specific diagnosis, severity, individual risk factors, and overall health. Some conditions can be managed primarily through lifestyle changes, while others require prescription medications, procedures, or long-term specialist care.</p>
+
+      <div style="margin-top: 48px; display: grid; gap: 40px;">
+        <div>
+          <h3 style="font-size: 26px; margin-bottom: 16px; color: #60a5fa;">Medication Management</h3>
+          <p>Prescription medications may help control blood pressure, cholesterol, blood glucose, inflammation, or other medical problems. Examples include: Antihypertensive medications for high blood pressure, Statins and other lipid-lowering medications for certain cholesterol conditions, Diabetes medications to improve blood glucose management, Other medications selected according to the patient's diagnosis.</p>
+          <p>Medication decisions should always be made with a qualified healthcare professional. Patients should not stop, change, or adjust prescribed medications without discussing the decision with their healthcare team.</p>
+        </div>
+        
+        <div>
+          <h3 style="font-size: 26px; margin-bottom: 16px; color: #60a5fa;">Nutrition and Dietary Changes</h3>
+          <p>A balanced eating pattern can support cardiovascular and metabolic health. Practical approaches include:</p>
+          <ul class="custom-list">
+            <li>Eating more vegetables and whole fruits.</li>
+            <li>Choosing whole grains more often.</li>
+            <li>Including lean protein sources.</li>
+            <li>Selecting foods rich in dietary fiber.</li>
+            <li>Limiting excessive sodium.</li>
+            <li>Reducing frequent consumption of sugar-sweetened beverages.</li>
+            <li>Choosing healthier sources of dietary fats.</li>
+          </ul>
+          <p>The DASH eating plan and Mediterranean-style eating patterns are two approaches frequently discussed in cardiovascular health education. The most appropriate eating pattern depends on individual medical needs and preferences.</p>
+        </div>
+
+        <div>
+          <h3 style="font-size: 26px; margin-bottom: 16px; color: #60a5fa;">Physical Activity</h3>
+          <p>Regular physical activity supports heart health, insulin sensitivity, blood pressure regulation, and weight management. For most adults, general U.S. physical activity recommendations include at least 150 minutes of moderate-intensity aerobic activity each week, or 75 minutes of vigorous activity, together with muscle-strengthening activities on at least two days. People with existing medical conditions should discuss suitable exercise plans with their healthcare professionals.</p>
+        </div>
+
+        <div>
+          <h3 style="font-size: 26px; margin-bottom: 16px; color: #60a5fa;">Sleep and Stress Management</h3>
+          <p>Sleep is an important part of overall health. Most adults should aim for approximately seven to nine hours of sleep each night. Insufficient sleep may affect appetite regulation, blood glucose control, blood pressure, and cardiovascular health. Stress management strategies may include regular physical activity, relaxation techniques, consistent sleep schedules, and appropriate mental health support.</p>
+        </div>
+      </div>
+
+      <h2 class="section-title" style="margin-top: 80px;">Preventing Health Conditions: Everyday Steps That Matter</h2>
+      <p>Not every health condition can be prevented. Genetics, age, and certain medical circumstances are outside an individual's control. However, several everyday habits can help reduce the risk of certain chronic diseases. Consider these practical steps:</p>
+      
+      <div class="custom-list" style="margin-top: 32px;">
+        <li><strong>1. Know Your Health Numbers:</strong> Keep track of appropriate health measurements, including blood pressure, cholesterol, and blood glucose when recommended.</li>
+        <li><strong>2. Schedule Preventive Healthcare Visits:</strong> Routine medical appointments can help identify health concerns before they become more difficult to manage.</li>
+        <li><strong>3. Build Sustainable Eating Habits:</strong> Choose nutritious foods that you can realistically maintain as part of your everyday routine.</li>
+        <li><strong>4. Move More Throughout the Day:</strong> Walking, cycling, swimming, and other enjoyable activities can help improve physical health.</li>
+        <li><strong>5. Avoid Tobacco and Nicotine:</strong> Avoid smoking and other tobacco products. If you currently use them, ask a healthcare professional about evidence-based quitting support.</li>
+        <li><strong>6. Prioritize Sleep:</strong> Maintain a consistent sleep schedule and seek medical advice if persistent sleep problems interfere with daily life.</li>
+        <li><strong>7. Understand Your Family History:</strong> Discuss relevant family health conditions with your healthcare professional to determine whether earlier or more frequent screening is appropriate.</li>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHEN TO CONTACT A DOCTOR -->
+  <section class="cond-section light-alt">
+    <div class="wrap content-block">
+      <h2 class="section-title">When Should You Contact a Healthcare Professional?</h2>
+      <p>Not every health concern requires emergency care, but certain symptoms should receive prompt medical attention.</p>
+      <p>Schedule a medical appointment if you experience:</p>
+      <ul class="custom-list">
+        <li>Persistent or unexplained fatigue</li>
+        <li>Frequent thirst or urination</li>
+        <li>Repeated abnormal blood pressure readings</li>
+        <li>Unexplained weight changes</li>
+        <li>Persistent blurred vision</li>
+        <li>Numbness or tingling</li>
+        <li>Symptoms that interfere with normal daily activities</li>
+      </ul>
+
+      <div class="highlight-box" style="background: #fff1f2; border-color: #fecdd3; border-left: 4px solid #e11d48; margin-top: 40px;">
+        <h4 style="font-size: 22px; margin: 0 0 12px; color: #be123c;">Recognize medical emergencies</h4>
+        <p style="margin: 0; font-size: 16.5px; color: #881337;">Call 911 in the United States if you or someone nearby experiences severe chest pain or pressure, severe difficulty breathing, sudden weakness on one side of the body, sudden difficulty speaking, or other potentially life-threatening symptoms. Do not wait for symptoms to improve or attempt to drive yourself to the hospital during a suspected emergency.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED GUIDES -->
+  <section class="cond-section light">
+    <div class="wrap">
+      <h2 class="section-title">Explore Our Featured Health Condition Guides</h2>
+      <p class="section-subtitle">Our featured guides provide more detailed explanations of common heart and metabolic conditions.</p>
+
+      <div class="featured-grid">
+        <a href="high-cholesterol-what-numbers-mean-heart-healthy-habits.html" class="featured-card">
+          <img src="../assets/images/blog/05.webp" alt="Heart and metabolic conditions" class="featured-img" loading="lazy">
+          <div class="featured-body">
+            <h3>Heart and Metabolic Conditions: What the Numbers Mean and Healthy Habits</h3>
+            <p>Understanding cholesterol, blood sugar, blood pressure, and other common health markers can help you make more informed decisions about your health. Learn how these measurements are evaluated, why they matter, and which everyday habits support better cardiovascular and metabolic health.</p>
+            <p style="margin-bottom: 0; font-weight: 600; color: var(--primary);">Read the full guide &rarr;</p>
+          </div>
+        </a>
+        
+        <a href="type-2-diabetes-early-signs-blood-sugar-daily-care.html" class="featured-card">
+          <img src="../assets/images/blog/04.webp" alt="Healthy foods and a blood glucose meter" class="featured-img" loading="lazy">
+          <div class="featured-body">
+            <h3>Type 2 Diabetes: Early Signs, Blood Sugar and Daily Care</h3>
+            <p>Type 2 diabetes is a chronic metabolic condition that affects how the body regulates blood glucose. Some people experience noticeable symptoms, while others may have the condition for years without recognizing it. This guide explains early warning signs, diagnostic testing, blood glucose monitoring, and practical approaches to everyday diabetes management.</p>
+            <p style="margin-bottom: 0; font-weight: 600; color: var(--primary);">Read the full guide &rarr;</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="cond-section light-alt">
+    <div class="wrap" style="max-width: 900px;">
+      <h2 class="section-title">Frequently Asked Questions About Health Conditions</h2>
+      
+      <div style="margin-top: 40px;">
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">What are the most common health conditions in adults? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Common health conditions among U.S. adults include high blood pressure, high cholesterol, diabetes, heart disease, arthritis, asthma, and chronic kidney disease. Their prevalence varies by age, population, and other health factors.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">What is the difference between an acute and a chronic health condition? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">An acute condition generally develops over a relatively short period and may resolve with treatment or time. A chronic condition typically lasts for an extended period and may require ongoing management.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">Can someone have a health condition without symptoms? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Yes. Several chronic conditions, including hypertension and early type 2 diabetes, may not produce noticeable symptoms. Appropriate screening and medical evaluation can help identify them.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">How often should adults have a health checkup? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">There is no single schedule that works for everyone. Recommended visits and screening intervals depend on age, medical history, risk factors, existing conditions, and preventive care guidelines.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">Can lifestyle changes help manage chronic diseases? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Yes. Nutrition, physical activity, sleep, tobacco avoidance, and weight management can support the treatment of many chronic conditions. However, lifestyle changes do not replace necessary medications or professional medical care.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">Are high blood pressure, high cholesterol, and diabetes connected? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Yes. These conditions share several risk factors and can contribute to cardiovascular complications. Having more than one of these conditions may increase overall health risks.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">What is the difference between a symptom and a risk factor? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">A symptom is a change or experience that may indicate a health problem. A risk factor is something that increases the likelihood of developing a condition, such as smoking, family history, or physical inactivity.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">Where can I find reliable information about medical conditions? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Look for information from recognized medical organizations, government health agencies, academic medical centers, and qualified healthcare professionals. Reliable health information should explain its evidence, acknowledge limitations, and avoid promising guaranteed cures.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section class="cond-section light">
+    <div class="wrap content-block" style="max-width: 900px;">
+      <h2 class="section-title">Our Approach to Health Information</h2>
+      <p>At HealthDocBrief, we believe medical information should be understandable, responsible, and useful in real-life situations. Our editorial approach focuses on:</p>
+      <ul class="custom-list">
+        <li>Clear explanations of medical terminology.</li>
+        <li>Reliable medical and scientific references.</li>
+        <li>Practical information for everyday health decisions.</li>
+        <li>Balanced discussions of treatment and prevention.</li>
+        <li>Awareness of individual differences and medical limitations.</li>
+        <li>Regular content reviews when medical recommendations or evidence change.</li>
+      </ul>
+      <p>We aim to make health education accessible without oversimplifying important medical details.</p>
+
+      <h2 class="section-title" style="margin-top: 80px;">Start Learning About Your Health</h2>
+      <p>Understanding a health condition can make conversations with healthcare professionals more productive and help you recognize which questions deserve attention.</p>
+      <p>Explore our health guides, learn what common medical measurements mean, and discover practical information about managing long-term health.</p>
+      <p style="font-size: 22px; font-weight: 700; color: var(--primary); font-family: 'Newsreader', serif; font-style: italic; margin-top: 32px;">Your health journey starts with better information.</p>
+    </div>
+  </section>
+
+  <!-- MEDICAL DISCLAIMER -->
+  <section style="padding: 40px 24px 80px; background: #fff;">
+    <div class="wrap" style="max-width: 1040px;">
+      <div class="disclaimer block" role="note" aria-label="Medical disclaimer" style="background:#f8fafc;border-radius:20px;padding:40px;border:1px solid var(--border-light);">
+        <div class="d-title" style="font-weight:700;font-size:22px;color:var(--text-dark);display:flex;align-items:center;gap:12px;margin-bottom:20px; font-family:'Newsreader',serif;">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="28" height="28" fill="none" stroke="#1d4ed8" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+          Medical Disclaimer
+        </div>
+        <p style="font-size:16.5px;line-height:1.8;color:var(--text-muted);margin:0">
+          The information provided on HealthDocBrief is intended for general educational and informational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. Health information on this website should not be used to diagnose a medical condition, select medications, or replace an individualized healthcare plan. Always consult a qualified healthcare professional regarding medical symptoms, laboratory results, treatment options, or health concerns. Never ignore professional medical advice or delay seeking care because of information published on this website. If you believe you are experiencing a medical emergency in the United States, call 911 immediately. 
+          <a href="../medical-disclaimer/" style="color:#1d4ed8;font-weight:600">Read the full medical disclaimer</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
@@ -108,5 +984,19 @@
   <div class="btns"><button class="decline" type="button">Decline</button><button class="accept" type="button">Accept</button></div>
 </div>
 <script src="../assets/js/main.js" defer></script>
+
+<script>
+  // FAQ Icon Rotation
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const icon = item.querySelector('span');
+    item.addEventListener('toggle', () => {
+      if (item.open) {
+        icon.style.transform = 'rotate(45deg)';
+      } else {
+        icon.style.transform = 'rotate(0deg)';
+      }
+    });
+  });
+</script>
 </body>
 </html>
