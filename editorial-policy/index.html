@@ -4,23 +4,779 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Editorial Policy | HealthDocBrief</title>
-<meta name="description" content="How HealthDocBrief chooses topics, selects sources, fact-checks articles, handles corrections and separates advertising from editorial content.">
+<meta name="description" content="Learn how HealthDocBrief selects health topics, researches medical information, evaluates scientific evidence, handles corrections, and maintains editorial independence.">
 <link rel="canonical" href="https://healthdocbrief.com/editorial-policy/">
 <meta name="theme-color" content="#0F172A">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HealthDocBrief">
 <meta property="og:title" content="Editorial Policy | HealthDocBrief">
-<meta property="og:description" content="How HealthDocBrief chooses topics, selects sources, fact-checks articles, handles corrections and separates advertising from editorial content.">
+<meta property="og:description" content="Learn how HealthDocBrief selects health topics, researches medical information, evaluates scientific evidence, handles corrections, and maintains editorial independence.">
 <meta property="og:url" content="https://healthdocbrief.com/editorial-policy/">
 <meta property="og:image" content="https://healthdocbrief.com/assets/images/logo/healthdocbrief-stacked.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Editorial Policy | HealthDocBrief">
+<meta name="twitter:description" content="Learn how HealthDocBrief selects health topics, researches medical information, evaluates scientific evidence, handles corrections, and maintains editorial independence.">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="../assets/images/favicon/favicon-32.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/images/favicon/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
 
+<style>
+  /* =========================================================
+     GLOBAL TYPOGRAPHY & RESET
+     ========================================================= */
+  :root {
+    --primary: #1d4ed8;
+    --primary-light: #eff6ff;
+    --dark-bg: #0F172A;
+    --light-bg: #f8fafc;
+    --text-main: #334155;
+    --text-dark: #0F172A;
+    --text-muted: #64748b;
+    --border-light: #e2e8f0;
+  }
+
+  h1, h2, h3, h4, h5, h6, .section-title {
+    font-family: 'Newsreader', serif !important;
+    font-weight: 600 !important;
+    color: var(--text-dark);
+    line-height: 1.2;
+  }
+
+  p, li, span, a, strong, div, label {
+    font-family: 'Manrope', sans-serif;
+  }
+
+  /* =========================================================
+     SECTION & LAYOUT
+     ========================================================= */
+  .policy-section {
+    padding: 96px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .policy-section .wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+  .policy-section.light { background-color: #ffffff; }
+  .policy-section.light-alt { background-color: var(--light-bg); }
+  .policy-section.dark { background-color: var(--dark-bg); color: #cbd5e1; }
+  .policy-section.dark h1,
+  .policy-section.dark h2,
+  .policy-section.dark h3,
+  .policy-section.dark h4 { color: #ffffff; }
+
+  .section-title {
+    font-size: clamp(32px, 4vw, 42px);
+    margin-bottom: 24px;
+  }
+  .section-subtitle {
+    font-size: 18px;
+    color: var(--text-muted);
+    margin-bottom: 48px;
+    line-height: 1.7;
+    max-width: 820px;
+  }
+
+  .content-block p {
+    font-size: 17.5px;
+    line-height: 1.8;
+    margin-bottom: 24px;
+    color: var(--text-main);
+  }
+  .policy-section.dark .content-block p { color: #cbd5e1; }
+
+  /* =========================================================
+     HERO
+     ========================================================= */
+  .policy-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+    padding: 120px 24px 56px;
+    text-align: center;
+  }
+  .policy-hero::before {
+    position: absolute;
+    z-index: -1;
+    top: -390px;
+    left: 50%;
+    width: min(720px, 90vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(96, 165, 250, 0.24) 0%, rgba(191, 219, 254, 0.14) 35%, transparent 70%);
+    filter: blur(8px);
+    transform: translateX(-50%);
+    animation: policyGlow 11s ease-in-out infinite alternate;
+    content: "";
+    pointer-events: none;
+  }
+  .policy-hero .wrap {
+    position: relative;
+    max-width: 920px;
+    margin: 0 auto;
+  }
+  .policy-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 16px;
+    border: 1px solid #dbeafe;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .policy-kicker::before {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #3b82f6;
+    content: "";
+  }
+  .policy-hero h1 {
+    font-size: clamp(2rem, 4.4vw, 3rem);
+    font-weight: 700 !important;
+    color: var(--text-dark);
+    margin: 0 0 24px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .policy-hero h1 span {
+    color: #3b82f6;
+    font-style: italic;
+  }
+  .policy-hero p {
+    font-size: 20px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    max-width: 800px;
+    margin: 0 auto 20px;
+  }
+  .policy-hero .last-updated {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 20px;
+    border: 1px solid var(--border-light);
+    border-radius: 999px;
+    background: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+  @keyframes policyGlow {
+    from { transform: translate(-50%, 0) scale(0.92); opacity: 0.7; }
+    to { transform: translate(-50%, 46px) scale(1.08); opacity: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .policy-hero::before { animation: none; }
+  }
+
+  /* =========================================================
+     TABLE OF CONTENTS
+     ========================================================= */
+  .toc-box {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 32px;
+    margin: -8px auto 0;
+    max-width: 1040px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    position: relative;
+    z-index: 3;
+  }
+  .toc-box h2 {
+    font-size: 22px;
+    margin: 0 0 20px;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: toc;
+  }
+  .toc-grid li {
+    counter-increment: toc;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .toc-grid a {
+    color: var(--text-main);
+    text-decoration: none;
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    padding: 6px 0;
+    transition: color 0.2s ease;
+  }
+  .toc-grid a::before {
+    content: counter(toc, decimal-leading-zero);
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+  .toc-grid a:hover { color: var(--primary); }
+  @media (max-width: 900px) {
+    .toc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 560px) {
+    .toc-grid { grid-template-columns: 1fr; }
+    .toc-box { padding: 24px; }
+  }
+
+  /* =========================================================
+     PRINCIPLE CARDS
+     ========================================================= */
+  .principle-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+  .principle-card {
+    position: relative;
+    overflow: hidden;
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .principle-card::before {
+    position: absolute;
+    top: 0; right: 0; left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #2563eb, #60a5fa);
+    content: "";
+  }
+  .principle-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+  }
+  .principle-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border-radius: 14px;
+    background: var(--primary-light);
+    color: var(--primary);
+    margin-bottom: 18px;
+  }
+  .principle-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+  }
+  .principle-card h3 {
+    font-size: 20px;
+    margin: 0 0 10px;
+  }
+  .principle-card p {
+    font-size: 15.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin: 0;
+  }
+  @media (max-width: 700px) {
+    .principle-grid { grid-template-columns: 1fr; }
+  }
+
+  /* =========================================================
+     CUSTOM LISTS
+     ========================================================= */
+  .custom-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 28px 0;
+    display: grid;
+    gap: 14px;
+  }
+  .custom-list li {
+    position: relative;
+    padding-left: 32px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text-main);
+  }
+  .policy-section.dark .custom-list li { color: #cbd5e1; }
+  .custom-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary);
+  }
+
+  /* =========================================================
+     COUNTRY SOURCE CARDS
+     ========================================================= */
+  .country-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+  .country-card {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+  }
+  .country-card .country-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .country-flag {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
+  }
+  .country-card h3 {
+    font-size: 20px;
+    margin: 0;
+  }
+  .country-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+  }
+  .country-card li {
+    font-size: 15px;
+    color: var(--text-main);
+    line-height: 1.5;
+    padding: 8px 12px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+  }
+  .country-card.intl {
+    grid-column: 1 / -1;
+  }
+  @media (max-width: 700px) {
+    .country-grid { grid-template-columns: 1fr; }
+    .country-card.intl { grid-column: auto; }
+  }
+
+  /* =========================================================
+     TIMELINE (Research & Verification)
+     ========================================================= */
+  .timeline {
+    position: relative;
+    margin-top: 48px;
+    padding-left: 40px;
+  }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 15px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(180deg, #2563eb, #93c5fd);
+    border-radius: 2px;
+  }
+  .timeline-step {
+    position: relative;
+    margin-bottom: 28px;
+  }
+  .timeline-step:last-child { margin-bottom: 0; }
+  .timeline-step::before {
+    content: "";
+    position: absolute;
+    left: -33px;
+    top: 4px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 4px solid var(--primary);
+    box-shadow: 0 0 0 4px #eff6ff;
+    z-index: 1;
+  }
+  .timeline-card {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 24px 28px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  }
+  .timeline-card .step-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 8px;
+  }
+  .timeline-card h3 {
+    font-size: 20px;
+    margin: 0 0 10px;
+  }
+  .timeline-card p {
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin: 0;
+  }
+  @media (max-width: 600px) {
+    .timeline { padding-left: 32px; }
+    .timeline::before { left: 11px; }
+    .timeline-step::before { left: -29px; width: 18px; height: 18px; }
+  }
+
+  /* =========================================================
+     HIGHLIGHT / INFO BOXES
+     ========================================================= */
+  .highlight-box {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+    margin: 32px 0;
+  }
+  .policy-section.dark .highlight-box {
+    background: rgba(255, 255, 255, 0.03);
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  .highlight-box h4 {
+    font-size: 20px;
+    margin: 0 0 12px;
+    color: var(--primary);
+  }
+  .highlight-box p {
+    margin: 0;
+    font-size: 16.5px;
+    line-height: 1.7;
+    color: var(--text-main);
+  }
+  .policy-section.dark .highlight-box p { color: #cbd5e1; }
+  .highlight-box.blue {
+    background: #eff6ff;
+    border-color: #dbeafe;
+  }
+  .highlight-box.blue h4 { color: var(--primary); }
+  .highlight-box.warm {
+    background: #fffbeb;
+    border-color: #fde68a;
+  }
+  .highlight-box.warm h4 { color: #b45309; }
+
+  /* =========================================================
+     TWO-COLUMN INFO SPLIT
+     ========================================================= */
+  .split-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 32px;
+  }
+  .split-card {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+  }
+  .split-card h3 {
+    font-size: 20px;
+    margin: 0 0 14px;
+  }
+  .split-card p {
+    font-size: 15.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin: 0 0 12px;
+  }
+  .split-card p:last-child { margin-bottom: 0; }
+  @media (max-width: 700px) {
+    .split-grid { grid-template-columns: 1fr; }
+  }
+
+  /* =========================================================
+     AI USAGE CARDS
+     ========================================================= */
+  .ai-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .ai-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .ai-item .tick {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border-radius: 8px;
+    background: #ecfdf5;
+    color: #059669;
+    flex-shrink: 0;
+  }
+  .ai-item .tick svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .ai-item p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text-main);
+    line-height: 1.6;
+  }
+  @media (max-width: 600px) {
+    .ai-grid { grid-template-columns: 1fr; }
+  }
+
+  /* =========================================================
+     CHECKLIST
+     ========================================================= */
+  .checklist {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 32px;
+    list-style: none;
+    padding: 0;
+  }
+  .checklist li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    padding: 18px 20px;
+    font-size: 15.5px;
+    color: var(--text-main);
+    line-height: 1.6;
+  }
+  .checklist .check-icon {
+    display: grid;
+    width: 26px;
+    height: 26px;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--primary-light);
+    color: var(--primary);
+    flex-shrink: 0;
+  }
+  .checklist .check-icon svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  @media (max-width: 640px) {
+    .checklist { grid-template-columns: 1fr; }
+  }
+
+  /* =========================================================
+     CONTACT CTA
+     ========================================================= */
+  .cta-section {
+    background: linear-gradient(135deg, #0F172A 0%, #1e3a8a 100%);
+    padding: 80px 24px;
+    text-align: center;
+  }
+  .cta-section .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .cta-section h2 {
+    color: #ffffff;
+    font-size: clamp(28px, 3.6vw, 38px);
+    margin: 0 0 16px;
+  }
+  .cta-section p {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 0 0 28px;
+  }
+  .cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 15px 28px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  .cta-btn.primary {
+    background: #ffffff;
+    color: #0F172A;
+  }
+  .cta-btn.primary:hover {
+    background: #eff6ff;
+    transform: translateY(-2px);
+  }
+  .cta-btn.ghost {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+  .cta-btn.ghost:hover {
+    background: rgba(255, 255, 255, 0.16);
+    transform: translateY(-2px);
+  }
+
+  /* =========================================================
+     COMMITMENT BANNER
+     ========================================================= */
+  .commitment-banner {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    padding: 48px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    text-align: center;
+    margin-top: 40px;
+  }
+  .commitment-banner .brand-line {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--primary);
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    margin: 24px 0 0;
+  }
+
+  /* =========================================================
+     SIDE ANIMATIONS (Editorial-themed icons)
+     ========================================================= */
+  .side-animations {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+  }
+  .side-icon {
+    position: absolute;
+    opacity: 0.07;
+    animation: floatAnim 10s ease-in-out infinite;
+  }
+  .side-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .icon-doc-1 { top: 10%; left: 3%; width: 140px; height: 140px; color: #3b82f6; animation-delay: 0s; }
+  .icon-check-1 { top: 40%; left: 6%; width: 100px; height: 100px; color: #10b981; animation-delay: 2.5s; }
+  .icon-scale-1 { top: 25%; right: 4%; width: 120px; height: 120px; color: #8b5cf6; animation-delay: 1.5s; }
+  .icon-search-1 { top: 70%; right: 3%; width: 130px; height: 130px; color: #0ea5e9; animation-delay: 3.5s; }
+  @keyframes floatAnim {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(8deg); }
+  }
+  @media (max-width: 1200px) {
+    .side-animations { display: none; }
+  }
+
+  /* =========================================================
+     RESPONSIVE
+     ========================================================= */
+  @media (max-width: 768px) {
+    .policy-section { padding: 64px 20px; }
+    .policy-hero { padding: 100px 20px 40px; }
+    .cta-section { padding: 60px 20px; }
+    .commitment-banner { padding: 32px 24px; }
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Editorial Policy | HealthDocBrief",
+  "description": "Learn how HealthDocBrief selects health topics, researches medical information, evaluates scientific evidence, handles corrections, and maintains editorial independence.",
+  "url": "https://healthdocbrief.com/editorial-policy/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HealthDocBrief",
+    "url": "https://healthdocbrief.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://healthdocbrief.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Editorial Policy", "item": "https://healthdocbrief.com/editorial-policy/"}
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,93 +787,920 @@
     <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../briefs/">Briefs</a></li><li><a href="../about/">About</a></li><li><a href="../guest-post-guidelines/">Guest Posts</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
   </div>
 </header>
+
 <main id="main">
-  <section class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><span>Editorial Policy</span></nav>
-    <h1>Editorial Policy</h1>
-    <p class="lead">How we research, write, check and correct our health briefs.</p>
-  </div></section>
-  <div class="page-body"><div class="wrap">
-<p class="meta-line">Last updated: November 30, 2026</p>
-<div class="prose">
-<p>HealthDocBrief publishes health information to help readers understand a topic. This page explains how we choose topics, where our information comes from, how we check it, and how we keep advertising and sponsorship separate from editorial decisions.</p>
 
-<h2>Our purpose</h2>
-<p>We explain health conditions, symptoms, prevention and wellness in clear, plain language. We do not provide diagnosis or personal medical advice. Read our <a href="../medical-disclaimer/">medical disclaimer</a>.</p>
-
-<h2>How we choose topics</h2>
-<p>We focus on questions readers commonly ask and on topics where clear, reliable explanations are useful. We avoid sensational topics, miracle cures and fear-based angles.</p>
-
-<h2>Sources we rely on</h2>
-<p>We aim to base articles on high-quality, publicly available sources, in roughly this order of preference:</p>
-<ol>
-<li>Public health and government agencies, for example the CDC, NIH and MedlinePlus (US), the NHS (UK) and the WHO;</li>
-<li>Professional medical bodies and clinical guidelines;</li>
-<li>Peer-reviewed research, interpreted with care and not overstated from a single study;</li>
-<li>Established, reputable medical institutions and publishers.</li>
-</ol>
-<p>We do not treat forums, social media posts, product pages, press releases or anonymous websites as evidence. Every article lists its main sources at the end.</p>
-
-<h2>Writing standards</h2>
-<ul>
-<li>Plain language, short paragraphs and defined medical terms;</li>
-<li>A key-takeaways summary and a clear &ldquo;when to see a doctor&rdquo; section where relevant;</li>
-<li>No promises of cures, guaranteed results or unproven treatments;</li>
-<li>Honest statements about what is uncertain or still being studied.</li>
-</ul>
-
-<h2>Fact-checking and review</h2>
-<p>Each article is checked against its cited sources before publication. We may use software tools, including AI-assisted tools, to support research or drafting. A human editor reviews and fact-checks every article before it is published, and we are responsible for what we publish. Where an article has been reviewed by a named medical professional, we say so on that article. If it does not say so, it has not been clinically reviewed.</p>
-
-<h2>Updates and corrections</h2>
-<p>Medical guidance changes. We show the published and last-updated dates on every article and aim to revisit articles periodically. If you find an error or outdated information, email <a href="mailto:contact.healthdocbrief@gmail.com">contact.healthdocbrief@gmail.com</a> with the page link. We correct factual errors promptly and note significant corrections on the article.</p>
-
-<h2>Advertising, sponsorship and affiliate links</h2>
-<ul>
-<li>Advertising may appear on the site. Advertisers have no influence over our editorial content.</li>
-<li>Sponsored content, if published, is clearly labelled as sponsored and follows the same accuracy standards.</li>
-<li>If an article contains affiliate links, we disclose this on that article. We do not recommend products only because they pay a commission.</li>
-</ul>
-
-<h2>Guest contributors</h2>
-<p>Guest articles must meet the same standards. See our <a href="../guest-post-guidelines/">guest post guidelines</a>. We may edit, fact-check or decline any submission.</p>
-
-<h2>Contact</h2>
-<p>Questions about our editorial process? Email <a href="mailto:contact.healthdocbrief@gmail.com">contact.healthdocbrief@gmail.com</a>.</p>
-</div>
-<div style="margin-top:44px;max-width:760px"><div class="disclaimer block" role="note" aria-label="Medical disclaimer">
-  <div class="d-title"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>Medical disclaimer</div>
-  <p>The information on HealthDocBrief is provided for general informational and educational purposes only. It is not medical advice, diagnosis or treatment, and it does not create a doctor&ndash;patient relationship. Always talk to a qualified healthcare professional about your own situation. If you think you may have a medical emergency, call your local emergency number immediately (911 in the US, 999 in the UK). <a href="../medical-disclaimer/">Read the full medical disclaimer</a>.</p>
-</div></div>
-  </div></div>
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <img src="../assets/images/logo/healthdocbrief-horizontal-light.svg" alt="HealthDocBrief" width="198" height="38">
-        <p>HealthDocBrief explains health topics in clear, plain language. Our content is for education only and never replaces advice from a qualified healthcare professional.</p>
-      </div>
-      <div><h4>Categories</h4><ul><li><a href="../conditions/">Conditions</a></li><li><a href="../symptoms-guides/">Symptoms &amp; Guides</a></li><li><a href="../prevention/">Prevention</a></li><li><a href="../wellness/">Wellness</a></li><li><a href="../medical-updates/">Medical Updates</a></li></ul></div>
-      <div><h4>Company</h4><ul>
-        <li><a href="../about/">About Us</a></li>
-        <li><a href="../editorial-policy/">Editorial Policy</a></li>
-        <li><a href="../guest-post-guidelines/">Write for Us</a></li>
-        <li><a href="../contact/">Contact Us</a></li></ul></div>
-      <div><h4>Legal</h4><ul>
-        <li><a href="../privacy-policy/">Privacy Policy</a></li>
-        <li><a href="../medical-disclaimer/">Medical Disclaimer</a></li></ul></div>
+  <!-- SIDE ANIMATED ICONS -->
+  <div class="side-animations" aria-hidden="true">
+    <div class="side-icon icon-doc-1">
+      <svg viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/><path d="M14 3.5V8h4M9 12h6M9 16h4"/></svg>
     </div>
-    <div class="footer-base">
-      <span>&copy; <span id="year">2026</span> HealthDocBrief. All rights reserved.</span>
-      <span><a href="mailto:contact.healthdocbrief@gmail.com">contact.healthdocbrief@gmail.com</a></span>
+    <div class="side-icon icon-check-1">
+      <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.2 3.2 7.3 7.5 9.5 4.3-2.2 7.5-5.3 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>
+    </div>
+    <div class="side-icon icon-scale-1">
+      <svg viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l3 7a3 3 0 0 1-6 0z"/></svg>
+    </div>
+    <div class="side-icon icon-search-1">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="policy-hero">
+    <div class="wrap">
+      <span class="policy-kicker">Editorial Standards</span>
+      <h1>Our Standards for Accurate, Clear, Responsible, and <span>Evidence-Informed</span> Health Information</h1>
+      <p>At HealthDocBrief, we believe that understanding health information should not require a medical degree. Our editorial approach is built around accuracy, clarity, transparency, and responsible communication.</p>
+      <p>This Editorial Policy explains how HealthDocBrief selects health topics, researches medical information, evaluates scientific evidence, prepares educational articles, handles corrections, and maintains independence from commercial interests.</p>
+      <span class="last-updated">Last updated: December 2, 2026</span>
+    </div>
+  </section>
+
+  <!-- TABLE OF CONTENTS -->
+  <nav class="toc-box" aria-label="Editorial policy sections">
+    <h2>On This Page</h2>
+    <ol class="toc-grid">
+      <li><a href="#mission">Our Editorial Mission</a></li>
+      <li><a href="#topic-selection">How We Select Topics</a></li>
+      <li><a href="#source-standards">Medical Source Standards</a></li>
+      <li><a href="#research-process">Research &amp; Verification</a></li>
+      <li><a href="#writing-standards">Writing &amp; Readability</a></li>
+      <li><a href="#accuracy">Accuracy &amp; Fact-Checking</a></li>
+      <li><a href="#authorship">Authorship &amp; Credentials</a></li>
+      <li><a href="#ai-usage">Responsible AI Use</a></li>
+      <li><a href="#content-updates">Content Updates</a></li>
+      <li><a href="#corrections">Corrections &amp; Feedback</a></li>
+      <li><a href="#independence">Editorial Independence</a></li>
+      <li><a href="#sponsored">Sponsored &amp; Affiliate Content</a></li>
+      <li><a href="#guest">Guest Contributions</a></li>
+      <li><a href="#safety">Medical Safety</a></li>
+      <li><a href="#accessibility">Accessibility</a></li>
+      <li><a href="#conflicts">Conflicts of Interest</a></li>
+      <li><a href="#evaluation">Evaluating Our Content</a></li>
+      <li><a href="#policy-changes">Policy Changes</a></li>
+    </ol>
+  </nav>
+
+  <!-- INTRODUCTION -->
+  <section class="policy-section light" id="intro">
+    <div class="wrap content-block">
+      <p>Our objective is to help readers understand health conditions, symptoms, prevention, wellness, and medical developments through accessible educational content.</p>
+      <p>We recognize that health information can influence important decisions. For this reason, we aim to communicate established medical knowledge carefully, acknowledge scientific uncertainty, and distinguish general education from individual medical advice.</p>
+    </div>
+  </section>
+
+  <!-- 1. EDITORIAL MISSION -->
+  <section class="policy-section light-alt" id="mission">
+    <div class="wrap content-block">
+      <h2 class="section-title">1. Our Editorial Mission</h2>
+      <p>HealthDocBrief is an independent educational health publication.</p>
+      <p>Our mission is to make complex health information easier to understand without sacrificing accuracy or important medical context.</p>
+      <p>We aim to:</p>
+      <ul class="custom-list">
+        <li>Explain health conditions and medical terminology in everyday language.</li>
+        <li>Make reliable health information easier to navigate.</li>
+        <li>Help readers understand common symptoms, health risks, and preventive measures.</li>
+        <li>Explain medical research without exaggerating its findings.</li>
+        <li>Distinguish established medical knowledge from emerging or uncertain evidence.</li>
+        <li>Encourage informed conversations between readers and qualified healthcare professionals.</li>
+        <li>Provide transparent information about our editorial processes and content limitations.</li>
+      </ul>
+      <div class="highlight-box blue">
+        <p>We do not publish content with the intention of replacing healthcare professionals, diagnosing medical conditions, or directing individual treatment decisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. TOPIC SELECTION -->
+  <section class="policy-section light" id="topic-selection">
+    <div class="wrap content-block">
+      <h2 class="section-title">2. How HealthDocBrief Selects Health Topics</h2>
+      <p>We select topics based on their educational value, relevance, and potential usefulness to readers.</p>
+      <p>Rather than publishing articles simply because a subject is trending, we consider whether the topic can be explained accurately and supported by credible information.</p>
+      <p>Our topic selection process considers:</p>
+
+      <div class="principle-grid">
+        <article class="principle-card">
+          <span class="principle-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3>Reader information needs</h3>
+          <p>Common questions about health conditions, symptoms, prevention, wellness, and medical terminology.</p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01"/></svg>
+          </span>
+          <h3>Public health relevance</h3>
+          <p>Topics associated with disease awareness, preventive healthcare, health education, and population health.</p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+          </span>
+          <h3>Scientific developments</h3>
+          <p>New medical research, updated clinical recommendations, and significant healthcare developments.</p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          </span>
+          <h3>Information gaps</h3>
+          <p>Subjects where existing explanations may be confusing, overly technical, outdated, or difficult for general readers to understand.</p>
+        </article>
+        <article class="principle-card" style="grid-column: 1 / -1;">
+          <span class="principle-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.2 3.2 7.3 7.5 9.5 4.3-2.2 7.5-5.3 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <h3>Practical educational value</h3>
+          <p>Topics that help readers understand when professional medical evaluation may be appropriate.</p>
+        </article>
+      </div>
+
+      <div class="highlight-box warm" style="margin-top: 32px;">
+        <p>We avoid misleading headlines, exaggerated health claims, unnecessary fear, and sensational interpretations of medical research.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SOURCE STANDARDS -->
+  <section class="policy-section light-alt" id="source-standards">
+    <div class="wrap content-block">
+      <h2 class="section-title">3. Our Medical and Scientific Source Standards</h2>
+      <p>The reliability of a health article depends heavily on the quality of its supporting evidence.</p>
+      <p>HealthDocBrief prioritizes authoritative medical organizations, public health agencies, professional clinical guidelines, established research institutions, and peer-reviewed scientific publications.</p>
+      <p>We evaluate sources according to their credibility, relevance, publication date, methodology, and consistency with established medical knowledge.</p>
+
+      <h3 style="font-size: 26px; margin: 40px 0 8px;">Preferred Health Information Sources</h3>
+      <p>Our research may draw on reputable institutions and resources from different countries, including:</p>
+
+      <div class="country-grid">
+        <article class="country-card">
+          <div class="country-head">
+            <span class="country-flag">US</span>
+            <h3>United States</h3>
+          </div>
+          <ul>
+            <li>Centers for Disease Control and Prevention (CDC).</li>
+            <li>National Institutes of Health (NIH).</li>
+            <li>National Library of Medicine (NLM).</li>
+            <li>MedlinePlus.</li>
+            <li>U.S. Food and Drug Administration (FDA).</li>
+            <li>Agency for Healthcare Research and Quality (AHRQ).</li>
+          </ul>
+        </article>
+
+        <article class="country-card">
+          <div class="country-head">
+            <span class="country-flag">UK</span>
+            <h3>United Kingdom</h3>
+          </div>
+          <ul>
+            <li>National Health Service (NHS).</li>
+            <li>National Institute for Health and Care Excellence (NICE).</li>
+            <li>UK Health Security Agency (UKHSA).</li>
+            <li>Medicines and Healthcare products Regulatory Agency (MHRA).</li>
+          </ul>
+        </article>
+
+        <article class="country-card">
+          <div class="country-head">
+            <span class="country-flag">CA</span>
+            <h3>Canada</h3>
+          </div>
+          <ul>
+            <li>Health Canada.</li>
+            <li>Public Health Agency of Canada (PHAC).</li>
+            <li>Canadian Agency for Drugs and Technologies in Health (CADTH).</li>
+          </ul>
+        </article>
+
+        <article class="country-card">
+          <div class="country-head">
+            <span class="country-flag">AU</span>
+            <h3>Australia</h3>
+          </div>
+          <ul>
+            <li>Australian Government Department of Health and Aged Care.</li>
+            <li>Healthdirect Australia.</li>
+            <li>Therapeutic Goods Administration (TGA).</li>
+            <li>National Health and Medical Research Council (NHMRC).</li>
+          </ul>
+        </article>
+
+        <article class="country-card intl">
+          <div class="country-head">
+            <span class="country-flag">INT</span>
+            <h3>International Organizations</h3>
+          </div>
+          <ul>
+            <li>World Health Organization (WHO).</li>
+            <li>Internationally recognized medical and public health research organizations.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="highlight-box blue" style="margin-top: 32px;">
+        <p>These examples represent resources we may consult. Listing an organization does not mean it has reviewed, approved, endorsed, or partnered with HealthDocBrief.</p>
+      </div>
+
+      <h3 style="font-size: 26px; margin: 48px 0 16px;">Peer-Reviewed Medical Research</h3>
+      <p>When relevant, we may consult scientific research published in established peer-reviewed journals and indexed research databases, including PubMed.</p>
+      <p>We consider:</p>
+      <ul class="custom-list">
+        <li>Whether the research is relevant to the subject.</li>
+        <li>Whether the study design is appropriate for its research question.</li>
+        <li>Whether the sample size and limitations affect interpretation.</li>
+        <li>Whether the findings are consistent with other research.</li>
+        <li>Whether the results have been independently replicated.</li>
+        <li>Whether the research has been corrected, retracted, or superseded.</li>
+      </ul>
+      <p>A single study is not automatically treated as proof of a medical claim.</p>
+      <p>Where appropriate, we give greater consideration to systematic reviews, meta-analyses, established clinical guidelines, and broader bodies of scientific evidence.</p>
+
+      <div class="highlight-box warm">
+        <h4>Sources We Do Not Treat as Medical Evidence</h4>
+        <p>Social media posts, anonymous websites, discussion forums, promotional product pages, unsupported testimonials, and commercial marketing claims are not sufficient evidence for medical statements.</p>
+        <p style="margin-top: 12px;">They may sometimes help identify questions readers are asking, but important medical claims must be independently checked against reliable sources.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RESEARCH PROCESS -->
+  <section class="policy-section light" id="research-process">
+    <div class="wrap content-block">
+      <h2 class="section-title">4. How We Research and Verify Health Articles</h2>
+      <p>HealthDocBrief aims to follow a structured research and verification process.</p>
+
+      <div class="timeline">
+        <div class="timeline-step">
+          <div class="timeline-card">
+            <span class="step-label">Step 1</span>
+            <h3>Define the Subject</h3>
+            <p>We establish what the article should explain, identify the main reader questions, and determine the boundaries of the topic.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-card">
+            <span class="step-label">Step 2</span>
+            <h3>Identify Reliable Sources</h3>
+            <p>We search for relevant medical guidelines, government health information, professional recommendations, and scientific publications.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-card">
+            <span class="step-label">Step 3</span>
+            <h3>Evaluate the Evidence</h3>
+            <p>We examine whether the available information is current, relevant, supported by appropriate research, and consistent with other authoritative sources.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-card">
+            <span class="step-label">Step 4</span>
+            <h3>Prepare the Explanation</h3>
+            <p>We organize the information into understandable sections, define medical terminology, and avoid unnecessary technical language.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-card">
+            <span class="step-label">Step 5</span>
+            <h3>Check Important Claims</h3>
+            <p>Medical statements, statistics, treatment descriptions, and safety-related information are checked against their supporting references.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-card">
+            <span class="step-label">Step 6</span>
+            <h3>Review the Complete Article</h3>
+            <p>Before publication, the article should be evaluated for factual accuracy, readability, clarity, source quality, misleading statements, and appropriate medical disclaimers.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-card">
+            <span class="step-label">Step 7</span>
+            <h3>Publish and Maintain</h3>
+            <p>Published content may be reviewed again when new evidence, updated guidelines, significant research findings, or credible correction reports become available.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box blue" style="margin-top: 40px;">
+        <p>The purpose of this process is to make HealthDocBrief articles understandable without presenting uncertain information as established medical fact.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WRITING STANDARDS -->
+  <section class="policy-section light-alt" id="writing-standards">
+    <div class="wrap content-block">
+      <h2 class="section-title">5. Writing and Readability Standards</h2>
+      <p>Medical information can become difficult to understand when it contains unexplained terminology or overly complicated explanations.</p>
+      <p>HealthDocBrief aims to make educational articles accessible to readers with different levels of health knowledge.</p>
+      <p>Our writing standards include:</p>
+      <ul class="custom-list">
+        <li>Use clear, conversational American English as the default writing style.</li>
+        <li>Explain medical terms when they first appear.</li>
+        <li>Prefer concise paragraphs and descriptive headings.</li>
+        <li>Use lists when they make complex information easier to follow.</li>
+        <li>Explain technical concepts without changing their medical meaning.</li>
+        <li>Avoid unnecessary repetition and keyword stuffing.</li>
+        <li>Use accurate descriptions rather than exaggerated claims.</li>
+        <li>Separate established evidence from emerging research.</li>
+        <li>Provide useful context for medical statistics and percentages.</li>
+        <li>Explain relevant limitations when evidence is incomplete.</li>
+      </ul>
+      <p>We aim to create content that is useful to readers in the United States, United Kingdom, Canada, Australia, and other English-speaking regions.</p>
+      <p>Where healthcare systems, medical terminology, emergency numbers, or official recommendations differ between countries, we aim to identify the relevant location rather than presenting one country's guidance as universally applicable.</p>
+    </div>
+  </section>
+
+  <!-- 6. ACCURACY & FACT-CHECKING -->
+  <section class="policy-section light" id="accuracy">
+    <div class="wrap content-block">
+      <h2 class="section-title">6. Medical Accuracy and Fact-Checking</h2>
+      <p>Accuracy is a central editorial responsibility at HealthDocBrief.</p>
+      <p>We aim to verify important medical claims before publication and avoid presenting unsupported information as fact.</p>
+      <p>Our fact-checking considerations include:</p>
+      <ul class="custom-list">
+        <li>Whether the information agrees with reliable medical references.</li>
+        <li>Whether the article accurately represents its cited research.</li>
+        <li>Whether medical statistics include sufficient context.</li>
+        <li>Whether recommendations are attributed to appropriate authorities.</li>
+        <li>Whether a study's limitations are acknowledged.</li>
+        <li>Whether information may have become outdated.</li>
+        <li>Whether the headline accurately reflects the article's actual content.</li>
+      </ul>
+      <div class="highlight-box warm">
+        <p>We do not intentionally publish miracle-cure claims, guaranteed treatment outcomes, fabricated research findings, or misleading medical promises.</p>
+      </div>
+
+      <h3 style="font-size: 26px; margin: 40px 0 16px;">Medical Review Versus Editorial Review</h3>
+      <p>Editorial review and professional medical review are different processes.</p>
+      <div class="split-grid">
+        <div class="split-card">
+          <h3>Editorial Review</h3>
+          <p>An editorial review focuses on writing quality, clarity, structure, source consistency, and responsible presentation.</p>
+        </div>
+        <div class="split-card">
+          <h3>Medical Review</h3>
+          <p>A medical review involves evaluation by an appropriately qualified healthcare professional with relevant expertise.</p>
+        </div>
+      </div>
+      <p style="margin-top: 24px;">HealthDocBrief will identify a medical reviewer on an article only when that professional has actually completed the stated review.</p>
+      <div class="highlight-box blue">
+        <p>We do not imply that an article has been clinically reviewed simply because it cites medical research or references established healthcare organizations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. AUTHORSHIP -->
+  <section class="policy-section light-alt" id="authorship">
+    <div class="wrap content-block">
+      <h2 class="section-title">7. Author Information and Professional Credentials</h2>
+      <p>Transparency about authorship is important in health publishing.</p>
+      <p>Articles should identify their actual author or responsible editorial team.</p>
+      <p>Where author biographies are provided, they should accurately describe the person's background and relevant experience.</p>
+      <div class="highlight-box warm">
+        <p>We do not invent medical degrees, professional licenses, institutional affiliations, clinical experience, or research credentials.</p>
+      </div>
+      <p>Guest contributors are expected to provide truthful information about their professional background.</p>
+      <p>Any professional qualifications displayed on HealthDocBrief should be verifiable and relevant to the claims being made about the contributor.</p>
+    </div>
+  </section>
+
+  <!-- 8. AI USAGE -->
+  <section class="policy-section light" id="ai-usage">
+    <div class="wrap content-block">
+      <h2 class="section-title">8. Responsible Use of Artificial Intelligence</h2>
+      <p>HealthDocBrief may use digital tools, including artificial intelligence, to support certain editorial tasks.</p>
+      <p>Potential uses may include:</p>
+
+      <div class="ai-grid">
+        <div class="ai-item">
+          <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <p>Organizing research notes.</p>
+        </div>
+        <div class="ai-item">
+          <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <p>Improving grammar and readability.</p>
+        </div>
+        <div class="ai-item">
+          <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <p>Developing article outlines.</p>
+        </div>
+        <div class="ai-item">
+          <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <p>Identifying topics that require further research.</p>
+        </div>
+        <div class="ai-item">
+          <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <p>Supporting content organization.</p>
+        </div>
+        <div class="ai-item">
+          <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <p>Assisting with editorial consistency.</p>
+        </div>
+      </div>
+
+      <div class="highlight-box warm" style="margin-top: 32px;">
+        <h4>Important limitations</h4>
+        <p>AI-generated information is not treated as an independent medical authority. AI tools can produce incorrect statements, fabricated references, outdated recommendations, or misleading interpretations of research.</p>
+        <p style="margin-top: 12px;">For this reason, medical claims and references must be checked against reliable sources rather than accepted solely because an AI tool generated them.</p>
+      </div>
+
+      <p>We remain responsible for the content published under the HealthDocBrief name.</p>
+      <p>We do not use AI assistance as a substitute for qualified clinical judgment or claim that automated tools provide medical approval.</p>
+    </div>
+  </section>
+
+  <!-- 9. CONTENT UPDATES -->
+  <section class="policy-section light-alt" id="content-updates">
+    <div class="wrap content-block">
+      <h2 class="section-title">9. Content Updates and Medical Information Changes</h2>
+      <p>Medical knowledge evolves as research develops and professional recommendations change.</p>
+      <p>An article that was accurate when originally published may eventually require clarification, additional context, or revision.</p>
+      <p>HealthDocBrief aims to review published articles when there is a meaningful reason to do so.</p>
+      <p>Potential reasons for an update include:</p>
+      <ul class="custom-list">
+        <li>Revised clinical guidelines.</li>
+        <li>Updated public health recommendations.</li>
+        <li>Newly established scientific evidence.</li>
+        <li>Significant changes in medication or safety information.</li>
+        <li>Discovery of an inaccurate or incomplete statement.</li>
+        <li>New information that changes the interpretation of an important health topic.</li>
+      </ul>
+      <p>Where appropriate, we display original publication and last-updated dates.</p>
+      <div class="highlight-box blue">
+        <p>An updated date should represent a meaningful content change, not merely a minor formatting adjustment.</p>
+      </div>
+      <p>We do not claim that every article is continuously monitored or reviewed on a fixed schedule unless such a process has actually been established.</p>
+    </div>
+  </section>
+
+  <!-- 10. CORRECTIONS -->
+  <section class="policy-section light" id="corrections">
+    <div class="wrap content-block">
+      <h2 class="section-title">10. Corrections and Reader Feedback</h2>
+      <p>Readers play an important role in identifying information that may require attention.</p>
+      <p>If you notice an inaccurate statement, outdated medical guidance, broken reference, or unclear explanation, we encourage you to contact our editorial team.</p>
+      <p>Send correction requests to: <a href="mailto:contact.healthdocbrief@gmail.com" style="color: var(--primary); font-weight: 600;">contact.healthdocbrief@gmail.com</a></p>
+      <p>Please include:</p>
+      <ul class="custom-list">
+        <li>The article URL.</li>
+        <li>The specific statement or section.</li>
+        <li>An explanation of the concern.</li>
+        <li>Supporting research or an authoritative reference, if available.</li>
+      </ul>
+      <p>Our editorial team will assess the reported issue and determine whether a correction, clarification, or additional explanation is appropriate.</p>
+      <p>Significant corrections should be reflected transparently in the relevant article when appropriate.</p>
+      <div class="highlight-box blue">
+        <p>We do not guarantee that every suggested change will be accepted. Corrections are evaluated according to supporting evidence and editorial relevance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. EDITORIAL INDEPENDENCE -->
+  <section class="policy-section light-alt" id="independence">
+    <div class="wrap content-block">
+      <h2 class="section-title">11. Editorial Independence and Advertising</h2>
+      <p>HealthDocBrief aims to maintain a clear distinction between editorial decisions and commercial interests.</p>
+      <p>Advertising, sponsorship, affiliate relationships, and other commercial arrangements should not determine the medical conclusions or educational recommendations presented in independent editorial content.</p>
+      <p>Our standards include:</p>
+      <ul class="custom-list">
+        <li>Advertising must be distinguishable from independent editorial content.</li>
+        <li>Sponsored content must be clearly identified.</li>
+        <li>Commercial partnerships do not automatically represent medical endorsement.</li>
+        <li>Advertisers do not receive automatic authority over editorial conclusions.</li>
+        <li>Affiliate relationships should be disclosed where applicable.</li>
+        <li>Product-related claims must not be presented as established medical facts without appropriate supporting evidence.</li>
+      </ul>
+      <div class="highlight-box warm">
+        <p>We reserve the right to reject commercial proposals that conflict with our editorial principles or educational purpose.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. SPONSORED CONTENT -->
+  <section class="policy-section light" id="sponsored">
+    <div class="wrap content-block">
+      <h2 class="section-title">12. Sponsored Content and Affiliate Relationships</h2>
+      <p>Sponsored material may be considered when it is relevant to the website's audience and consistent with our editorial standards.</p>
+      <p>Any sponsored article or commercial placement should be clearly identified so readers can distinguish paid content from independent editorial information.</p>
+      <p>Where affiliate links are used, an appropriate disclosure should explain that HealthDocBrief may receive a commission if a reader makes a qualifying purchase through those links.</p>
+      <div class="highlight-box blue">
+        <p>A commercial relationship does not establish that a product, service, treatment, or organization is medically recommended by HealthDocBrief.</p>
+      </div>
+      <p>We do not intend to make unsupported health claims to promote commercial products.</p>
+    </div>
+  </section>
+
+  <!-- 13. GUEST CONTRIBUTIONS -->
+  <section class="policy-section light-alt" id="guest">
+    <div class="wrap content-block">
+      <h2 class="section-title">13. Guest Contributions and External Authors</h2>
+      <p>HealthDocBrief may accept relevant contributions from external writers and subject-matter experts.</p>
+      <p>All guest submissions are expected to follow our editorial standards.</p>
+      <p>We consider:</p>
+      <ul class="custom-list">
+        <li>Originality and educational value.</li>
+        <li>Accuracy of medical statements.</li>
+        <li>Quality of supporting references.</li>
+        <li>Appropriate author attribution.</li>
+        <li>Clear and responsible language.</li>
+        <li>Compliance with our guest contribution requirements.</li>
+      </ul>
+      <p>We may edit submissions for clarity, structure, accuracy, and consistency.</p>
+      <p>We may also request additional references, clarification, or revisions before considering publication.</p>
+      <div class="highlight-box blue">
+        <p>Submission does not guarantee acceptance or publication. For further details, please visit our <a href="../guest-post-guidelines/" style="color: var(--primary); font-weight: 600;">Guest Post Guidelines</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. MEDICAL SAFETY -->
+  <section class="policy-section light" id="safety">
+    <div class="wrap content-block">
+      <h2 class="section-title">14. Medical Safety and Reader Responsibility</h2>
+      <p>HealthDocBrief provides general health education, not individualized medical care.</p>
+      <p>Our articles are not intended to diagnose conditions, prescribe medication, determine treatment plans, or replace consultations with qualified healthcare professionals.</p>
+      <p>We aim to distinguish general information from advice that requires an understanding of an individual's medical history, examination, and clinical circumstances.</p>
+      <p>When relevant, articles should explain when professional medical evaluation may be appropriate and identify urgent warning signs using reliable medical references.</p>
+      <p>Readers should seek appropriate healthcare guidance for personal medical concerns.</p>
+      <div class="highlight-box warm">
+        <p>In an emergency, contact the local emergency service rather than waiting for an online response.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15. ACCESSIBILITY -->
+  <section class="policy-section light-alt" id="accessibility">
+    <div class="wrap content-block">
+      <h2 class="section-title">15. Accessibility and Inclusive Health Communication</h2>
+      <p>We believe useful health information should be understandable to people with different educational backgrounds, reading abilities, and levels of medical knowledge.</p>
+      <p>HealthDocBrief aims to:</p>
+      <ul class="custom-list">
+        <li>Use understandable language without oversimplifying important medical details.</li>
+        <li>Avoid stigmatizing descriptions of medical conditions.</li>
+        <li>Discuss health subjects respectfully.</li>
+        <li>Explain technical terms and abbreviations.</li>
+        <li>Avoid unnecessary assumptions about a reader's background.</li>
+        <li>Provide context when health recommendations differ between populations.</li>
+        <li>Use clear headings and logical article structures.</li>
+      </ul>
+      <p>We recognize that health risks and recommendations may vary according to age, medical history, location, and other individual circumstances.</p>
+      <div class="highlight-box blue">
+        <p>Our general educational content should not be interpreted as a personalized recommendation for every reader.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16. CONFLICTS OF INTEREST -->
+  <section class="policy-section light" id="conflicts">
+    <div class="wrap content-block">
+      <h2 class="section-title">16. Conflicts of Interest and Editorial Transparency</h2>
+      <p>Editorial credibility depends on readers being able to understand potential commercial or professional interests connected with published content.</p>
+      <p>Where relevant, we aim to disclose material relationships that could reasonably affect how readers interpret an article.</p>
+      <p>Contributors should disclose relevant financial, professional, or organizational relationships associated with the subject they are writing about.</p>
+      <div class="highlight-box warm">
+        <p>We do not intend to present paid endorsements as independent medical opinions.</p>
+      </div>
+      <p>If a potential conflict affects the reliability or independence of a contribution, we may request additional disclosure, editorial changes, or decline the content.</p>
+    </div>
+  </section>
+
+  <!-- 17. READER EVALUATION CHECKLIST -->
+  <section class="policy-section light-alt" id="evaluation">
+    <div class="wrap content-block">
+      <h2 class="section-title">17. How Readers Can Evaluate Our Health Content</h2>
+      <p>We encourage readers to look beyond a headline when evaluating health information.</p>
+      <p>Useful questions include:</p>
+
+      <ul class="checklist">
+        <li>
+          <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <span>Who wrote the article?</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <span>Is a medical reviewer identified?</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <span>When was the article published or updated?</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <span>Are reliable medical sources provided?</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <span>Does the article explain uncertainty and research limitations?</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <span>Are commercial relationships disclosed?</span>
+        </li>
+        <li>
+          <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+          <span>Does the information distinguish general education from personal medical advice?</span>
+        </li>
+      </ul>
+
+      <p style="margin-top: 28px;">These questions can help readers assess the quality and context of online health information, including content published outside HealthDocBrief.</p>
+    </div>
+  </section>
+
+  <!-- 18. POLICY CHANGES -->
+  <section class="policy-section light" id="policy-changes">
+    <div class="wrap content-block">
+      <h2 class="section-title">18. Policy Changes and Editorial Accountability</h2>
+      <p>Editorial practices may evolve as medical research, publishing standards, technology, and public health communication develop.</p>
+      <p>HealthDocBrief may update this policy to clarify existing procedures, introduce additional standards, or reflect changes in how our editorial team works.</p>
+      <p>We aim to keep the published policy consistent with our actual practices.</p>
+      <p>Readers who have questions about our editorial standards or wish to report an issue may contact us directly.</p>
+    </div>
+  </section>
+
+  <!-- 19. CONTACT -->
+  <section class="policy-section light-alt" id="contact">
+    <div class="wrap content-block">
+      <h2 class="section-title">19. Contact the HealthDocBrief Editorial Team</h2>
+      <p>We welcome relevant questions, correction requests, feedback, and professional enquiries about our editorial approach.</p>
+
+      <div class="split-grid">
+        <div class="split-card">
+          <h3>Publication</h3>
+          <p>HealthDocBrief</p>
+          <p><strong>Website:</strong> <a href="https://healthdocbrief.com/" style="color: var(--primary); font-weight: 600;">https://healthdocbrief.com/</a></p>
+          <p><strong>Editorial contact:</strong> <a href="mailto:contact.healthdocbrief@gmail.com" style="color: var(--primary); font-weight: 600;">contact.healthdocbrief@gmail.com</a></p>
+        </div>
+        <div class="split-card">
+          <h3>How to Reach the Right Team</h3>
+          <p>For article corrections, please include the article URL and relevant supporting information.</p>
+          <p>For professional contributions, please include your background and the subject of your proposed contribution.</p>
+          <p>For general questions, use a clear email subject so your enquiry can be understood more easily.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR COMMITMENT -->
+  <section class="policy-section light">
+    <div class="wrap content-block">
+      <h2 class="section-title">Our Commitment</h2>
+      <p>HealthDocBrief is committed to making health information clearer, more accessible, and more transparent.</p>
+      <p>We believe responsible health publishing requires more than writing articles. It requires careful research, honest communication, appropriate source selection, clear correction practices, and respect for the limits of general medical information.</p>
+      <p>Our editorial principles are intended to help readers understand not only what we publish, but also how we approach the information behind it.</p>
+
+      <div class="commitment-banner">
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin: 0 auto 16px; display: block;"><path d="M12 3 4.5 6v5.5c0 4.2 3.2 7.3 7.5 9.5 4.3-2.2 7.5-5.3 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <p class="brand-line">HealthDocBrief — Clear Health Information, Better Understanding.</p>
+        <p style="margin-top: 8px; font-size: 14px; color: var(--text-muted);">Last updated: December 2, 2026</p>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a href="../" aria-label="HealthDocBrief Home">
+        <img
+          src="../assets/images/logo/healthdocbrief-horizontal.svg"
+          alt="HealthDocBrief"
+          width="208"
+          height="40"
+        >
+      </a>
+      <p>
+        Clear, accessible, and evidence-informed health information
+        to help readers make better-informed health decisions.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="../">Home</a></li>
+        <li><a href="../briefs/">Health Briefs</a></li>
+        <li><a href="../about/">About Us</a></li>
+        <li><a href="../guest-post-guidelines/">Guest Posts</a></li>
+        <li><a href="../contact/">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h3>Editorial &amp; Policies</h3>
+      <ul>
+        <li><a href="./">Editorial Policy</a></li>
+        <li><a href="../privacy-policy/">Privacy Policy</a></li>
+        <li><a href="../medical-disclaimer/">Medical Disclaimer</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>Editorial enquiries and corrections:</p>
+      <a href="mailto:contact.healthdocbrief@gmail.com">
+        contact.healthdocbrief@gmail.com
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="wrap">
+      <p>
+        &copy; 2026 HealthDocBrief. All rights reserved.
+      </p>
+      <p>
+        HealthDocBrief provides general educational information
+        and does not replace professional medical advice.
+      </p>
     </div>
   </div>
 </footer>
-<div class="consent" id="consent" role="dialog" aria-label="Cookie consent" hidden>
-  <p>We use cookies to run the site and, with your permission, to understand usage and show ads. You can accept or decline non-essential cookies. See our <a href="../privacy-policy/">Privacy Policy</a>.</p>
-  <div class="btns"><button class="decline" type="button">Decline</button><button class="accept" type="button">Accept</button></div>
-</div>
-<script src="../assets/js/main.js" defer></script>
+
+<!-- BACK TO TOP -->
+<a
+  href="#main"
+  class="back-to-top"
+  aria-label="Back to top"
+  title="Back to top"
+>
+  &uarr;
+</a>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  // Mobile navigation
+  const navToggle = document.querySelector(".nav-toggle");
+  const navigation = document.querySelector("#site-nav");
+
+  if (navToggle && navigation) {
+    navToggle.addEventListener("click", function () {
+      const expanded =
+        navToggle.getAttribute("aria-expanded") === "true";
+
+      navToggle.setAttribute("aria-expanded", String(!expanded));
+      navigation.classList.toggle("open", !expanded);
+    });
+
+    navigation.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navToggle.setAttribute("aria-expanded", "false");
+        navigation.classList.remove("open");
+      });
+    });
+  }
+
+  // Back-to-top visibility
+  const backToTop = document.querySelector(".back-to-top");
+
+  if (backToTop) {
+    window.addEventListener("scroll", function () {
+      backToTop.classList.toggle(
+        "visible",
+        window.scrollY > 400
+      );
+    });
+  }
+});
+</script>
+
+<style>
+/* FOOTER */
+.site-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 64px 24px 0;
+}
+
+.site-footer .wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 40px;
+  padding-bottom: 48px;
+}
+
+.footer-brand img {
+  max-width: 208px;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+
+.footer-brand p,
+.footer-contact p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #94a3b8;
+  margin-top: 20px;
+}
+
+.site-footer h3 {
+  color: #ffffff;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.footer-links a,
+.footer-contact a {
+  color: #cbd5e1;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  overflow-wrap: anywhere;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #60a5fa;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding: 24px 0;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 5px 0;
+}
+
+/* BACK TO TOP */
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.25s ease;
+  z-index: 999;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 900px) {
+  .footer-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .site-footer {
+    padding: 48px 20px 0;
+  }
+
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+  }
+}
+</style>
+
 </body>
 </html>
