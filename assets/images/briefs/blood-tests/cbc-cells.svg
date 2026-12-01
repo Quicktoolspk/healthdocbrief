@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" rx="24" fill="#F8FAFC"/>
+  <text x="600" y="82" fill="#0F172A" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">The three main blood cell types</text>
+  <g>
+    <rect x="55" y="128" width="340" height="470" rx="22" fill="#fff" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="225" cy="313" r="104" fill="#FECACA"/>
+    <circle cx="225" cy="313" r="61" fill="#EF4444"/>
+    <ellipse cx="194" cy="283" rx="26" ry="14" fill="#FCA5A5" fill-opacity=".72"/>
+    <circle cx="151" cy="229" r="22" fill="#FCA5A5"/>
+    <circle cx="292" cy="244" r="22" fill="#FCA5A5"/>
+    <circle cx="302" cy="371" r="22" fill="#FCA5A5"/>
+    <circle cx="153" cy="387" r="22" fill="#FCA5A5"/>
+    <text x="225" y="490" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Red blood cells</text>
+    <text x="225" y="530" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Carry oxygen around the body</text>
+  </g>
+  <g>
+    <rect x="430" y="128" width="340" height="470" rx="22" fill="#fff" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="600" cy="313" r="104" fill="#DBEAFE"/>
+    <path d="M548 303c-21-35 22-48 38-25 20-40 56-3 40 18 42 13 13 54-14 40-12 42-56 26-48-3-37 10-49-20-16-30Z" fill="#fff" stroke="#60A5FA" stroke-width="7"/>
+    <circle cx="589" cy="304" r="24" fill="#2563EB"/>
+    <circle cx="546" cy="260" r="8" fill="#93C5FD"/>
+    <circle cx="657" cy="350" r="9" fill="#93C5FD"/>
+    <text x="600" y="490" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">White blood cells</text>
+    <text x="600" y="530" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Help the body fight infection</text>
+  </g>
+  <g>
+    <rect x="805" y="128" width="340" height="470" rx="22" fill="#fff" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="975" cy="313" r="104" fill="#FEF3C7"/>
+    <path d="m933 265 24-16 18 17-5 24-25 7-14-13 2-19Zm59 3 19-14 23 14-4 23-22 8-18-11 2-20Zm-77 55 18-16 22 12 1 23-19 15-22-11v-23Zm63 3 20-17 22 15-2 23-23 11-17-12v-20Zm-27 53 18-15 20 11 2 22-19 15-21-10v-23Z" fill="#F59E0B"/>
+    <circle cx="944" cy="275" r="7" fill="#FDE68A"/>
+    <circle cx="1007" cy="282" r="7" fill="#FDE68A"/>
+    <circle cx="951" cy="365" r="7" fill="#FDE68A"/>
+    <text x="975" y="490" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Platelets</text>
+    <text x="975" y="530" fill="#475569" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Help blood form clots</text>
+  </g>
+</svg>
