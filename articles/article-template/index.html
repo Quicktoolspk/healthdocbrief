@@ -3,47 +3,659 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARTICLE TITLE | HealthDocBrief</title>
-<meta name="description" content="Write a 140-160 character summary of the article here.">
-<link rel="canonical" href="https://healthdocbrief.com/articles/ARTICLE-SLUG/">
+<title>Heart and Metabolic Conditions: What the Numbers Mean and Healthy Habits | HealthDocBrief</title>
+<meta name="description" content="Understand cholesterol, blood sugar, blood pressure and other common health markers. Learn how these measurements are evaluated and which everyday habits support better cardiovascular and metabolic health.">
+<link rel="canonical" href="https://healthdocbrief.com/conditions/heart-metabolic-conditions-what-numbers-mean.html">
 <meta name="theme-color" content="#0F172A">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HealthDocBrief">
-<meta property="og:title" content="ARTICLE TITLE | HealthDocBrief">
-<meta property="og:description" content="Write a 140-160 character summary of the article here.">
-<meta property="og:url" content="https://healthdocbrief.com/articles/ARTICLE-SLUG/">
-<meta property="og:image" content="https://healthdocbrief.com/assets/images/logo/healthdocbrief-stacked.png">
+<meta property="og:title" content="Heart and Metabolic Conditions: What the Numbers Mean and Healthy Habits">
+<meta property="og:description" content="Understand cholesterol, blood sugar, blood pressure and other common health markers. Learn how these measurements are evaluated and which everyday habits support better cardiovascular and metabolic health.">
+<meta property="og:url" content="https://healthdocbrief.com/conditions/heart-metabolic-conditions-what-numbers-mean.html">
+<meta property="og:image" content="https://healthdocbrief.com/assets/images/blog/05.webp">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Heart and Metabolic Conditions: What the Numbers Mean and Healthy Habits">
+<meta name="twitter:description" content="Understand cholesterol, blood sugar, blood pressure and other common health markers. Learn how these measurements are evaluated and which everyday habits support better cardiovascular and metabolic health.">
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="../../assets/images/favicon/favicon-32.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/favicon/favicon-32.png">
 <link rel="apple-touch-icon" href="../../assets/images/favicon/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/style.css">
-<meta name="robots" content="noindex, nofollow">
+
+<style>
+  /* =========================================================
+     GLOBAL TYPOGRAPHY & RESET (Based on Reference Image)
+     ========================================================= */
+  
+  :root {
+    --primary: #1d4ed8;
+    --primary-light: #eff6ff;
+    --dark-bg: #0F172A;
+    --light-bg: #f8fafc;
+    --text-main: #334155;
+    --text-dark: #0F172A;
+    --text-muted: #64748b;
+    --border-light: #e2e8f0;
+  }
+
+  /* Force Serif Font for all Headings to match the image */
+  h1, h2, h3, h4, h5, h6, .section-title {
+    font-family: 'Newsreader', serif !important;
+    font-weight: 600 !important;
+    color: var(--text-dark);
+    line-height: 1.2;
+  }
+
+  p, li, span, a, strong, div {
+    font-family: 'Manrope', sans-serif;
+  }
+
+  /* =========================================================
+     SECTION & LAYOUT SPACING
+     ========================================================= */
+  
+  .cond-section {
+    padding: 96px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .cond-section .wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cond-section.light { background-color: #ffffff; }
+  .cond-section.light-alt { background-color: var(--light-bg); }
+  .cond-section.dark { background-color: var(--dark-bg); color: #cbd5e1; }
+  
+  .cond-section.dark h1, 
+  .cond-section.dark h2, 
+  .cond-section.dark h3, 
+  .cond-section.dark h4 { color: #ffffff; }
+
+  .section-title {
+    font-size: clamp(32px, 4vw, 42px);
+    margin-bottom: 32px;
+  }
+
+  .section-subtitle {
+    font-size: 18px;
+    color: var(--text-muted);
+    margin-bottom: 48px;
+    line-height: 1.7;
+    max-width: 800px;
+  }
+
+  .content-block p {
+    font-size: 17.5px;
+    line-height: 1.8;
+    margin-bottom: 24px;
+    color: var(--text-main);
+  }
+  .cond-section.dark .content-block p { color: #cbd5e1; }
+
+  /* =========================================================
+     ARTICLE HERO
+     ========================================================= */
+  .article-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+    padding: 120px 24px 48px;
+    text-align: center;
+  }
+  .article-hero::before {
+    position: absolute;
+    z-index: -1;
+    top: -390px;
+    left: 50%;
+    width: min(720px, 90vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(96, 165, 250, 0.24) 0%, rgba(191, 219, 254, 0.14) 35%, transparent 70%);
+    filter: blur(8px);
+    transform: translateX(-50%);
+    animation: condHeroGlow 11s ease-in-out infinite alternate;
+    content: "";
+    pointer-events: none;
+  }
+  .article-hero .wrap {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .article-hero .category-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 14px;
+    border: 1px solid #dbeafe;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .article-hero .category-label::before {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #3b82f6;
+    content: "";
+  }
+  .article-hero h1 {
+    font-size: clamp(2rem, 4.4vw, 3rem);
+    font-weight: 700 !important;
+    color: var(--text-dark);
+    margin: 0 0 24px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .article-hero .article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 28px;
+    font-size: 15px;
+    color: var(--text-muted);
+  }
+  .article-hero .article-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .article-hero .article-meta svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  @keyframes condHeroGlow {
+    from { transform: translate(-50%, 0) scale(0.92); opacity: 0.7; }
+    to { transform: translate(-50%, 46px) scale(1.08); opacity: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .article-hero::before { animation: none; }
+  }
+
+  /* =========================================================
+     BREADCRUMBS
+     ========================================================= */
+  .breadcrumbs {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+  .breadcrumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 8px;
+  }
+  .breadcrumbs li:not(:last-child)::after {
+    content: "/";
+    margin-left: 8px;
+    color: #cbd5e1;
+  }
+  .breadcrumbs a {
+    color: var(--primary);
+    text-decoration: none;
+  }
+  .breadcrumbs a:hover { text-decoration: underline; }
+
+  /* =========================================================
+     ARTICLE BODY
+     ========================================================= */
+  .article-body {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 24px 96px;
+  }
+  .article-body .content-block p {
+    font-size: 17.5px;
+    line-height: 1.8;
+    margin-bottom: 24px;
+    color: var(--text-main);
+  }
+
+  /* Evidence Snapshot */
+  .evidence-snapshot {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 32px;
+    margin: 40px 0;
+  }
+  .evidence-snapshot h3 {
+    font-size: 22px;
+    margin: 0 0 20px;
+    color: var(--text-dark);
+  }
+  .evidence-snapshot table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+  }
+  .evidence-snapshot th,
+  .evidence-snapshot td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+  .evidence-snapshot th {
+    width: 180px;
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+  .evidence-snapshot tr:last-child th,
+  .evidence-snapshot tr:last-child td {
+    border-bottom: none;
+  }
+
+  /* Key Takeaways */
+  .key-takeaways {
+    background: var(--primary-light);
+    border-radius: 20px;
+    padding: 32px;
+    margin: 40px 0;
+  }
+  .key-takeaways h3 {
+    font-size: 22px;
+    margin: 0 0 20px;
+    color: var(--text-dark);
+  }
+  .key-takeaways ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 14px;
+  }
+  .key-takeaways li {
+    position: relative;
+    padding-left: 28px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text-main);
+  }
+  .key-takeaways li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary);
+  }
+
+  /* Table of Contents */
+  .toc {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 24px 32px;
+    margin: 40px 0;
+  }
+  .toc h3 {
+    font-size: 20px;
+    margin: 0 0 16px;
+    color: var(--text-dark);
+  }
+  .toc ol {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 8px;
+  }
+  .toc li {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .toc a {
+    color: var(--primary);
+    text-decoration: none;
+  }
+  .toc a:hover { text-decoration: underline; }
+
+  /* Custom Lists */
+  .custom-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 32px 0;
+    display: grid;
+    gap: 16px;
+  }
+  .custom-list li {
+    position: relative;
+    padding-left: 32px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text-main);
+  }
+  .cond-section.dark .custom-list li { color: #cbd5e1; }
+  .custom-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary);
+  }
+
+  /* Highlight Boxes */
+  .highlight-box {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(15,23,42,.04);
+    margin: 40px 0;
+  }
+  .cond-section.dark .highlight-box {
+    background: rgba(255,255,255,0.03);
+    border-color: rgba(255,255,255,0.1);
+  }
+
+  /* Category Numbered Headings */
+  .cat-number-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 28px;
+    margin: 64px 0 24px;
+  }
+  .cat-number-title .num {
+    background: var(--primary-light);
+    color: var(--primary);
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Manrope', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  /* FAQ Accordion */
+  .faq-item {
+    background: #fff;
+    border-radius: 16px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border-light);
+    overflow: hidden;
+  }
+  .faq-q {
+    padding: 24px 32px;
+    font-size: 19px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+  }
+  .faq-q::-webkit-details-marker { display: none; }
+  .faq-a {
+    padding: 0 32px 24px;
+    font-size: 16.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* Author & Editorial Box */
+  .author-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 32px;
+    margin: 40px 0;
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+  }
+  .author-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+  .author-box h4 {
+    font-size: 20px;
+    margin: 0 0 8px;
+  }
+  .author-box p {
+    font-size: 15.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin: 0 0 12px;
+  }
+  .author-box a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .author-box a:hover { text-decoration: underline; }
+
+  /* References */
+  .references-list {
+    padding-left: 24px;
+    margin: 24px 0;
+    display: grid;
+    gap: 18px;
+  }
+  .references-list li {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text-main);
+  }
+  .references-list a {
+    color: var(--primary);
+    word-break: break-word;
+  }
+  .references-list .ref-note {
+    display: block;
+    font-size: 14.5px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Questions Box */
+  .questions-box {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 32px;
+    margin: 40px 0;
+  }
+  .questions-box h3 {
+    font-size: 22px;
+    margin: 0 0 16px;
+  }
+  .questions-box ol {
+    padding-left: 20px;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+  }
+  .questions-box li {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text-main);
+  }
+
+  /* Emergency Box */
+  .emergency-box {
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
+    border-left: 4px solid #e11d48;
+    border-radius: 16px;
+    padding: 24px 32px;
+    margin: 40px 0;
+  }
+  .emergency-box h4 {
+    font-size: 22px;
+    margin: 0 0 12px;
+    color: #be123c;
+  }
+  .emergency-box p {
+    margin: 0;
+    font-size: 16.5px;
+    color: #881337;
+    line-height: 1.7;
+  }
+
+  /* Related Articles */
+  .related-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 32px;
+  }
+  .related-card {
+    background: #fff;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 28px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: block;
+  }
+  .related-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(15,23,42,.08);
+  }
+  .related-card h4 {
+    font-size: 19px;
+    margin: 0 0 10px;
+    color: var(--text-dark);
+  }
+  .related-card p {
+    font-size: 15px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin: 0;
+  }
+  @media (max-width: 640px) {
+    .related-grid { grid-template-columns: 1fr; }
+    .author-box { flex-direction: column; }
+    .evidence-snapshot th { width: auto; display: block; padding-bottom: 4px; border-bottom: none; }
+    .evidence-snapshot td { display: block; padding-top: 4px; }
+  }
+
+  /* SIDE ANIMATIONS */
+  .side-animations {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+  }
+  .side-icon {
+    position: absolute;
+    opacity: 0.08;
+    animation: floatAnim 10s ease-in-out infinite;
+  }
+  .side-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .icon-heart-1 { top: 10%; left: 3%; width: 140px; height: 140px; color: #ef4444; animation-delay: 0s; }
+  .icon-pulse-1 { top: 40%; left: 6%; width: 100px; height: 100px; color: #3b82f6; animation-delay: 2.5s; }
+  .icon-shield-1 { top: 25%; right: 4%; width: 120px; height: 120px; color: #10b981; animation-delay: 1.5s; }
+  .icon-steth-1 { top: 70%; right: 3%; width: 130px; height: 130px; color: #8b5cf6; animation-delay: 3.5s; }
+  @keyframes floatAnim {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(10deg); }
+  }
+  @media (max-width: 1200px) {
+    .side-animations { display: none; }
+  }
+
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .cond-section { padding: 64px 20px; }
+    .article-hero { padding: 100px 20px 32px; }
+    .article-body { padding: 0 20px 64px; }
+    .evidence-snapshot, .key-takeaways, .toc, .highlight-box, .questions-box { padding: 24px; }
+    .faq-q { padding: 18px 24px; font-size: 17px; }
+    .faq-a { padding: 0 24px 18px; }
+  }
+</style>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "headline": "ARTICLE TITLE (max ~110 characters)",
-      "description": "One or two sentence summary, same as the meta description.",
-      "image": "https://healthdocbrief.com/assets/images/logo/healthdocbrief-stacked.png",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-01-01",
-      "author": { "@type": "Person", "name": "AUTHOR NAME", "url": "https://healthdocbrief.com/authors/editorial-team/" },
-      "publisher": { "@type": "Organization", "name": "HealthDocBrief", "logo": { "@type": "ImageObject", "url": "https://healthdocbrief.com/assets/images/logo/healthdocbrief-horizontal.png" } },
-      "mainEntityOfPage": "https://healthdocbrief.com/articles/ARTICLE-SLUG/"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://healthdocbrief.com/" },
-        { "@type": "ListItem", "position": 2, "name": "CATEGORY NAME", "item": "https://healthdocbrief.com/CATEGORY-SLUG/" },
-        { "@type": "ListItem", "position": 3, "name": "ARTICLE TITLE" }
-      ]
+  "@type": "Article",
+  "headline": "Heart and Metabolic Conditions: What the Numbers Mean and Healthy Habits",
+  "description": "Understand cholesterol, blood sugar, blood pressure and other common health markers. Learn how these measurements are evaluated and which everyday habits support better cardiovascular and metabolic health.",
+  "image": "https://healthdocbrief.com/assets/images/blog/05.webp",
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-01-15",
+  "author": {
+    "@type": "Organization",
+    "name": "HealthDocBrief Editorial Team",
+    "url": "https://healthdocbrief.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HealthDocBrief",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://healthdocbrief.com/assets/images/logo/healthdocbrief-stacked.png"
     }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://healthdocbrief.com/conditions/heart-metabolic-conditions-what-numbers-mean.html"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://healthdocbrief.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Conditions", "item": "https://healthdocbrief.com/conditions/"},
+    {"@type": "ListItem", "position": 3, "name": "Heart and Metabolic Conditions: What the Numbers Mean and Healthy Habits", "item": "https://healthdocbrief.com/conditions/heart-metabolic-conditions-what-numbers-mean.html"}
   ]
 }
 </script>
@@ -54,106 +666,391 @@
   <div class="wrap header-inner">
     <a class="brand" href="../../" aria-label="HealthDocBrief home"><img src="../../assets/images/logo/healthdocbrief-horizontal.svg" alt="HealthDocBrief" width="208" height="40"></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../../" aria-current="page">Home</a></li><li><a href="../../briefs/">Briefs</a></li><li><a href="../../about/">About</a></li><li><a href="../../guest-post-guidelines/">Guest Posts</a></li><li><a href="../../contact/">Contact</a></li></ul></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../../">Home</a></li><li><a href="../../briefs/" aria-current="page">Briefs</a></li><li><a href="../../about/">About</a></li><li><a href="../../guest-post-guidelines/">Guest Posts</a></li><li><a href="../../contact/">Contact</a></li></ul></nav>
   </div>
 </header>
+
 <main id="main">
-  <section class="page-hero"><div class="wrap article-head">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../CATEGORY-SLUG/">Category Name</a><span aria-hidden="true">/</span><span>Article title</span></nav>
-    <a class="tag" href="../../CATEGORY-SLUG/">Category Name</a>
-    <h1 style="margin-top:12px">ARTICLE TITLE: A clear, specific headline</h1>
-    <p class="lead">One or two plain-language sentences that tell the reader what they will learn.</p>
-    <div class="article-meta">
-      <span>By <strong><a href="../../authors/editorial-team/">AUTHOR NAME</a></strong></span>
-      <span>Published <time datetime="2026-01-01">January 1, 2026</time></span>
-      <span>Updated <time datetime="2026-01-01">January 1, 2026</time></span>
-      <span data-reading-time>5 min read</span>
-      <!-- Optional, only if a qualified professional really reviewed it: <span>Medically reviewed by <strong>Dr. Name, Credentials</strong></span> -->
+
+  <!-- SIDE ANIMATED ICONS -->
+  <div class="side-animations" aria-hidden="true">
+    <div class="side-icon icon-heart-1">
+      <svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
     </div>
-  </div></section>
+    <div class="side-icon icon-pulse-1">
+      <svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+    </div>
+    <div class="side-icon icon-shield-1">
+      <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+    </div>
+    <div class="side-icon icon-steth-1">
+      <svg viewBox="0 0 24 24"><path d="M6 9v3a4 4 0 0 0 8 0V9M10 17v2a4 4 0 0 0 8 0v-1"/><circle cx="18" cy="15" r="2"/><circle cx="6" cy="6" r="2"/></svg>
+    </div>
+  </div>
 
-  <div class="page-body"><div class="wrap article-wrap">
-    <article>
-      <div class="disclaimer block" style="margin-bottom:28px" role="note" aria-label="Medical disclaimer">
-  <div class="d-title"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>Medical disclaimer</div>
-  <p>The information on HealthDocBrief is provided for general informational and educational purposes only. It is not medical advice, diagnosis or treatment, and it does not create a doctor&ndash;patient relationship. Always talk to a qualified healthcare professional about your own situation. If you think you may have a medical emergency, call your local emergency number immediately (911 in the US, 999 in the UK).</p>
-</div>
+  <!-- BREADCRUMBS -->
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../../">Home</a></li>
+      <li><a href="../../conditions/">Conditions</a></li>
+      <li aria-current="page">Heart and Metabolic Conditions: What the Numbers Mean and Healthy Habits</li>
+    </ol>
+  </nav>
 
-      <div class="ad-slot ad-slot--leaderboard" data-slot="top" hidden></div>
-
-      <div class="article-body">
-        <div class="takeaways">
-          <h2 class="no-toc">Key takeaways</h2>
-          <ul>
-            <li>First key point in one sentence.</li>
-            <li>Second key point in one sentence.</li>
-            <li>Third key point in one sentence.</li>
-          </ul>
-        </div>
-
-        <p>Opening paragraph: say what the topic is and why it matters, in plain language.</p>
-
-        <h2>What is [topic]?</h2>
-        <p>Short, clear explanation. Define any medical term the first time you use it.</p>
-
-        <h2>Common signs or causes</h2>
-        <ul>
-          <li>Point one</li>
-          <li>Point two</li>
-          <li>Point three</li>
-        </ul>
-
-        <div class="ad-slot ad-slot--inline" data-slot="inline-1" hidden></div>
-
-        <h2>What you can do</h2>
-        <p>Practical, general information. Avoid personal medical instructions.</p>
-
-        <div class="see-doctor">
-          <h2 class="no-toc">When to see a doctor</h2>
-          <p>Describe the warning signs that mean the reader should seek care. For emergencies, say to call 911 (US) or 999 (UK).</p>
-        </div>
-
-        <h2>Frequently asked questions</h2>
-        <h3>Question one?</h3>
-        <p>Short answer.</p>
-
-        <div class="sources">
-          <h2 class="no-toc">Sources</h2>
-          <ol>
-            <li>Organization name. Page title. Year. URL</li>
-            <li>Organization name. Page title. Year. URL</li>
-          </ol>
-        </div>
-
-        <div class="ad-slot ad-slot--inline" data-slot="bottom" hidden></div>
-
-        <aside class="author-box" aria-label="About the author">
-          <div class="avatar" aria-hidden="true">HB</div>
-          <div>
-            <h3>About AUTHOR NAME</h3>
-            <p>Two sentences about the author: who they are and what they cover. Include qualifications only if they are real. <a href="../../authors/editorial-team/">More about our editorial team</a>.</p>
-          </div>
-        </aside>
-
-        <section class="related" aria-labelledby="related-title">
-          <h2 id="related-title">Related articles</h2>
-          <div class="post-grid">
-            <article class="post"><div class="post-body"><span class="tag">Category</span><h3><a href="../../ARTICLE-SLUG-1/">Related article title one</a></h3><p>One-line description.</p></div></article>
-            <article class="post"><div class="post-body"><span class="tag">Category</span><h3><a href="../../ARTICLE-SLUG-2/">Related article title two</a></h3><p>One-line description.</p></div></article>
-            <article class="post"><div class="post-body"><span class="tag">Category</span><h3><a href="../../ARTICLE-SLUG-3/">Related article title three</a></h3><p>One-line description.</p></div></article>
-          </div>
-        </section>
+  <!-- ARTICLE HERO -->
+  <section class="article-hero">
+    <div class="wrap">
+      <span class="category-label">Heart &amp; Metabolic Health</span>
+      <h1>Heart and Metabolic Conditions: What the Numbers Mean and Healthy Habits</h1>
+      <div class="article-meta">
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          8 min read
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 2v4M16 2v4M4 10h16"/></svg>
+          Published January 15, 2026
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          By HealthDocBrief Editorial Team
+        </span>
       </div>
-    </article>
+    </div>
+  </section>
 
-    <aside class="sidebar" aria-label="Sidebar">
-      <div class="side-card"><h2>On this page</h2><ul id="toc-list"></ul></div>
-      <div class="ad-slot ad-slot--sidebar" data-slot="sidebar" hidden></div>
-      <div class="side-card"><h2>Explore</h2><ul>
-        <li><a href="../../conditions/">Conditions</a></li><li><a href="../../symptoms-guides/">Symptoms &amp; Guides</a></li><li><a href="../../prevention/">Prevention</a></li><li><a href="../../wellness/">Wellness</a></li><li><a href="../../medical-updates/">Medical Updates</a></li></ul></div>
-    </aside>
-  </div></div>
+  <!-- ARTICLE BODY -->
+  <article class="article-body">
+    <div class="content-block">
+
+      <!-- Medical Disclaimer -->
+      <div class="highlight-box" style="border-color: #dbeafe; background: #f8fafc; margin-top: 0;">
+        <p style="margin: 0; font-size: 15.5px; color: var(--text-muted);">
+          <strong>Medical disclaimer:</strong> This article is for general educational purposes only and does not replace advice from a qualified healthcare professional. Always consult your doctor or another qualified clinician about your individual health.
+        </p>
+      </div>
+
+      <!-- Evidence Snapshot -->
+      <div class="evidence-snapshot">
+        <h3>Evidence Snapshot</h3>
+        <table>
+          <tr>
+            <th>Evidence status</th>
+            <td>Established</td>
+          </tr>
+          <tr>
+            <th>Information scope</th>
+            <td>General adults in the United States and other English-speaking countries</td>
+          </tr>
+          <tr>
+            <th>Research basis</th>
+            <td>Clinical guidelines, public health recommendations, and peer-reviewed studies</td>
+          </tr>
+          <tr>
+            <th>Evidence verification date</th>
+            <td>January 2026</td>
+          </tr>
+          <tr>
+            <th>Important limitations</th>
+            <td>Individual health needs vary. This overview does not replace personalized medical evaluation, diagnosis, or treatment planning.</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- Key Takeaways -->
+      <div class="key-takeaways">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Heart and metabolic conditions are closely connected, and one health problem can influence the development of another.</li>
+          <li>Blood pressure, cholesterol, and blood sugar are common health markers that provide useful information when interpreted together.</li>
+          <li>No single measurement tells the whole story. Healthcare professionals consider your medical history, family history, lifestyle, and other risk factors.</li>
+          <li>Sustainable eating habits, regular physical activity, adequate sleep, and avoiding tobacco can support cardiovascular and metabolic health.</li>
+          <li>Routine medical checkups and recommended screening can help identify health concerns before complications develop.</li>
+        </ul>
+      </div>
+
+      <!-- Table of Contents -->
+      <div class="toc">
+        <h3>What This Guide Covers</h3>
+        <ol>
+          <li><a href="#heart-metabolic-connection">The heart and metabolic connection</a></li>
+          <li><a href="#blood-pressure">Blood pressure</a></li>
+          <li><a href="#cholesterol">Cholesterol</a></li>
+          <li><a href="#blood-sugar">Blood sugar</a></li>
+          <li><a href="#healthy-habits">Healthy habits that support heart and metabolic health</a></li>
+          <li><a href="#questions">Questions to discuss with your healthcare provider</a></li>
+          <li><a href="#when-to-seek-care">When to seek medical care</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+          <li><a href="#sources">Sources and further reading</a></li>
+        </ol>
+      </div>
+
+      <p>Understanding cholesterol, blood sugar, blood pressure, and other common health markers can help you make more informed decisions about your health. These measurements are often discussed separately, but they are closely related. Changes in one area can influence others, and together they provide a more complete picture of cardiovascular and metabolic health.</p>
+
+      <p>This guide explains what these numbers mean, how healthcare professionals evaluate them, and which everyday habits support better heart and metabolic health. It also highlights what the evidence does not establish, so you can approach health information with realistic expectations.</p>
+
+      <!-- Section 1 -->
+      <h2 id="heart-metabolic-connection" class="section-title" style="margin-top: 64px;">The Heart and Metabolic Connection</h2>
+      <p>Heart and metabolic conditions affect how the body manages blood circulation, cholesterol, blood glucose, blood pressure, and energy. These conditions often develop through a combination of genetics, lifestyle factors, aging, and other medical influences.</p>
+      <p>Some common conditions in this category include:</p>
+      <ul class="custom-list">
+        <li><strong>Heart disease:</strong> A group of conditions that affect the heart and its ability to function properly.</li>
+        <li><strong>High blood pressure (hypertension):</strong> A condition in which blood consistently pushes against artery walls with excessive force.</li>
+        <li><strong>High cholesterol:</strong> An imbalance of blood lipids that can contribute to plaque buildup in arteries.</li>
+        <li><strong>Type 2 diabetes:</strong> A chronic condition that affects how the body uses insulin and regulates blood glucose.</li>
+        <li><strong>Prediabetes:</strong> A condition in which blood glucose levels are higher than normal but not yet within the diabetes range.</li>
+        <li><strong>Metabolic syndrome:</strong> A combination of health risk factors that increases the likelihood of developing cardiovascular disease and type 2 diabetes.</li>
+      </ul>
+
+      <div class="highlight-box">
+        <h4 style="font-size: 20px; margin: 0 0 12px; color: var(--primary);">Why these conditions matter</h4>
+        <p style="margin: 0; font-size: 16.5px;">Heart and metabolic health are closely connected. For example, diabetes can increase cardiovascular risk, while excess body weight and physical inactivity can contribute to both high blood pressure and insulin resistance.</p>
+      </div>
+
+      <p>Understanding these connections can help people recognize why managing one health marker may benefit several aspects of overall health. Explore our guides to understand how blood pressure, cholesterol, blood sugar, and other health markers work together.</p>
+
+      <!-- Section 2 -->
+      <h2 id="blood-pressure" class="section-title" style="margin-top: 64px;">Blood Pressure</h2>
+      <p>Blood pressure measures the force of blood against the walls of your arteries. A reading contains two numbers:</p>
+      <ul class="custom-list">
+        <li><strong>Systolic pressure:</strong> The upper number, which measures pressure when the heart contracts.</li>
+        <li><strong>Diastolic pressure:</strong> The lower number, which measures pressure when the heart relaxes between beats.</li>
+      </ul>
+      <p>Blood pressure is recorded in millimeters of mercury (mm Hg). High blood pressure, also known as hypertension, often develops without obvious symptoms. Regular measurements can help identify changes before complications develop.</p>
+
+      <!-- Section 3 -->
+      <h2 id="cholesterol" class="section-title" style="margin-top: 64px;">Cholesterol</h2>
+      <p>Cholesterol is a waxy substance that the body needs to build cells and produce certain hormones. However, unhealthy blood lipid levels can increase cardiovascular risk. A lipid panel may include:</p>
+      <ul class="custom-list">
+        <li><strong>LDL cholesterol:</strong> Often called bad cholesterol because elevated levels can contribute to plaque buildup in arteries.</li>
+        <li><strong>HDL cholesterol:</strong> Often called good cholesterol because it helps transport cholesterol away from arteries.</li>
+        <li><strong>Triglycerides:</strong> A type of fat found in the blood that can contribute to cardiovascular risk when elevated.</li>
+        <li><strong>Total cholesterol:</strong> A measurement of cholesterol in the blood.</li>
+      </ul>
+      <p>A healthcare professional considers the complete lipid profile alongside personal risk factors rather than relying on one number alone.</p>
+
+      <!-- Section 4 -->
+      <h2 id="blood-sugar" class="section-title" style="margin-top: 64px;">Blood Sugar</h2>
+      <p>Blood glucose, commonly called blood sugar, is the main type of sugar circulating in the bloodstream. Your body uses glucose as an important energy source. Insulin helps move glucose from the bloodstream into cells. When insulin production or insulin response becomes impaired, blood glucose levels can rise.</p>
+      <p>Healthcare professionals commonly use these tests to evaluate glucose regulation:</p>
+      <ul class="custom-list">
+        <li>Fasting blood glucose test</li>
+        <li>Hemoglobin A1C test</li>
+        <li>Oral glucose tolerance test</li>
+        <li>Random blood glucose test</li>
+      </ul>
+      <p>The A1C test is particularly useful because it estimates average blood glucose levels over approximately the previous three months.</p>
+
+      <div class="highlight-box" style="border-color: #3b82f6;">
+        <h4 style="font-size: 22px; margin: 0 0 12px; color: var(--primary);">Why One Health Number Does Not Tell the Whole Story</h4>
+        <p style="margin: 0; font-size: 16.5px;">Imagine two adults who receive the same blood pressure reading during a doctor's appointment. One person may have a history of diabetes, while the other has no known medical conditions. Their overall cardiovascular risk may be different even though the measurement is identical.</p>
+      </div>
+      <p>This is why healthcare professionals consider multiple factors, including age and family history, blood pressure patterns, cholesterol levels, blood glucose results, smoking history, physical activity, existing medical conditions, and current medications. Health measurements are most useful when interpreted as part of a complete health picture.</p>
+
+      <!-- Section 5 -->
+      <h2 id="healthy-habits" class="section-title" style="margin-top: 64px;">Healthy Habits That Support Heart and Metabolic Health</h2>
+      <p>Not every health condition can be prevented. Genetics, age, and certain medical circumstances are outside an individual's control. However, several everyday habits can help reduce the risk of certain chronic diseases.</p>
+
+      <h3 style="font-size: 26px; margin: 32px 0 16px; color: var(--primary);">Nutrition and Dietary Changes</h3>
+      <p>A balanced eating pattern can support cardiovascular and metabolic health. Practical approaches include:</p>
+      <ul class="custom-list">
+        <li>Eating more vegetables and whole fruits.</li>
+        <li>Choosing whole grains more often.</li>
+        <li>Including lean protein sources.</li>
+        <li>Selecting foods rich in dietary fiber.</li>
+        <li>Limiting excessive sodium.</li>
+        <li>Reducing frequent consumption of sugar-sweetened beverages.</li>
+        <li>Choosing healthier sources of dietary fats.</li>
+      </ul>
+      <p>The DASH eating plan and Mediterranean-style eating patterns are two approaches frequently discussed in cardiovascular health education. The most appropriate eating pattern depends on individual medical needs and preferences.</p>
+
+      <h3 style="font-size: 26px; margin: 32px 0 16px; color: var(--primary);">Physical Activity</h3>
+      <p>Regular physical activity supports heart health, insulin sensitivity, blood pressure regulation, and weight management. For most adults, general U.S. physical activity recommendations include at least 150 minutes of moderate-intensity aerobic activity each week, or 75 minutes of vigorous activity, together with muscle-strengthening activities on at least two days. People with existing medical conditions should discuss suitable exercise plans with their healthcare professionals.</p>
+
+      <h3 style="font-size: 26px; margin: 32px 0 16px; color: var(--primary);">Sleep and Stress Management</h3>
+      <p>Sleep is an important part of overall health. Most adults should aim for approximately seven to nine hours of sleep each night. Insufficient sleep may affect appetite regulation, blood glucose control, blood pressure, and cardiovascular health. Stress management strategies may include regular physical activity, relaxation techniques, consistent sleep schedules, and appropriate mental health support.</p>
+
+      <h3 style="font-size: 26px; margin: 32px 0 16px; color: var(--primary);">Medication Management</h3>
+      <p>Prescription medications may help control blood pressure, cholesterol, blood glucose, inflammation, or other medical problems. Examples include antihypertensive medications for high blood pressure, statins and other lipid-lowering medications for certain cholesterol conditions, diabetes medications to improve blood glucose management, and other medications selected according to the patient's diagnosis.</p>
+      <p>Medication decisions should always be made with a qualified healthcare professional. Patients should not stop, change, or adjust prescribed medications without discussing the decision with their healthcare team.</p>
+
+      <!-- Research in Context -->
+      <h2 class="section-title" style="margin-top: 64px;">Research in Context</h2>
+      <p>The relationship between heart and metabolic health has been studied extensively. Large observational studies have consistently found that elevated blood pressure, abnormal cholesterol levels, and impaired blood glucose regulation are associated with higher cardiovascular risk. Clinical trials have also shown that lifestyle interventions and certain medications can reduce the likelihood of developing complications such as heart attack and stroke.</p>
+      <p>However, it is important to understand the limits of this research. Many studies are observational, meaning they identify associations rather than prove cause and effect. For example, physical inactivity is linked to higher cardiovascular risk, but other factors such as diet, stress, and genetics also contribute. Randomized controlled trials provide stronger evidence for cause and effect, but they often focus on specific populations and may not reflect every individual's circumstances.</p>
+      <p>Clinical guidelines from organizations such as the American Heart Association and the American Diabetes Association synthesize this evidence into practical recommendations. These guidelines are regularly updated as new research emerges.</p>
+
+      <!-- What the Evidence Does Not Establish -->
+      <h2 class="section-title" style="margin-top: 64px;">What the Evidence Does Not Establish</h2>
+      <p>Health information is sometimes oversimplified in popular media. It is important to recognize what current evidence does not establish:</p>
+      <ul class="custom-list">
+        <li><strong>No single food or supplement has been proven to prevent or cure heart disease.</strong> Claims about miracle foods or supplements should be treated with skepticism.</li>
+        <li><strong>Correlation is not causation.</strong> Just because two health measures are associated does not mean one directly causes the other.</li>
+        <li><strong>Individual results may vary.</strong> Research findings describe averages across groups and may not apply precisely to your personal situation.</li>
+        <li><strong>Evidence about specific targets continues to evolve.</strong> Blood pressure and cholesterol targets, for example, have changed over time as new research has become available.</li>
+        <li><strong>Long-term effects of some interventions remain uncertain.</strong> While lifestyle changes are generally beneficial, the precise long-term impact of every specific dietary pattern or exercise regimen requires further study.</li>
+      </ul>
+
+      <!-- Questions to Discuss -->
+      <div class="questions-box" id="questions">
+        <h3>Questions to Discuss With Your Healthcare Provider</h3>
+        <p style="font-size: 16px; color: var(--text-muted); margin: 0 0 16px;">Consider bringing these questions to your next medical appointment:</p>
+        <ol>
+          <li>What do my blood pressure, cholesterol, and blood glucose numbers mean together?</li>
+          <li>Based on my family history and other risk factors, which screening tests are appropriate for me?</li>
+          <li>How often should I monitor these health markers at home?</li>
+          <li>What lifestyle changes would have the greatest impact on my personal health profile?</li>
+          <li>Are there any medications or supplements I should avoid based on my current health status?</li>
+          <li>What symptoms should prompt me to seek medical attention sooner rather than later?</li>
+        </ol>
+      </div>
+
+      <!-- When to Seek Medical Care -->
+      <h2 id="when-to-seek-care" class="section-title" style="margin-top: 64px;">When to Seek Medical Care</h2>
+      <p>Schedule a medical appointment if you experience:</p>
+      <ul class="custom-list">
+        <li>Persistent or unexplained fatigue</li>
+        <li>Frequent thirst or urination</li>
+        <li>Repeated abnormal blood pressure readings</li>
+        <li>Unexplained weight changes</li>
+        <li>Persistent blurred vision</li>
+        <li>Numbness or tingling</li>
+        <li>Symptoms that interfere with normal daily activities</li>
+      </ul>
+
+      <div class="emergency-box">
+        <h4>Recognize medical emergencies</h4>
+        <p>Call 911 in the United States if you or someone nearby experiences severe chest pain or pressure, severe difficulty breathing, sudden weakness on one side of the body, sudden difficulty speaking, or other potentially life-threatening symptoms. Do not wait for symptoms to improve or attempt to drive yourself to the hospital during a suspected emergency.</p>
+      </div>
+
+      <!-- FAQ -->
+      <h2 id="faq" class="section-title" style="margin-top: 64px;">Frequently Asked Questions</h2>
+      
+      <div style="margin-top: 32px;">
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">What is the connection between heart disease and diabetes? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Type 2 diabetes is associated with increased cardiovascular risk. Elevated blood glucose over time can damage blood vessels and nerves, contributing to heart disease and other complications. Many people with diabetes also have other risk factors such as high blood pressure and abnormal cholesterol levels.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">Can lifestyle changes really make a difference? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Yes. Nutrition, physical activity, sleep, tobacco avoidance, and weight management can support the treatment of many chronic conditions. However, lifestyle changes do not replace necessary medications or professional medical care. They work best as part of a comprehensive plan developed with your healthcare team.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">How often should I have my blood pressure checked? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Blood pressure should be checked at most routine medical visits. The optimal frequency depends on your age, current blood pressure, and other risk factors. People with hypertension may need more frequent monitoring. Your healthcare professional can advise on an appropriate schedule.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">What is the difference between LDL and HDL cholesterol? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">LDL cholesterol is often called bad cholesterol because elevated levels can contribute to plaque buildup in arteries. HDL cholesterol is often called good cholesterol because it helps transport cholesterol away from arteries. However, recent research suggests HDL is more complex than previously thought, and raising HDL does not necessarily reduce cardiovascular risk.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">Do I need to fast for cholesterol and blood sugar tests? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Fasting requirements depend on the specific test. Some cholesterol tests may not require fasting, while fasting blood glucose and some lipid panels traditionally do. Follow the instructions provided by your healthcare professional and testing laboratory.</div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary class="faq-q">What are the warning signs of a medical emergency related to heart health? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
+          <div class="faq-a">Seek emergency care immediately for severe chest pain or pressure, severe difficulty breathing, sudden weakness on one side of the body, sudden difficulty speaking, or other potentially life-threatening symptoms. In the United States, call 911. Do not wait for symptoms to improve.</div>
+        </details>
+      </div>
+
+      <!-- Sources -->
+      <h2 id="sources" class="section-title" style="margin-top: 64px;">Sources and Further Reading</h2>
+      <p>HealthDocBrief uses authoritative sources to support educational content. Below is a selection of resources that provide reliable information on heart and metabolic health:</p>
+      
+      <ul class="references-list">
+        <li>
+          <strong>American Heart Association.</strong> "What Is Blood Pressure?" 
+          <a href="https://www.heart.org/en/health-topics/high-blood-pressure" target="_blank" rel="noopener">heart.org</a>.
+          <span class="ref-note">Provides comprehensive patient education on blood pressure measurement and management.</span>
+        </li>
+        <li>
+          <strong>Centers for Disease Control and Prevention (CDC).</strong> "High Blood Pressure." 
+          <a href="https://www.cdc.gov/bloodpressure/" target="_blank" rel="noopener">cdc.gov</a>.
+          <span class="ref-note">U.S. public health guidance on hypertension prevalence, risk factors, and prevention.</span>
+        </li>
+        <li>
+          <strong>National Heart, Lung, and Blood Institute (NHLBI).</strong> "Blood Cholesterol." 
+          <a href="https://www.nhlbi.nih.gov/health/blood-cholesterol" target="_blank" rel="noopener">nhlbi.nih.gov</a>.
+          <span class="ref-note">Detailed information on cholesterol types, testing, and management.</span>
+        </li>
+        <li>
+          <strong>Centers for Disease Control and Prevention (CDC).</strong> "Diabetes Basics." 
+          <a href="https://www.cdc.gov/diabetes/basics/" target="_blank" rel="noopener">cdc.gov</a>.
+          <span class="ref-note">U.S. diabetes statistics, risk factors, and prevention resources.</span>
+        </li>
+        <li>
+          <strong>MedlinePlus (U.S. National Library of Medicine).</strong> "Metabolic Syndrome." 
+          <a href="https://medlineplus.gov/metabolicsyndrome.html" target="_blank" rel="noopener">medlineplus.gov</a>.
+          <span class="ref-note">Plain-language overview of metabolic syndrome and related health markers.</span>
+        </li>
+        <li>
+          <strong>American Diabetes Association.</strong> "Standards of Care in Diabetes." 
+          <a href="https://diabetesjournals.org/care/issue" target="_blank" rel="noopener">diabetesjournals.org</a>.
+          <span class="ref-note">Clinical practice guidelines for diabetes diagnosis and management.</span>
+        </li>
+      </ul>
+
+      <!-- Author Box -->
+      <div class="author-box">
+        <div class="author-avatar" aria-hidden="true">H</div>
+        <div>
+          <h4>HealthDocBrief Editorial Team</h4>
+          <p>HealthDocBrief explains health topics in clear, plain language. Our content is for education only and never replaces advice from a qualified healthcare professional. We draw on authoritative medical sources and clinical guidelines to create responsible health information.</p>
+          <a href="../../about/">About the Editorial Team &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Corrections & Feedback -->
+      <div class="highlight-box" style="background: #f8fafc;">
+        <h4 style="font-size: 20px; margin: 0 0 12px;">Corrections and Feedback</h4>
+        <p style="margin: 0; font-size: 16px; color: var(--text-muted);">
+          We welcome feedback on our content. If you notice an error, have a suggestion, or want to share your experience with HealthDocBrief, please <a href="../../contact/" style="color: var(--primary); font-weight: 600;">contact us</a>. We review all feedback and make corrections when appropriate.
+        </p>
+      </div>
+
+      <!-- Related Articles -->
+      <h2 class="section-title" style="margin-top: 64px;">Related Articles</h2>
+      <div class="related-grid">
+        <a href="../../conditions/type-2-diabetes-early-signs-blood-sugar-daily-care.html" class="related-card">
+          <h4>Type 2 Diabetes: Early Signs, Blood Sugar and Daily Care</h4>
+          <p>Learn about early warning signs, diagnostic testing, blood glucose monitoring, and practical approaches to everyday diabetes management.</p>
+        </a>
+        <a href="../../conditions/" class="related-card">
+          <h4>Explore All Health Conditions</h4>
+          <p>Browse our full library of condition guides covering symptoms, risk factors, diagnosis, and treatment options.</p>
+        </a>
+      </div>
+
+      <!-- Category Navigation -->
+      <div style="margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--border-light);">
+        <p style="font-size: 15px; color: var(--text-muted);">
+          Filed under: <a href="../../conditions/" style="color: var(--primary); font-weight: 600; text-decoration: none;">Conditions</a> &middot;
+          <a href="../../prevention/" style="color: var(--primary); font-weight: 600; text-decoration: none;">Prevention</a> &middot;
+          <a href="../../wellness/" style="color: var(--primary); font-weight: 600; text-decoration: none;">Wellness</a>
+        </p>
+      </div>
+
+    </div>
+  </article>
+
+  <!-- MEDICAL DISCLAIMER -->
+  <section style="padding: 40px 24px 80px; background: #fff;">
+    <div class="wrap" style="max-width: 1040px;">
+      <div class="disclaimer block" role="note" aria-label="Medical disclaimer" style="background:#f8fafc;border-radius:20px;padding:40px;border:1px solid var(--border-light);">
+        <div class="d-title" style="font-weight:700;font-size:22px;color:var(--text-dark);display:flex;align-items:center;gap:12px;margin-bottom:20px; font-family:'Newsreader',serif;">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="28" height="28" fill="none" stroke="#1d4ed8" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+          Medical Disclaimer
+        </div>
+        <p style="font-size:16.5px;line-height:1.8;color:var(--text-muted);margin:0">
+          The information provided on HealthDocBrief is intended for general educational and informational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. Health information on this website should not be used to diagnose a medical condition, select medications, or replace an individualized healthcare plan. Always consult a qualified healthcare professional regarding medical symptoms, laboratory results, treatment options, or health concerns. Never ignore professional medical advice or delay seeking care because of information published on this website. If you believe you are experiencing a medical emergency in the United States, call 911 immediately. 
+          <a href="../../medical-disclaimer/" style="color:#1d4ed8;font-weight:600">Read the full medical disclaimer</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
@@ -182,5 +1079,33 @@
   <div class="btns"><button class="decline" type="button">Decline</button><button class="accept" type="button">Accept</button></div>
 </div>
 <script src="../../assets/js/main.js" defer></script>
+
+<script>
+  // FAQ Icon Rotation
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const icon = item.querySelector('span');
+    item.addEventListener('toggle', () => {
+      if (item.open) {
+        icon.style.transform = 'rotate(45deg)';
+      } else {
+        icon.style.transform = 'rotate(0deg)';
+      }
+    });
+  });
+
+  // Smooth scroll for TOC links
+  document.querySelectorAll('.toc a').forEach(link => {
+    link.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if (targetId.startsWith('#')) {
+        const target = document.querySelector(targetId);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    });
+  });
+</script>
 </body>
 </html>
