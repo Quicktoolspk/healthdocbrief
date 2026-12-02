@@ -126,6 +126,65 @@
   .sg-section.dark .content-block p { color: #cbd5e1; }
   .content-block p:last-child { margin-bottom: 0; }
 
+  .intro-section {
+    background: linear-gradient(145deg, #eff6ff 0%, #f8fafc 58%, #ffffff 100%);
+  }
+  .intro-heading {
+    max-width: 760px;
+    margin: 0 auto 38px;
+    text-align: center;
+  }
+  .intro-heading .section-title { margin-bottom: 14px; }
+  .intro-heading .section-lead { margin: 0 auto; }
+  .intro-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .intro-card {
+    padding: 26px;
+    border: 1px solid #dbeafe;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 12px 30px rgba(30, 64, 175, 0.06);
+  }
+  .intro-card-number {
+    display: inline-grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 800;
+  }
+  .intro-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+  }
+  .intro-card p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.75;
+  }
+  .intro-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    max-width: 900px;
+    margin: 24px auto 0;
+    padding: 20px 24px;
+    border: 1px solid #bfdbfe;
+    border-radius: 16px;
+    background: #eff6ff;
+    color: #1e3a8a;
+    line-height: 1.7;
+  }
+  .intro-note strong { flex: 0 0 auto; }
+
   /* =========================================================
      HERO
      ========================================================= */
@@ -359,6 +418,16 @@
     box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
   }
+  .brief-card-image {
+    display: block;
+    width: calc(100% + 64px);
+    max-width: none;
+    height: 220px;
+    margin: -32px -32px 24px;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+  }
+  .brief-card:hover .brief-card-image { transform: scale(1.025); }
   .brief-card::before {
     position: absolute;
     top: 0; right: 0; left: 0;
@@ -1029,6 +1098,8 @@
     .card-grid, .card-grid.three, .symptom-grid, .triage-grid,
     .principle-grid, .step-grid, .brief-grid { grid-template-columns: 1fr; }
     .step-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .intro-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .intro-card:last-child { grid-column: 1 / -1; }
   }
   @media (max-width: 700px) {
     .sg-section { padding: 60px 20px; }
@@ -1043,6 +1114,14 @@
     .faq-a { padding: 0 22px 20px; font-size: 14.5px; }
     .brief-card { padding: 26px; }
     .brief-card h3 { font-size: 20px; }
+    .brief-card-image {
+      width: calc(100% + 52px);
+      height: 190px;
+      margin: -26px -26px 22px;
+    }
+    .intro-grid { grid-template-columns: 1fr; }
+    .intro-card:last-child { grid-column: auto; }
+    .intro-note { flex-direction: column; gap: 4px; padding: 18px 20px; }
   }
 </style>
 
@@ -1178,14 +1257,34 @@
   </section>
 
   <!-- INTRO -->
-  <section class="sg-section light">
-    <div class="wrap" style="max-width:900px;">
-      <div class="content-block">
-        <p>Understanding your symptoms is an important part of taking care of your health. Changes in how you feel can sometimes be temporary, while others may indicate an underlying health condition that requires medical attention.</p>
-        <p>At HealthDocBrief, we make symptom-related health information easier to understand through clear, practical, and research-informed educational content. Our Symptoms &amp; Guides section explores common health concerns, possible explanations, warning signs, and situations where professional medical assessment may be necessary.</p>
-        <p>Whether you want to understand why you feel dizzy, learn about persistent headaches, recognize signs of dehydration, or know when breathing difficulties require urgent attention, our goal is to explain health information without unnecessary medical complexity.</p>
-        <p><strong>Symptoms alone cannot always identify a specific disease. Understanding their possible causes, duration, severity, and accompanying warning signs can help people make more informed decisions about seeking appropriate healthcare.</strong></p>
+  <section class="sg-section intro-section" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="intro-heading">
+        <span class="section-kicker">A clearer place to start</span>
+        <h2 class="section-title" id="intro-title">Make sense of what your body is telling you</h2>
+        <p class="section-lead">Understanding a symptom can help you decide what to do next. Some changes are temporary; others may need attention from a healthcare professional.</p>
       </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <span class="intro-card-number" aria-hidden="true">01</span>
+          <h3>Explore possible causes</h3>
+          <p>Our clear, research-informed guides explain common health concerns and possible reasons behind symptoms, without unnecessary medical complexity.</p>
+        </article>
+        <article class="intro-card">
+          <span class="intro-card-number" aria-hidden="true">02</span>
+          <h3>Notice what matters</h3>
+          <p>Learn about warning signs and what to consider, whether you are dealing with dizziness, persistent headaches, dehydration, or breathing difficulties.</p>
+        </article>
+        <article class="intro-card">
+          <span class="intro-card-number" aria-hidden="true">03</span>
+          <h3>Know when to get help</h3>
+          <p>Understand when a symptom may call for professional medical assessment and use practical information to prepare for your next step.</p>
+        </article>
+      </div>
+      <aside class="intro-note">
+        <strong>Keep in mind</strong>
+        <span>Symptoms alone cannot identify a specific disease. Their possible causes, duration, severity, and accompanying warning signs can help inform decisions about seeking appropriate healthcare.</span>
+      </aside>
     </div>
   </section>
 
@@ -1199,6 +1298,7 @@
       <div class="brief-grid">
         <!-- Brief 1: Shortness of Breath -->
         <article class="brief-card">
+          <img class="brief-card-image" src="../assets/images/briefs/shortness-of-breath/hero-breathing.jpg" alt="Illustration of the lungs and airways for a guide to shortness of breath" width="1200" height="514" loading="lazy" decoding="async">
           <div class="brief-card-top">
             <span class="brief-badge">Symptoms &amp; Guides</span>
             <span class="brief-icon" aria-hidden="true">
@@ -1207,7 +1307,7 @@
           </div>
           <h3>Shortness of breath: when it is mild vs. urgent</h3>
           <p>Understanding the difference between normal and concerning shortness of breath.</p>
-          <a class="brief-link" href="../briefs/shortness-of-breath-mild-vs-urgent.html">
+          <a class="brief-link" href="shortness-of-breath-when-it-is-mild-vs-urgent.html">
             Read brief
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
@@ -1215,6 +1315,7 @@
 
         <!-- Brief 2: Dizziness -->
         <article class="brief-card">
+          <img class="brief-card-image" src="../assets/images/briefs/dizziness/hero-dizziness.jpg" alt="Illustration of a person experiencing dizziness and balance disturbance" width="1200" height="628" loading="lazy" decoding="async">
           <div class="brief-card-top">
             <span class="brief-badge">Symptoms &amp; Guides</span>
             <span class="brief-icon" aria-hidden="true">
@@ -1223,7 +1324,7 @@
           </div>
           <h3>Dizziness and lightheadedness: common causes and warning signs</h3>
           <p>Learn about the most common causes of dizziness and lightheadedness and when to seek medical attention.</p>
-          <a class="brief-link" href="../briefs/dizziness-lightheadedness-causes-warning-signs.html">
+          <a class="brief-link" href="dizziness-lightheadedness-common-causes-warning-signs.html">
             Read brief
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
