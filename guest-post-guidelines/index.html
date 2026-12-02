@@ -203,13 +203,40 @@
   /* reveal */
   .gp-rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.gp-rv.in{opacity:1;transform:none}
 
+  /* guidelines overview */
+  .guidelines-overview{position:relative;padding:72px 24px;background:linear-gradient(135deg,#f8fafc 0%,#eef6ff 100%);border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;overflow:hidden}
+  .guidelines-overview::before{content:"";position:absolute;width:360px;height:360px;right:-180px;top:-220px;border-radius:50%;background:rgba(96,165,250,.14)}
+  .guidelines-overview>.wrap{max-width:1080px;margin:0 auto;position:relative;z-index:1}
+  .guidelines-heading{text-align:center;max-width:760px;margin:0 auto 38px}
+  .guidelines-heading .gp-kicker{margin-bottom:18px}
+  .guidelines-heading h2{margin:0 0 16px;font-size:clamp(32px,4vw,44px)}
+  .guidelines-heading p{margin:0 auto;color:var(--text-muted);font-size:17px;line-height:1.75}
+  .guidelines-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .guideline-card{position:relative;min-height:238px;padding:26px 24px;border:1px solid #dde8f5;border-radius:18px;background:#fff;box-shadow:0 12px 32px rgba(15,23,42,.055);transition:.25s ease}
+  .guideline-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(15,23,42,.11);border-color:#bfdbfe}
+  .guideline-card::after{content:"";position:absolute;left:24px;bottom:0;width:44px;height:3px;border-radius:3px 3px 0 0;background:#3b82f6;transition:width .25s}
+  .guideline-card:hover::after{width:72px}
+  .guideline-icon{display:grid;width:50px;height:50px;margin-bottom:20px;place-items:center;border-radius:15px;background:#eff6ff;color:#2563eb}
+  .guideline-icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .guideline-card h3{margin:0 0 10px;font-size:20px}
+  .guideline-card p{margin:0;color:var(--text-muted);font-size:14.5px;line-height:1.7}
+  .guidelines-submit{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:20px;padding:22px 26px;border:1px solid #dbeafe;border-radius:18px;background:rgba(255,255,255,.9)}
+  .guidelines-submit p{max-width:720px;margin:0;color:var(--text-main);font-size:15.5px;line-height:1.7}
+  .guidelines-submit a{flex:none;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:#1d4ed8;color:#fff!important;font-size:14px;font-weight:800;text-decoration:none}
+  .guidelines-submit a:hover{background:#1e40af}
+
   @media (max-width:900px){
     .gp-g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .guidelines-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .gp-g2,.gp-yn,.gp-split,.gp-link-grid,.gp-check.cols{grid-template-columns:1fr}
   }
   @media (max-width:600px){
     .gp-section{padding:64px 20px}
     .gp-hero{padding:80px 20px 44px}
+    .guidelines-overview{padding:58px 20px}
+    .guidelines-grid{grid-template-columns:1fr}
+    .guideline-card{min-height:0}
+    .guidelines-submit{align-items:flex-start;flex-direction:column;padding:22px}
     .gp-g3{grid-template-columns:1fr}
     .gp-hero p.gp-intro{font-size:17.5px}
     .gp-card,.gp-col{padding:22px}
@@ -262,18 +289,41 @@
   </section>
 
   <!-- HEALTH GUEST POST GUIDELINES -->
-  <section aria-labelledby="guidelines-overview-title">
-    <div class="wrap" style="max-width:780px;">
-      <h2 id="guidelines-overview-title">Health Guest Post Guidelines: What We Look For</h2>
-      <p>If you are looking for clear, transparent <strong>health guest post guidelines</strong> before pitching an article, HealthDocBrief welcomes original, evidence-based contributions from qualified healthcare professionals, medical writers, researchers, and experienced health educators.</p>
-      <p>Because health information directly affects reader wellbeing, every guest post submission is evaluated for medical accuracy, plain-language clarity, and trustworthy sourcing rather than promotional value.</p>
-      <ul>
-        <li><strong>Original, unpublished content:</strong> Submissions must be 100% original and written specifically for HealthDocBrief—we do not accept spun, syndicated, or unverified AI-generated articles.</li>
-        <li><strong>Authoritative medical references:</strong> Clinical statements, statistics, and care recommendations must be backed by recognized organizations such as the CDC, NHS, NIH, WHO, MedlinePlus, Mayo Clinic, or peer-reviewed journals.</li>
-        <li><strong>Plain-language readability:</strong> Articles should explain medical concepts clearly for everyday readers in the US, UK, and worldwide, using short sections, clear headings, and defined terms.</li>
-        <li><strong>Educational focus over promotion:</strong> Content must inform readers objectively without exaggerated health claims, miracle-cure promises, or self-serving backlinks.</li>
-      </ul>
-      <p>To submit a topic pitch, email our editorial team at <a href="mailto:contact.healthdocbrief@gmail.com">contact.healthdocbrief@gmail.com</a> with your proposed headline, a brief outline, and a short summary of your credentials or writing samples.</p>
+  <section class="guidelines-overview" aria-labelledby="guidelines-overview-title">
+    <div class="wrap">
+      <header class="guidelines-heading gp-rv">
+        <span class="gp-kicker">Editorial standards</span>
+        <h2 id="guidelines-overview-title">Health Guest Post Guidelines: What We Look For</h2>
+        <p>HealthDocBrief welcomes original, evidence-based contributions from qualified healthcare professionals, medical writers, researchers, and experienced health educators. We prioritize reader wellbeing, medical accuracy, and useful information over promotional value.</p>
+      </header>
+
+      <div class="guidelines-grid">
+        <article class="guideline-card gp-rv">
+          <span class="guideline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3>Original content</h3>
+          <p>Submissions must be 100% original and written specifically for HealthDocBrief. Spun, syndicated, or unverified AI-generated articles are not accepted.</p>
+        </article>
+        <article class="guideline-card gp-rv">
+          <span class="guideline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/><path d="M14 3.5V8h4M9 12h6M9 16h6"/></svg></span>
+          <h3>Medical references</h3>
+          <p>Support clinical claims, statistics, and recommendations with recognized organizations or peer-reviewed medical journals.</p>
+        </article>
+        <article class="guideline-card gp-rv">
+          <span class="guideline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg></span>
+          <h3>Plain language</h3>
+          <p>Use clear headings, short sections, and simple explanations so readers can understand medical concepts and defined terms.</p>
+        </article>
+        <article class="guideline-card gp-rv">
+          <span class="guideline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.2-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.2 6C19 16.6 12 21 12 21z"/><path d="M12 9v6M9 12h6"/></svg></span>
+          <h3>Reader-first value</h3>
+          <p>Inform objectively without exaggerated claims, miracle-cure promises, or self-serving promotional links.</p>
+        </article>
+      </div>
+
+      <div class="guidelines-submit gp-rv">
+        <p><strong>Ready to pitch?</strong> Email your proposed headline, a brief outline, and a short summary of your credentials or writing samples to our editorial team.</p>
+        <a href="mailto:contact.healthdocbrief@gmail.com?subject=Guest%20Post%20Pitch%3A%20%5BYour%20Proposed%20Article%20Title%5D">Send a pitch <span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 
