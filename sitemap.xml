@@ -1,29 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://healthdocbrief.com/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/briefs/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/about/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/contact/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/editorial-policy/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/guest-post-guidelines/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/conditions/</loc></url>
-  <url><loc>https://healthdocbrief.com/medical-updates/</loc></url>
-  <url><loc>https://healthdocbrief.com/prevention/</loc></url>
-  <url><loc>https://healthdocbrief.com/symptoms-guides/</loc></url>
-  <url><loc>https://healthdocbrief.com/wellness/</loc></url>
-  <url><loc>https://healthdocbrief.com/privacy-policy/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/medical-disclaimer/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/authors/editorial-team/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://healthdocbrief.com/guest-post-guidelines/how-to-write-pitch-get-published.html</loc></url>
-  <url><loc>https://healthdocbrief.com/briefs/understanding-high-blood-pressure.html</loc></url>
-  <url><loc>https://healthdocbrief.com/briefs/headaches-common-types-when-to-seek-help.html</loc></url>
-  <url><loc>https://healthdocbrief.com/briefs/routine-health-screenings-by-age.html</loc></url>
-  <url><loc>https://healthdocbrief.com/conditions/type-2-diabetes-early-signs-blood-sugar-daily-care.html</loc></url>
-  <url><loc>https://healthdocbrief.com/conditions/high-cholesterol-what-numbers-mean-heart-healthy-habits.html</loc></url>
-  <url><loc>https://healthdocbrief.com/conditions/lipoprotein-a-what-numbers-mean-heart-risk.html</loc></url>
-  <url><loc>https://healthdocbrief.com/symptoms-guides/shortness-of-breath-when-it-is-mild-vs-urgent.html</loc></url>
-  <url><loc>https://healthdocbrief.com/symptoms-guides/dizziness-lightheadedness-common-causes-warning-signs.html</loc></url>
-  <url><loc>https://healthdocbrief.com/wellness/fiber-hydration-everyday-gut-health.html</loc></url>
-  <url><loc>https://healthdocbrief.com/wellness/better-sleep-hygiene-practical-habits-restful-nights.html</loc></url>
-  <url><loc>https://healthdocbrief.com/medical-updates/understanding-routine-blood-tests-cbc-basic-panels.html</loc></url>
+  <!-- Main pages -->
+  <url>
+    <loc>https://healthdocbrief.com/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/briefs/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/about/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/contact/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/editorial-policy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/guest-post-guidelines/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/privacy-policy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/medical-disclaimer/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/authors/editorial-team/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Category pages -->
+  <url>
+    <loc>https://healthdocbrief.com/conditions/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/medical-updates/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/prevention/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/symptoms-guides/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/wellness/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guest post articles -->
+  <url>
+    <loc>https://healthdocbrief.com/guest-post-guidelines/how-to-write-pitch-get-published.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/guest-post-guidelines/submit-a-health-guest-post.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- General health articles -->
+  <url>
+    <loc>https://healthdocbrief.com/briefs/understanding-high-blood-pressure.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/briefs/headaches-common-types-when-to-seek-help.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/briefs/routine-health-screenings-by-age.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Medical conditions -->
+  <url>
+    <loc>https://healthdocbrief.com/conditions/type-2-diabetes-early-signs-blood-sugar-daily-care.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/conditions/high-cholesterol-what-numbers-mean-heart-healthy-habits.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/conditions/lipoprotein-a-what-numbers-mean-heart-risk.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Symptoms guides -->
+  <url>
+    <loc>https://healthdocbrief.com/symptoms-guides/shortness-of-breath-when-it-is-mild-vs-urgent.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/symptoms-guides/dizziness-lightheadedness-common-causes-warning-signs.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Wellness articles -->
+  <url>
+    <loc>https://healthdocbrief.com/wellness/fiber-hydration-everyday-gut-health.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/wellness/better-sleep-hygiene-practical-habits-restful-nights.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/wellness/is-hot-water-good-for-health.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Medical updates -->
+  <url>
+    <loc>https://healthdocbrief.com/medical-updates/understanding-routine-blood-tests-cbc-basic-panels.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/medical-updates/how-to-monitor-crop-health-using-satellites.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Medical disclaimer article -->
+  <url>
+    <loc>https://healthdocbrief.com/medical-disclaimer/not-medical-advice-what-it-means.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
