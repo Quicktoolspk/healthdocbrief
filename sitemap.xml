@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <!-- Main pages -->
   <url>
     <loc>https://healthdocbrief.com/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/09.jpg</image:loc>
+    </image:image>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/briefs/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/04.webp</image:loc>
+    </image:image>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -33,6 +40,9 @@
   </url>
   <url>
     <loc>https://healthdocbrief.com/guest-post-guidelines/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/write-for-us-health-hero.jpg</image:loc>
+    </image:image>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -45,6 +55,9 @@
   </url>
   <url>
     <loc>https://healthdocbrief.com/medical-disclaimer/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/not-medical-advice-hero.jpg</image:loc>
+    </image:image>
     <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
@@ -59,26 +72,41 @@
   <!-- Category pages -->
   <url>
     <loc>https://healthdocbrief.com/conditions/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/mental-health-meaning-hero.jpg</image:loc>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/medical-updates/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/10.jpg</image:loc>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/prevention/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/03.webp</image:loc>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/symptoms-guides/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/briefs/shortness-of-breath/hero-breathing.jpg</image:loc>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/wellness/</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/health-and-wellbeing-hero.jfif</image:loc>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -86,11 +114,17 @@
   <!-- Guest post articles -->
   <url>
     <loc>https://healthdocbrief.com/guest-post-guidelines/how-to-write-pitch-get-published.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/guest-post-writingz.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/guest-post-guidelines/submit-a-health-guest-post.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/guest-post-editorial-writing.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -120,11 +154,17 @@
   </url>
   <url>
     <loc>https://healthdocbrief.com/conditions/high-cholesterol-what-numbers-mean-heart-healthy-habits.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/briefs/cholesterol/hero-heart-health.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/conditions/lipoprotein-a-what-numbers-mean-heart-risk.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/11.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -132,11 +172,17 @@
   <!-- Symptoms guides -->
   <url>
     <loc>https://healthdocbrief.com/symptoms-guides/shortness-of-breath-when-it-is-mild-vs-urgent.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/briefs/shortness-of-breath/hero-breathing.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/symptoms-guides/dizziness-lightheadedness-common-causes-warning-signs.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/briefs/dizziness/hero-dizziness.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -144,16 +190,25 @@
   <!-- Wellness articles -->
   <url>
     <loc>https://healthdocbrief.com/wellness/fiber-hydration-everyday-gut-health.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/briefs/shortness-of-breath/hero-gut-health.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/wellness/better-sleep-hygiene-practical-habits-restful-nights.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/briefs/shortness-of-breath/hero-sleep.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/wellness/is-hot-water-good-for-health.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/hot-water-hero.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -161,11 +216,17 @@
   <!-- Medical updates -->
   <url>
     <loc>https://healthdocbrief.com/medical-updates/understanding-routine-blood-tests-cbc-basic-panels.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/briefs/shortness-of-breath/hero-lab-report.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://healthdocbrief.com/medical-updates/how-to-monitor-crop-health-using-satellites.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/satellite-crop-monitoring-hero.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -173,7 +234,44 @@
   <!-- Medical disclaimer article -->
   <url>
     <loc>https://healthdocbrief.com/medical-disclaimer/not-medical-advice-what-it-means.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/not-medical-advice-hero.jpg</image:loc>
+    </image:image>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+
+  <!-- Additional published articles -->
+  <url>
+    <loc>https://healthdocbrief.com/conditions/mental-health-meaning-and-examples.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/mental-health-meaning-hero.jpg</image:loc>
+    </image:image>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/guest-post-guidelines/write-for-us-health.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/write-for-us-health-hero.jpg</image:loc>
+    </image:image>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/symptoms-guides/headaches-symptoms-types-causes-red-flags.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/headaches-symptoms-hero.jpg</image:loc>
+    </image:image>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://healthdocbrief.com/wellness/health-and-wellbeing-what-it-means.html</loc>
+    <image:image>
+      <image:loc>https://healthdocbrief.com/assets/images/blog/health-and-wellbeing-hero.jfif</image:loc>
+    </image:image>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
