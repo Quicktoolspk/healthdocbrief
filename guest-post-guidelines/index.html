@@ -61,6 +61,32 @@
   .gp-section>.wrap{max-width:1080px;margin:0 auto;position:relative;z-index:2}
   .gp-section.light{background:#fff}.gp-section.light-alt{background:var(--light-bg)}.gp-section.dark{background:var(--dark-bg);color:#cbd5e1}
   .gp-section.dark h2,.gp-section.dark h3,.gp-section.dark h4{color:#fff}
+  .mu-section{padding:72px 24px;position:relative;overflow:hidden;background:var(--light-bg)}
+  .mu-section>.wrap{max-width:1080px;margin:0 auto;position:relative;z-index:2}
+  .mu-head{margin-bottom:36px}
+  .mu-kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid #dbeafe;border-radius:999px;background:#eff6ff;color:var(--primary);font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;margin-bottom:16px}
+  .mu-kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:#3b82f6}
+  .mu-lead{font-size:18px;line-height:1.75;color:var(--text-muted);max-width:820px;margin:0 0 18px}
+  .mu-feature{display:grid;grid-template-columns:1.1fr 1fr;border:1px solid var(--border-light);border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 12px 32px rgba(15,23,42,.07);transition:transform .3s,box-shadow .3s;text-decoration:none;color:inherit}
+  .mu-feature:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(15,23,42,.12)}
+  .mu-feature img{width:100%;height:100%;min-height:320px;object-fit:cover;display:block}
+  .mu-feature .b{padding:36px;display:flex;flex-direction:column;justify-content:center}
+  .mu-tag{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--primary-light);color:var(--primary);font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+  .mu-feature h3{font-size:clamp(24px,3vw,32px);margin:14px 0 12px}
+  .mu-feature p{color:var(--text-muted);font-size:17px;line-height:1.75;margin:0 0 22px}
+  .mu-read{font-weight:800;color:var(--primary);display:inline-flex;gap:8px;align-items:center;transition:gap .2s}
+  .mu-feature:hover .mu-read,.mu-art:hover .mu-read{gap:12px}
+  .mu-subhead{font-size:26px;margin:52px 0 8px}
+  .mu-subtext{color:var(--text-muted);margin:0 0 26px;font-size:16.5px;line-height:1.7}
+  .mu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .mu-art{display:flex;min-width:0;flex-direction:column;border:1px solid var(--border-light);border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 10px 28px rgba(15,23,42,.06);transition:transform .3s,box-shadow .3s;text-decoration:none;color:inherit}
+  .mu-art:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(15,23,42,.11)}
+  .mu-art .im{aspect-ratio:16/10;overflow:hidden;background:#e2e8f0}
+  .mu-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+  .mu-art:hover img{transform:scale(1.05)}
+  .mu-art .b{padding:24px;display:flex;flex-direction:column;flex:1}
+  .mu-art h3{font-size:21px;margin:12px 0 8px}
+  .mu-art p{color:var(--text-muted);font-size:15.5px;line-height:1.7;margin:0 0 16px;flex:1}
   .section-title{font-size:clamp(32px,4vw,42px);margin:0 0 20px}
   .gp-lead{font-size:18px;line-height:1.75;color:var(--text-muted);max-width:820px;margin:0 0 20px}
   .gp-section.dark .gp-lead{color:#cbd5e1}
@@ -229,15 +255,20 @@
     .gp-g3{grid-template-columns:repeat(2,minmax(0,1fr))}
     .guidelines-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .gp-g2,.gp-yn,.gp-split,.gp-link-grid,.gp-check.cols{grid-template-columns:1fr}
+    .mu-feature{grid-template-columns:1fr}
+    .mu-feature img{min-height:0;aspect-ratio:16/10;height:auto}
   }
   @media (max-width:600px){
     .gp-section{padding:64px 20px}
+    .mu-section{padding:64px 20px}
     .gp-hero{padding:80px 20px 44px}
     .guidelines-overview{padding:58px 20px}
     .guidelines-grid{grid-template-columns:1fr}
     .guideline-card{min-height:0}
     .guidelines-submit{align-items:flex-start;flex-direction:column;padding:22px}
     .gp-g3{grid-template-columns:1fr}
+    .mu-grid{grid-template-columns:1fr}
+    .mu-feature .b{padding:22px}
     .gp-hero p.gp-intro{font-size:17.5px}
     .gp-card,.gp-col{padding:22px}
     .gp-steps li{grid-template-columns:44px 1fr;gap:14px}
@@ -356,15 +387,15 @@
   </section>
 
         <!-- 2. FEATURED ARTICLE + GRID -->
-        <section class="mu-section light-alt" id="featured" aria-labelledby="feat-title">
+        <section class="mu-section" id="featured" aria-labelledby="feat-title">
           <div class="wrap">
             <header class="mu-head">
-              <span class="mu-kicker"> </span>
-              <h2 id="feat-title" class="section-title">Latest Updates</h2>
-              <p class="mu-lead" style="margin-bottom:0"></p>
+              <span class="mu-kicker">Guest contributor resources</span>
+              <h2 id="feat-title" class="section-title">Guest Post Resources</h2>
+              <p class="mu-lead" style="margin-bottom:0">Explore practical guides to pitching and submitting a health guest post to HealthDocBrief.</p>
             </header>
 
-            <a class="mu-feature mu-rv" href="write-for-us-health.html">
+            <a class="mu-feature gp-rv" href="write-for-us-health.html">
               <img src="../assets/images/blog/write-for-us-health-hero.jpg" alt="How to Write a Pitch for Guest Posting" width="640" height="400" loading="eager" fetchpriority="high">
               <div class="b">
                 <span class="mu-tag" style="align-self:flex-start">Medical Updates</span>
@@ -374,14 +405,14 @@
               </div>
             </a>
 
-            <h3 class="mu-subhead"> </h3>
-            <p class="mu-subtext">.</p>
-            <div class="mu-grid mu-g3">
-              <a class="mu-art mu-rv" href="how-to-write-pitch-get-published.html">
-                <div class="im"><img src="../assets/images/blog/guest-post-writingz.jpg" alt="Healthy foods and a blood glucose meter" width="640" height="400" loading="lazy"></div>
+            <h3 class="mu-subhead">More guest post resources</h3>
+            <p class="mu-subtext">Use these step-by-step articles to shape your pitch and prepare a submission for editorial review.</p>
+            <div class="mu-grid">
+              <a class="mu-art gp-rv" href="how-to-write-pitch-get-published.html">
+                <div class="im"><img src="../assets/images/blog/guest-post-writingz.jpg" alt="Planning and writing a health guest post" width="640" height="400" loading="lazy"></div>
                 <div class="b"><span class="mu-tag" style="align-self:flex-start">Guest Posting guidelines</span><h3>How to Write a Pitch for Guest Posting</h3><p>Learn how to craft a compelling guest post pitch that will get your article accepted.</p><span class="mu-read">Read brief <span aria-hidden="true">&rarr;</span></span></div>
               </a>
-              <a class="mu-art mu-rv" href="submit-a-health-guest-post.html">
+              <a class="mu-art gp-rv" href="submit-a-health-guest-post.html">
                 <div class="im"><img src="../assets/images/blog/guest-post-editorial-writing.jpg" alt="How to Submit a Health Guest Post" width="640" height="400" loading="lazy"></div>
                 <div class="b"><span class="mu-tag" style="align-self:flex-start">Guest Posting guidelines</span><h3>How to Submit a Health Guest Post</h3><p>Learn the steps and requirements for submitting a guest post to our health-focused blog.</p><span class="mu-read">Read brief <span aria-hidden="true">&rarr;</span></span></div>
               </a>
