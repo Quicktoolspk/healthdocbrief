@@ -71,6 +71,12 @@
 
   <!-- Category pages -->
   <url>
+    <loc>https://www.healthdocbrief.com/health-information/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.healthdocbrief.com/conditions/</loc>
     <image:image>
       <image:loc>https://www.healthdocbrief.com/assets/images/blog/mental-health-meaning-hero.jpg</image:loc>
