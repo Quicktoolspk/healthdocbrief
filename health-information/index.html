@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Information Hub: Symptoms, Conditions, Lab Tests &amp; Guides | HealthDocBrief</title>
+<meta name="description" content="Explore clear, evidence-based health information on everyday symptoms, chronic conditions, routine blood tests, nutrition, and care options for US and UK readers.">
+<link rel="canonical" href="https://healthdocbrief.com/health-information/">
+<meta name="theme-color" content="#0F172A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HealthDocBrief">
+<meta property="og:title" content="Health Information Hub: Symptoms, Conditions, Lab Tests &amp; Guides">
+<meta property="og:description" content="Explore clear, evidence-based health information on everyday symptoms, chronic conditions, routine blood tests, nutrition, and care options for US and UK readers.">
+<meta property="og:url" content="https://healthdocbrief.com/health-information/">
+<meta property="og:image" content="https://healthdocbrief.com/assets/images/logo/healthdocbrief-stacked.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon/favicon-32.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/images/favicon/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+  /* =========================================================
+     GLOBAL TYPOGRAPHY & RESET (HealthDocBrief brand)
+     ========================================================= */
+  :root {
+    --primary: #1d4ed8;
+    --primary-light: #eff6ff;
+    --dark-bg: #0F172A;
+    --light-bg: #f8fafc;
+    --text-main: #334155;
+    --text-dark: #0F172A;
+    --text-muted: #64748b;
+    --border-light: #e2e8f0;
+    --danger: #e11d48;
+    --danger-light: #fff1f2;
+    --amber: #b45309;
+    --amber-light: #fffbeb;
+    --green: #059669;
+    --green-light: #ecfdf5;
+    --violet: #7c3aed;
+    --violet-light: #ede9fe;
+  }
+
+  h1, h2, h3, h4, h5, h6, .section-title {
+    font-family: 'Newsreader', serif !important;
+    font-weight: 600 !important;
+    color: var(--text-dark);
+    line-height: 1.2;
+  }
+
+  p, li, span, a, strong, div, summary, label, input, td, th, button, figcaption, blockquote {
+    font-family: 'Manrope', sans-serif;
+  }
+
+  /* =========================================================
+     SECTION & LAYOUT SPACING
+     ========================================================= */
+  .md-section {
+    padding: 72px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .md-section .wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+  .md-section.light { background-color: #ffffff; }
+  .md-section.light-alt { background-color: var(--light-bg); }
+  .md-section.dark { background-color: var(--dark-bg); color: #cbd5e1; }
+
+  .section-title {
+    font-size: clamp(28px, 3.5vw, 38px);
+    margin-bottom: 20px;
+  }
+  .section-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 14px;
+    border: 1px solid #dbeafe;
+    border-radius: 999px;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+  .section-kicker::before {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #3b82f6;
+    content: "";
+  }
+  .section-kicker.danger { background: var(--danger-light); border-color: #fecdd3; color: var(--danger); }
+  .section-kicker.danger::before { background: var(--danger); }
+  .section-kicker.amber { background: var(--amber-light); border-color: #fde68a; color: var(--amber); }
+  .section-kicker.amber::before { background: var(--amber); }
+  .section-kicker.green { background: var(--green-light); border-color: #a7f3d0; color: var(--green); }
+  .section-kicker.green::before { background: var(--green); }
+  .section-kicker.violet { background: var(--violet-light); border-color: #ddd6fe; color: var(--violet); }
+  .section-kicker.violet::before { background: var(--violet); }
+
+  .section-lead {
+    font-size: 18px;
+    color: var(--text-muted);
+    line-height: 1.75;
+    max-width: 820px;
+    margin-bottom: 32px;
+  }
+
+  .content-block p {
+    font-size: 17.5px;
+    line-height: 1.85;
+    margin-bottom: 24px;
+    color: var(--text-main);
+  }
+  .content-block p:last-child { margin-bottom: 0; }
+
+  /* =========================================================
+     HERO
+     ========================================================= */
+  .md-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+    padding: 88px 24px 56px;
+  }
+  .md-hero::before {
+    position: absolute;
+    z-index: -1;
+    top: -390px;
+    left: 50%;
+    width: min(720px, 90vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(96, 165, 250, 0.24) 0%, rgba(191, 219, 254, 0.14) 35%, transparent 70%);
+    filter: blur(8px);
+    transform: translateX(-50%);
+    animation: mdHeroGlow 11s ease-in-out infinite alternate;
+    content: "";
+    pointer-events: none;
+  }
+  .md-hero .wrap {
+    position: relative;
+    max-width: 940px;
+    margin: 0 auto;
+  }
+  .breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+  }
+  .breadcrumb a { color: var(--primary); text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb span[aria-hidden] { color: #94a3b8; }
+  .md-hero h1 {
+    font-size: clamp(2rem, 4.6vw, 3.1rem);
+    font-weight: 700 !important;
+    color: var(--text-dark);
+    margin: 0 0 20px;
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+  }
+  .md-hero h1 span { color: #3b82f6; font-style: italic; }
+  .md-hero .hero-sub {
+    font-size: 19px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    max-width: 820px;
+    margin: 0 0 28px;
+  }
+  .article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 22px;
+    padding: 16px 22px;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  }
+  .article-meta .meta-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+  .article-meta .meta-item svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: var(--primary);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2;
+    flex-shrink: 0;
+  }
+  .article-meta .meta-item strong { color: var(--text-dark); }
+  .meta-divider {
+    width: 1px;
+    height: 18px;
+    background: var(--border-light);
+  }
+  @keyframes mdHeroGlow {
+    from { transform: translate(-50%, 0) scale(0.92); opacity: 0.7; }
+    to { transform: translate(-50%, 46px) scale(1.08); opacity: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .md-hero::before { animation: none; }
+  }
+
+  /* =========================================================
+     WELCOME / INTRO CARD
+     ========================================================= */
+  .welcome-card {
+    position: relative;
+    padding: 34px 36px;
+    border-radius: 22px;
+    border: 1px solid #bfdbfe;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    box-shadow: 0 16px 40px rgba(29, 78, 216, 0.08);
+  }
+  .welcome-card h2 {
+    font-size: 24px;
+    margin: 0 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .welcome-card h2 .wc-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    background: var(--primary);
+    color: #fff;
+    flex-shrink: 0;
+  }
+  .welcome-card h2 .wc-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.9;
+  }
+  .welcome-card p {
+    font-size: 16.5px;
+    line-height: 1.8;
+    color: var(--text-main);
+    margin: 0 0 16px;
+  }
+  .welcome-card p:last-child { margin-bottom: 0; }
+  .welcome-card strong { color: var(--text-dark); }
+
+  /* =========================================================
+     CATEGORY SECTION
+     ========================================================= */
+  .category-section {
+    padding: 64px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .category-section .wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+  .category-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+  .category-num {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: var(--primary);
+    color: #fff;
+    font-family: 'Newsreader', serif;
+    font-size: 24px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(29, 78, 216, 0.22);
+  }
+  .category-head-text h2 {
+    font-size: clamp(22px, 2.8vw, 28px);
+    margin: 0 0 8px;
+    line-height: 1.25;
+  }
+  .category-head-text p {
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--text-muted);
+    margin: 0;
+    max-width: 760px;
+  }
+
+  /* =========================================================
+     HUB ARTICLE GRID
+     ========================================================= */
+  .hub-article-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .hub-article-card {
+    display: flex;
+    gap: 14px;
+    padding: 18px 20px;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    background: #ffffff;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+  }
+  .hub-article-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary);
+    box-shadow: 0 10px 24px rgba(29, 78, 216, 0.1);
+  }
+  .hub-article-icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: var(--primary-light);
+    color: var(--primary);
+  }
+  .hub-article-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.9;
+  }
+  .hub-article-body {
+    min-width: 0;
+  }
+  .hub-article-title {
+    display: block;
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1.4;
+    margin-bottom: 4px;
+  }
+  .hub-article-desc {
+    display: block;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.55;
+  }
+
+  /* =========================================================
+     TRIAGE TABLE (uses data-table with color chips)
+     ========================================================= */
+  .table-wrap {
+    margin: 32px 0;
+    border: 1px solid var(--border-light);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    background: #ffffff;
+  }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+  .data-table thead th {
+    text-align: left;
+    padding: 16px 22px;
+    background: #f1f5f9;
+    color: var(--text-dark);
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--border-light);
+  }
+  .data-table td {
+    padding: 16px 22px;
+    color: var(--text-main);
+    line-height: 1.65;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border-light);
+    font-size: 14.5px;
+  }
+  .data-table tbody tr:last-child td { border-bottom: none; }
+  .data-table tbody tr:nth-child(even) { background: #fbfcfe; }
+  .data-table td strong { color: var(--text-dark); }
+
+  .care-level {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .care-level.green { background: var(--green-light); color: var(--green); }
+  .care-level.primary { background: var(--primary-light); color: var(--primary); }
+  .care-level.amber { background: var(--amber-light); color: var(--amber); }
+  .care-level.danger { background: var(--danger-light); color: var(--danger); }
+
+  /* =========================================================
+     TRUST / STANDARDS SECTION
+     ========================================================= */
+  .standards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 32px;
+  }
+  .standard-card {
+    padding: 26px 24px;
+    border: 1px solid var(--border-light);
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease;
+  }
+  .standard-card:hover { transform: translateY(-3px); }
+  .standard-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--primary-light);
+    color: var(--primary);
+    margin-bottom: 14px;
+  }
+  .standard-card:nth-child(2) .standard-icon { background: var(--violet-light); color: var(--violet); }
+  .standard-card:nth-child(3) .standard-icon { background: var(--green-light); color: var(--green); }
+  .standard-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.9;
+  }
+  .standard-card h3 {
+    margin: 0 0 8px;
+    font-size: 17.5px;
+  }
+  .standard-card p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: var(--text-muted);
+  }
+  .standard-card p strong { color: var(--text-dark); }
+
+  /* =========================================================
+     CALL OUT
+     ========================================================= */
+  .callout {
+    display: flex;
+    gap: 20px;
+    padding: 28px 30px;
+    border-radius: 20px;
+    border: 1px solid #dbeafe;
+    background: var(--primary-light);
+    box-shadow: 0 12px 32px rgba(29, 78, 216, 0.07);
+    margin: 32px 0;
+  }
+  .callout .callout-icon {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: #dbeafe;
+    color: var(--primary);
+  }
+  .callout .callout-icon svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.9;
+  }
+  .callout h3 {
+    font-size: 19px;
+    margin: 0 0 9px;
+    color: #1e40af !important;
+  }
+  .callout p {
+    font-size: 15.5px;
+    line-height: 1.75;
+    color: #1e3a8a;
+    margin: 0;
+  }
+  .callout p + p { margin-top: 10px; }
+  .callout.danger {
+    border-color: #fecdd3;
+    background: var(--danger-light);
+    box-shadow: 0 12px 32px rgba(225, 29, 72, 0.07);
+  }
+  .callout.danger .callout-icon { background: #ffe4e6; color: var(--danger); }
+  .callout.danger h3 { color: #9f1239 !important; }
+  .callout.danger p { color: #881337; }
+
+  /* =========================================================
+     CUSTOM LIST
+     ========================================================= */
+  .custom-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+    display: grid;
+    gap: 12px;
+  }
+  .custom-list li {
+    position: relative;
+    padding-left: 28px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text-main);
+  }
+  .custom-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--primary);
+  }
+
+  /* =========================================================
+     FAQ
+     ========================================================= */
+  .faq-item {
+    background: #fff;
+    border-radius: 16px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border-light);
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+  }
+  .faq-q {
+    padding: 22px 28px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    color: var(--text-dark);
+    gap: 16px;
+  }
+  .faq-q::-webkit-details-marker { display: none; }
+  .faq-q .faq-icon {
+    color: var(--primary);
+    font-size: 24px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+  }
+  .faq-a {
+    padding: 0 28px 22px;
+    font-size: 15.5px;
+    line-height: 1.8;
+    color: var(--text-muted);
+  }
+  .faq-a a { color: var(--primary); text-decoration: underline; }
+
+  /* =========================================================
+     CONTACT CTA
+     ========================================================= */
+  .contact-cta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 60px 32px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #0F172A 0%, #1e3a8a 100%);
+    text-align: center;
+    color: #cbd5e1;
+  }
+  .contact-cta::before {
+    position: absolute;
+    z-index: -1;
+    top: -160px;
+    right: -100px;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.28) 0%, transparent 70%);
+    content: "";
+    pointer-events: none;
+  }
+  .contact-cta h2 {
+    color: #ffffff !important;
+    font-size: clamp(24px, 3vw, 32px);
+    margin-bottom: 14px;
+  }
+  .contact-cta p {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #cbd5e1;
+    max-width: 640px;
+    margin: 0 auto 26px;
+  }
+  .contact-cta .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 30px;
+    border-radius: 12px;
+    background: #ffffff;
+    color: var(--dark-bg);
+    font-size: 15.5px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .contact-cta .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+  }
+  .contact-cta .btn-note {
+    display: block;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #94a3b8;
+  }
+
+  /* =========================================================
+     SIDE ANIMATED ICONS
+     ========================================================= */
+  .side-animations {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+  }
+  .side-icon {
+    position: absolute;
+    opacity: 0.07;
+    animation: floatAnim 10s ease-in-out infinite;
+  }
+  .side-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .icon-heart-1 { top: 10%; left: 3%; width: 140px; height: 140px; color: #ef4444; animation-delay: 0s; }
+  .icon-pulse-1 { top: 40%; left: 6%; width: 100px; height: 100px; color: #3b82f6; animation-delay: 2.5s; }
+  .icon-shield-1 { top: 25%; right: 4%; width: 120px; height: 120px; color: #10b981; animation-delay: 1.5s; }
+  .icon-steth-1 { top: 70%; right: 3%; width: 130px; height: 130px; color: #8b5cf6; animation-delay: 3.5s; }
+  @keyframes floatAnim {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(10deg); }
+  }
+  @media (max-width: 1200px) {
+    .side-animations { display: none; }
+  }
+
+  /* =========================================================
+     RESPONSIVE
+     ========================================================= */
+  @media (max-width: 1024px) {
+    .hub-article-grid { grid-template-columns: 1fr; }
+    .standards-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 900px) {
+    .category-head { flex-direction: column; gap: 14px; }
+  }
+  @media (max-width: 700px) {
+    .md-section { padding: 56px 20px; }
+    .md-hero { padding: 72px 20px 40px; }
+    .md-hero .hero-sub { font-size: 17px; }
+    .welcome-card { padding: 26px 22px; }
+    .welcome-card p { font-size: 15.5px; }
+    .category-section { padding: 48px 20px; }
+    .data-table thead th, .data-table td { padding: 12px 14px; font-size: 13px; }
+    .data-table { display: block; overflow-x: auto; white-space: nowrap; }
+    .faq-q { padding: 18px 22px; font-size: 15.5px; }
+    .faq-a { padding: 0 22px 20px; font-size: 14.5px; }
+    .article-meta { gap: 10px 16px; padding: 14px 16px; }
+    .meta-divider { display: none; }
+    .callout { flex-direction: column; gap: 16px; padding: 24px; }
+    .hub-article-card { padding: 16px 18px; }
+  }
+  @media (max-width: 480px) {
+    .category-num { width: 46px; height: 46px; font-size: 20px; }
+  }
+</style>
+
+<!-- Structured Data: CollectionPage + Organization -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://healthdocbrief.com/health-information/#webpage",
+      "url": "https://healthdocbrief.com/health-information/",
+      "name": "Health Information Hub: Symptoms, Conditions, Lab Tests & Guides | HealthDocBrief",
+      "description": "Explore clear, evidence-based health information on everyday symptoms, chronic conditions, routine blood tests, nutrition, and care options for US and UK readers.",
+      "isPartOf": { "@id": "https://healthdocbrief.com/#website" },
+      "inLanguage": "en",
+      "dateModified": "2026-12-08"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://healthdocbrief.com/#organization",
+      "name": "HealthDocBrief",
+      "url": "https://healthdocbrief.com/",
+      "logo": "https://healthdocbrief.com/assets/images/logo/healthdocbrief-stacked.png",
+      "email": "contact.healthdocbrief@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://healthdocbrief.com/#website",
+      "url": "https://healthdocbrief.com/",
+      "name": "HealthDocBrief",
+      "publisher": { "@id": "https://healthdocbrief.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the health information on HealthDocBrief reviewed against medical sources?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our guides are researched and structured using established public health agencies and clinical guidelines (such as the NIH, CDC, NHS, and NICE) and include direct reference links at the bottom of every article so you can verify facts with primary medical sources." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use articles on HealthDocBrief to diagnose a symptom?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Educational health articles can help you understand possible causes, prepare better questions for your doctor, and recognize urgent warning signs — but only a qualified healthcare professional who knows your medical history and can examine you or run tests can make a diagnosis." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I request a new health topic or report a correction?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You can send topic suggestions, feedback, or correction requests directly through our Contact Us page, or review our Guest Post Guidelines if you are a qualified health writer or clinician interested in contributing." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="HealthDocBrief home"><img src="../assets/images/logo/healthdocbrief-horizontal.svg" alt="HealthDocBrief" width="208" height="40"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../briefs/">Briefs</a></li><li><a href="../about/">About</a></li><li><a href="../guest-post-guidelines/">Guest Posts</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- SIDE ANIMATED ICONS -->
+  <div class="side-animations" aria-hidden="true">
+    <div class="side-icon icon-heart-1">
+      <svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+    </div>
+    <div class="side-icon icon-pulse-1">
+      <svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+    </div>
+    <div class="side-icon icon-shield-1">
+      <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+    </div>
+    <div class="side-icon icon-steth-1">
+      <svg viewBox="0 0 24 24"><path d="M6 9v3a4 4 0 0 0 8 0V9M10 17v2a4 4 0 0 0 8 0v-1"/><circle cx="18" cy="15" r="2"/><circle cx="6" cy="6" r="2"/></svg>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="md-hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Health Information</span>
+      </nav>
+      <span class="section-kicker">Health Information Hub</span>
+      <h1>Evidence-Based Symptom Guides, Conditions, Lab Tests &amp; Wellness <span>Resources</span></h1>
+      <p class="hero-sub">Finding reliable health information online shouldn't feel overwhelming or alarmist. Our editorial library translates trusted clinical evidence into plain, practical language — with clear guidance on when to wait, when to book a visit, and when to seek emergency care.</p>
+      <div class="article-meta">
+        <span class="meta-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <strong>HealthDocBrief Editorial Team</strong>
+        </span>
+        <span class="meta-divider" aria-hidden="true"></span>
+        <span class="meta-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          Last Updated <strong>December 8, 2026</strong>
+        </span>
+        <span class="meta-divider" aria-hidden="true"></span>
+        <span class="meta-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+          <strong>5 Categories</strong>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WELCOME -->
+  <section class="md-section light" style="padding-top:48px;">
+    <div class="wrap" style="max-width:900px;">
+      <div class="welcome-card">
+        <h2>
+          <span class="wc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          Welcome to the HealthDocBrief Library
+        </h2>
+        <p>Every guide in our library is written for everyday readers across the <strong>United States, United Kingdom, and worldwide</strong> — incorporating dual lab units (such as mg/dL and mmol/L, or ng/mL and µg/L), evidence from established public health bodies (<strong>CDC, NIH, NHS, NICE, WHO, and peer-reviewed clinical guidelines</strong>), and clear guidance on when to seek routine versus urgent medical care.</p>
+        <p>The Health Information Hub organizes evidence-based medical guides into <strong>five practical categories</strong> for faster answers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 1: SYMPTOMS & EVERYDAY WARNING SIGNS -->
+  <section class="category-section light-alt" id="symptoms">
+    <div class="wrap">
+      <div class="category-head">
+        <span class="category-num" aria-hidden="true">1</span>
+        <div class="category-head-text">
+          <h2>Symptoms &amp; Everyday Warning Signs</h2>
+          <p>Understand what common physical symptoms can mean, how to separate mild everyday triggers from red-flag warning signs, and what details to track before speaking with a clinician.</p>
+        </div>
+      </div>
+
+      <div class="hub-article-grid">
+        <a class="hub-article-card" href="../symptoms-guides/headaches-symptoms.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Headaches Symptoms: Common Types, Triggers &amp; Warning Signs</span>
+            <span class="hub-article-desc">Tension headaches vs. migraines, rebound painkiller traps, and SNOOP emergency red flags.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/fatigue-causes.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Always Feeling Tired? Common Causes of Fatigue &amp; Blood Tests</span>
+            <span class="hub-article-desc">Daytime sleepiness vs. true fatigue, hidden nutrient deficiencies, and baseline blood panels.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/low-ferritin-symptoms.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Low Ferritin Symptoms: Early Warning Signs &amp; Blood Test Ranges</span>
+            <span class="hub-article-desc">Why iron stores drop before anemia appears and how to rebuild ferritin safely.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/rsv-symptoms.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">RSV Symptoms: Timeline, Contagious Period &amp; When to Worry</span>
+            <span class="hub-article-desc">Recognise mild versus severe RSV, plus urgent breathing warning signs in infants and adults.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/norovirus-symptoms.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Norovirus Symptoms: Contagious Timeline &amp; Home Hydration</span>
+            <span class="hub-article-desc">How long you're contagious, safe rehydration, and urgent dehydration red flags.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/strep-throat-symptoms.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Strep Throat Symptoms: When to Test &amp; When to See a Doctor</span>
+            <span class="hub-article-desc">Typical signs, testing options, antibiotic timing, and complications to watch for.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/diarrhea-symptoms.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Diarrhea: Causes, Hydration &amp; When to Seek Urgent Care</span>
+            <span class="hub-article-desc">Acute versus persistent diarrhea, rehydration strategies, and red-flag warning signs.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/dizziness-vertigo.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Dizziness Causes &amp; Vertigo: What Your Symptoms May Mean</span>
+            <span class="hub-article-desc">BPPV, orthostatic drops, dehydration, and neurological red flags that need urgent care.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/stomach-bloating.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Stomach Bloating: Common Causes &amp; When to See a Doctor</span>
+            <span class="hub-article-desc">IBS, SIBO, food intolerances, and warning signs that suggest a medical evaluation.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/chest-pain-emergency-signs.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Chest Pain Emergency Signs: When to Call 911 or 999</span>
+            <span class="hub-article-desc">Cardiac versus non-cardiac chest pain and the red flags that mean call for help now.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/night-sweats.html">
+          <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Night Sweats: Common Causes &amp; When to Get Checked</span>
+            <span class="hub-article-desc">Hormonal, infectious, and medication causes, plus red flags like fever or weight loss.</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 2: CONDITIONS & LONG-TERM HEALTH GUIDES -->
+  <section class="category-section light" id="conditions">
+    <div class="wrap">
+      <div class="category-head">
+        <span class="category-num" aria-hidden="true" style="background: var(--violet);">2</span>
+        <div class="category-head-text">
+          <h2>Conditions &amp; Long-Term Health Guides</h2>
+          <p>Clear, plain-English explanations of common metabolic, hormonal, cardiovascular, and neurological conditions — covering risk factors, diagnostic criteria, and evidence-based management.</p>
+        </div>
+      </div>
+
+      <div class="hub-article-grid">
+        <a class="hub-article-card" href="../conditions/prediabetes.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Prediabetes: What Your Numbers Mean &amp; How to Bring Blood Sugar Down</span>
+            <span class="hub-article-desc">A1C ranges, insulin resistance basics, and realistic nutrition and movement steps.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../conditions/lipoprotein-a.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Lipoprotein(a) Explained: Why This Heart Marker Matters</span>
+            <span class="hub-article-desc">Genetic risk, testing guidance, and what you can realistically do about elevated Lp(a).</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../conditions/cholesterol-numbers.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Cholesterol Numbers Explained (US &amp; UK): LDL, HDL &amp; Triglycerides</span>
+            <span class="hub-article-desc">mg/dL vs mmol/L targets plus evidence-based habits to support heart health.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../conditions/high-blood-pressure.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">High Blood Pressure (Hypertension): Normal Ranges &amp; Home Monitoring</span>
+            <span class="hub-article-desc">US and UK thresholds, home monitoring technique, and daily lifestyle steps.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../conditions/pcos-symptoms.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">PCOS Symptoms: Early Signs, Causes, Diagnosis &amp; Care</span>
+            <span class="hub-article-desc">Rotterdam 2-of-3 criteria, look-alike conditions doctors rule out, and whole-body management.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../conditions/thyroid-symptoms.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Thyroid Symptoms: Underactive vs. Overactive Signs &amp; TSH Tests</span>
+            <span class="hub-article-desc">Hypothyroidism vs hyperthyroidism comparison, TSH ranges, and when to get checked.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../conditions/adhd.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">ADHD: Signs, Evaluation Pathways &amp; Practical Support</span>
+            <span class="hub-article-desc">Core symptoms across the lifespan, diagnostic routes, and everyday management strategies.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../conditions/aphasia.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Aphasia: Causes, Communication Challenges &amp; Support Strategies</span>
+            <span class="hub-article-desc">Stroke-related language changes, therapy options, and practical tips for family caregivers.</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 3: LAB TESTS & PREVENTIVE CARE -->
+  <section class="category-section light-alt" id="lab-tests">
+    <div class="wrap">
+      <div class="category-head">
+        <span class="category-num" aria-hidden="true" style="background: var(--green);">3</span>
+        <div class="category-head-text">
+          <h2>Lab Tests, Screenings &amp; Preventive Care</h2>
+          <p>Stop guessing what routine blood panels, preventive screenings, and adult vaccinations mean for your long-term health.</p>
+        </div>
+      </div>
+
+      <div class="hub-article-grid">
+        <a class="hub-article-card" href="../symptoms-guides/ferritin-blood-test.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Ferritin Blood Test Ranges (ng/mL &amp; µg/L)</span>
+            <span class="hub-article-desc">What normal, low, and high ferritin means — and when to investigate further.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../conditions/vitamin-d-deficiency.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Vitamin D Deficiency Symptoms &amp; Optimal Levels (US &amp; UK)</span>
+            <span class="hub-article-desc">ng/mL vs nmol/L conversions, D3 vs D2, safe dosage, and toxicity warning signs.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/a1c-test.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">A1C (HbA1c) Test Explained (% and mmol/mol)</span>
+            <span class="hub-article-desc">How to interpret your 3-month blood sugar average and what changes actually move it.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../symptoms-guides/routine-blood-tests.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Routine Blood Tests Explained (CBC/FBC, Metabolic Panels &amp; Lipids)</span>
+            <span class="hub-article-desc">Plain-English breakdown of the most common primary care and GP lab panels.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../prevention/tdap-vaccine.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Tdap Vaccine: Who Needs It &amp; When to Get Boosted</span>
+            <span class="hub-article-desc">Adult and pregnancy schedules, side effects, and US vs UK booster timing.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../prevention/health-screenings-by-age.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Routine Health Screenings by Age (US &amp; UK Guidelines)</span>
+            <span class="hub-article-desc">A practical age-banded checklist of adult preventive care milestones.</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 4: NUTRITION, SUPPLEMENTS & WELLNESS -->
+  <section class="category-section light" id="wellness">
+    <div class="wrap">
+      <div class="category-head">
+        <span class="category-num" aria-hidden="true" style="background: var(--amber);">4</span>
+        <div class="category-head-text">
+          <h2>Nutrition, Supplements &amp; Everyday Wellness</h2>
+          <p>Practical, science-backed guidance on foundational habits, dietary nutrients, and evidence-reviewed supplements — without hype or miracle claims.</p>
+        </div>
+      </div>
+
+      <div class="hub-article-grid">
+        <a class="hub-article-card" href="../wellness/gut-health.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">How to Improve Gut Health: Evidence-Based Steps</span>
+            <span class="hub-article-desc">Microbiome basics, fiber strategies, and which gut-health claims to ignore.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../wellness/dietary-fiber-guide.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Dietary Fiber Guide: Daily Grams &amp; Soluble vs Insoluble</span>
+            <span class="hub-article-desc">Fiber targets, high-fiber food lists, and how to add fiber without bloating.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../wellness/mental-health.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Mental Health: Meaning, Everyday Examples &amp; Support</span>
+            <span class="hub-article-desc">Common conditions, day-to-day signs, and where to get support in the US and UK.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../wellness/sleep-hygiene.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Sleep Hygiene Tips: Practical Habits for Deeper Sleep</span>
+            <span class="hub-article-desc">Evening routines, light exposure, and the bedroom habits that actually help.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../wellness/circadian-rhythm.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Circadian Rhythm Explained: How Light Shapes Energy &amp; Sleep</span>
+            <span class="hub-article-desc">How morning light, evening screens, and shift work affect metabolism and mood.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../wellness/magnesium-benefits.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Magnesium Benefits, Food Sources &amp; Types</span>
+            <span class="hub-article-desc">Which magnesium forms are best absorbed, dosing, and who should avoid supplements.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../wellness/creatine.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Creatine: Evidence, Safety &amp; Who Benefits Most</span>
+            <span class="hub-article-desc">What the research actually says about strength, cognition, and everyday use.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../wellness/ashwagandha.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Ashwagandha: Benefits, Safety &amp; Medication Interactions</span>
+            <span class="hub-article-desc">Evidence-based benefits, who should avoid it, and interactions with thyroid, sedatives, and more.</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 5: CARE NAVIGATION -->
+  <section class="category-section light-alt" id="care-navigation">
+    <div class="wrap">
+      <div class="category-head">
+        <span class="category-num" aria-hidden="true" style="background: var(--danger);">5</span>
+        <div class="category-head-text">
+          <h2>Care Navigation &amp; Healthcare Planning</h2>
+          <p>Make confident decisions when choosing medical care settings or planning ahead for yourself and your family.</p>
+        </div>
+      </div>
+
+      <div class="hub-article-grid">
+        <a class="hub-article-card" href="../care-navigation/primary-care-vs-urgent-care-vs-er.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Primary Care vs Urgent Care vs ER: Where to Go</span>
+            <span class="hub-article-desc">US PCP/Urgent Care/ER vs UK GP/NHS 111/A&amp;E — a practical symptom-to-setting guide.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../care-navigation/home-health-care.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M3 12l9-9 9 9M5 10v10h14V10"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">What Is Home Health Care? Services, Costs &amp; When to Choose It</span>
+            <span class="hub-article-desc">What home health covers, how to arrange it, and what to expect in the US and UK.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../care-navigation/home-health-vs-hospice.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Home Health Care vs Hospice Care: Key Differences</span>
+            <span class="hub-article-desc">Goals, eligibility, and how families choose between home health and hospice support.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../care-navigation/home-health-vs-long-term-care.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Home Health Care vs Long-Term Care: Which Fits?</span>
+            <span class="hub-article-desc">When in-home support is enough, and when a long-term care setting makes more sense.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../prevention/advance-healthcare-directive.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">What Is an Advance Healthcare Directive? Living Wills &amp; Medical Proxies</span>
+            <span class="hub-article-desc">US advance directives and UK advance decisions — how to record and share care preferences.</span>
+          </span>
+        </a>
+
+        <a class="hub-article-card" href="../prevention/medical-disclaimer-guide.html">
+          <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v.01M11 12h1v4h1"/></svg></span>
+          <span class="hub-article-body">
+            <span class="hub-article-title">Medical Disclaimer: What It Means &amp; How to Read Health Content Safely</span>
+            <span class="hub-article-desc">What a medical disclaimer clarifies, why it matters, and how to spot reliable health information.</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK CARE TRIAGE -->
+  <section class="md-section light" id="triage">
+    <div class="wrap" style="max-width:900px;">
+      <span class="section-kicker amber">Quick Reference</span>
+      <h2 class="section-title">Quick Care Triage: Know Where to Go When Symptoms Appear</h2>
+      <p class="section-lead">Choosing the right care setting saves time, money, and stress — and gets you the right help faster.</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Care Level</th>
+              <th scope="col">Best Used For</th>
+              <th scope="col">US Options</th>
+              <th scope="col">UK Options</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="care-level green">Self-Care &amp; Pharmacy</span></td>
+              <td>Mild colds, minor cuts, mild tension headaches, brief stomach upset with no red flags</td>
+              <td>Home rest, hydration, local pharmacist</td>
+              <td>Home rest, hydration, local NHS Pharmacy</td>
+            </tr>
+            <tr>
+              <td><span class="care-level primary">Routine Primary Care</span></td>
+              <td>Ongoing fatigue, blood tests, medication reviews, chronic conditions, preventive screenings</td>
+              <td>Primary Care Physician (PCP) / Family Doctor</td>
+              <td>General Practitioner (GP) Surgery</td>
+            </tr>
+            <tr>
+              <td><span class="care-level amber">Same-Day Urgent Care</span></td>
+              <td>Sprains, minor burns, ear/sinus/UTI symptoms, mild-to-moderate illness when your regular doctor is closed</td>
+              <td>Urgent Care Clinic / Walk-In Clinic</td>
+              <td>NHS 111 (Online/Phone) or NHS Urgent Treatment Centre</td>
+            </tr>
+            <tr>
+              <td><span class="care-level danger">Emergency Care (Immediate)</span></td>
+              <td>Chest pain/pressure, trouble breathing, stroke signs, severe bleeding, sudden thunderclap headache, thoughts of self-harm</td>
+              <td>Call 911 (or 988 for mental health crisis) or go to the nearest ER</td>
+              <td>Call 999 or 112 (or 111 option 2 for mental health crisis) or go to A&amp;E</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout danger">
+        <span class="callout-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+        <div>
+          <h3>In a Medical Emergency, Don't Wait</h3>
+          <p>If you or someone nearby has <strong>chest pain, severe shortness of breath, signs of stroke, uncontrolled bleeding, fainting, or a sudden thunderclap headache</strong>, call emergency services right away rather than reading further online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL STANDARDS -->
+  <section class="md-section light-alt" id="standards">
+    <div class="wrap" style="max-width:900px;">
+      <span class="section-kicker green">Editorial Standards</span>
+      <h2 class="section-title">How HealthDocBrief Creates &amp; Reviews Health Information</h2>
+      <p class="section-lead">Trust matters most when you are reading about your health. Every article published on healthdocbrief.com follows strict editorial standards.</p>
+
+      <div class="standards-grid">
+        <article class="standard-card">
+          <span class="standard-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3>Evidence-First Sourcing</h3>
+          <p>We ground medical explanations in established clinical authorities including the <strong>CDC, NIH, MedlinePlus, NHS, NICE, WHO</strong>, and peer-reviewed medical journals.</p>
+        </article>
+        <article class="standard-card">
+          <span class="standard-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <h3>Clear Context &amp; Dual Units</h3>
+          <p>Because readers visit from both North America and the UK/Commonwealth, we include clear <strong>international terminology and lab unit equivalents</strong> wherever relevant.</p>
+        </article>
+        <article class="standard-card">
+          <span class="standard-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
+          <h3>Transparent Updates &amp; Corrections</h3>
+          <p>Articles display clear <strong>publication and last-updated dates</strong> and are periodically reviewed as clinical guidelines evolve.</p>
+        </article>
+      </div>
+
+      <p style="font-size:15px; color:var(--text-muted); margin-top:28px; line-height:1.7;">
+        <strong style="color:var(--text-dark);">Learn more about our standards:</strong>
+        Read our <a href="../editorial-policy/" style="color:var(--primary); text-decoration:underline;">Editorial Policy</a>,
+        <a href="../medical-disclaimer/" style="color:var(--primary); text-decoration:underline;">Medical Disclaimer</a>, and
+        <a href="../about/" style="color:var(--primary); text-decoration:underline;">About Us</a> pages — or reach out via
+        <a href="../contact/" style="color:var(--primary); text-decoration:underline;">Contact Us</a> if you spot an issue or want to suggest a topic.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="md-section light" id="faq">
+    <div class="wrap" style="max-width:900px;">
+      <span class="section-kicker">Frequently Asked Questions</span>
+      <h2 class="section-title">FAQ</h2>
+
+      <div style="margin-top:24px;">
+        <details class="faq-item" name="hub-faq">
+          <summary class="faq-q">Is the health information on HealthDocBrief reviewed against medical sources? <span class="faq-icon">+</span></summary>
+          <div class="faq-a">Yes. Our guides are researched and structured using established public health agencies and clinical guidelines (such as the <strong>NIH, CDC, NHS, and NICE</strong>) and include direct reference links at the bottom of every article so you can verify facts with primary medical sources.</div>
+        </details>
+        <details class="faq-item" name="hub-faq">
+          <summary class="faq-q">Can I use articles on HealthDocBrief to diagnose a symptom? <span class="faq-icon">+</span></summary>
+          <div class="faq-a">No. Educational health articles can help you understand possible causes, prepare better questions for your doctor, and recognize urgent warning signs — but only a qualified healthcare professional who knows your medical history and can examine you or run tests can make a diagnosis.</div>
+        </details>
+        <details class="faq-item" name="hub-faq">
+          <summary class="faq-q">How can I request a new health topic or report a correction? <span class="faq-icon">+</span></summary>
+          <div class="faq-a">You can send topic suggestions, feedback, or correction requests directly through our <a href="../contact/">Contact Us</a> page, or review our <a href="../guest-post-guidelines/">Guest Post Guidelines</a> if you are a qualified health writer or clinician interested in contributing.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT CTA -->
+  <section class="md-section light-alt" style="padding:48px 24px 72px;">
+    <div class="wrap" style="max-width:900px;">
+      <div class="contact-cta">
+        <h2>Can't Find What You're Looking For?</h2>
+        <p>If you want to suggest a new topic, report a factual concern, or ask how our health guides should be used, our editorial team is happy to help.</p>
+        <a class="btn" href="mailto:contact.healthdocbrief@gmail.com">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          contact.healthdocbrief@gmail.com
+        </a>
+        <span class="btn-note">You can also read our full <a href="../medical-disclaimer/" style="color:#93c5fd; text-decoration:underline;">Medical Disclaimer</a>.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDICAL DISCLAIMER -->
+  <section class="md-section light" style="padding:0 24px 72px;">
+    <div class="wrap" style="max-width:900px;">
+      <div class="callout danger" style="margin-top:0;">
+        <span class="callout-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+        <div>
+          <h3>Medical Disclaimer</h3>
+          <p>The content on HealthDocBrief (<a href="https://healthdocbrief.com/health-information/" style="color:#9f1239; font-weight:700; text-decoration:underline;">healthdocbrief.com/health-information/</a>) is provided strictly for general educational and informational purposes. It is not medical advice, diagnosis, or treatment, and it does not establish a doctor–patient relationship.</p>
+          <p style="margin-top:10px;">Always seek the guidance of your physician, GP, or another qualified health provider with any questions regarding a medical condition. In a medical emergency, call <strong>911 in the US</strong> or <strong>999 / 112 in the UK</strong> immediately.</p>
+          <p style="margin-top:10px; margin-bottom:0;">For more detail, read our full <a href="../medical-disclaimer/" style="color:#9f1239; font-weight:700; text-decoration:underline;">Medical Disclaimer</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="../assets/images/logo/healthdocbrief-horizontal-light.svg" alt="HealthDocBrief" width="198" height="38">
+        <p>HealthDocBrief explains health topics in clear, plain language. Our content is for education only and never replaces advice from a qualified healthcare professional.</p>
+      </div>
+      <div><h4>Categories</h4><ul><li><a href="../conditions/">Conditions</a></li><li><a href="../symptoms-guides/">Symptoms &amp; Guides</a></li><li><a href="../prevention/">Prevention</a></li><li><a href="../wellness/">Wellness</a></li><li><a href="../medical-updates/">Medical Updates</a></li></ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="../about/">About Us</a></li>
+        <li><a href="../editorial-policy/">Editorial Policy</a></li>
+        <li><a href="../guest-post-guidelines/">Write for Us</a></li>
+        <li><a href="../contact/">Contact Us</a></li></ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a href="../privacy-policy/">Privacy Policy</a></li>
+        <li><a href="../medical-disclaimer/">Medical Disclaimer</a></li></ul></div>
+    </div>
+    <div class="footer-base">
+      <span>&copy; <span id="year">2026</span> HealthDocBrief. All rights reserved.</span>
+      <span><a href="mailto:contact.healthdocbrief@gmail.com">contact.healthdocbrief@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+<div class="consent" id="consent" role="dialog" aria-label="Cookie consent" hidden>
+  <p>We use cookies to run the site and, with your permission, to understand usage and show ads. You can accept or decline non-essential cookies. See our <a href="../privacy-policy/">Privacy Policy</a>.</p>
+  <div class="btns"><button class="decline" type="button">Decline</button><button class="accept" type="button">Accept</button></div>
+</div>
+<script src="../assets/js/main.js" defer></script>
+
+<script>
+  // FAQ icon rotation
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const icon = item.querySelector('.faq-icon');
+    item.addEventListener('toggle', () => {
+      if (icon) icon.style.transform = item.open ? 'rotate(45deg)' : 'rotate(0deg)';
+    });
+  });
+</script>
+</body>
+</html>
