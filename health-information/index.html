@@ -340,11 +340,13 @@
     transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
   }
-  .hub-article-card:hover {
+  .hub-article-card:not(.unavailable):hover {
     transform: translateY(-2px);
     border-color: var(--primary);
     box-shadow: 0 10px 24px rgba(29, 78, 216, 0.1);
   }
+  .hub-article-card.unavailable { cursor: default; }
+  .hub-article-card.unavailable .hub-article-title { color: var(--text-dark); }
   .hub-article-icon {
     display: grid;
     place-items: center;
@@ -901,7 +903,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../symptoms-guides/rsv-symptoms.html">
+        <a class="hub-article-card" href="../symptoms-guides/rsv-symptoms-babies-children-adults.html">
           <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">RSV Symptoms: Timeline, Contagious Period &amp; When to Worry</span>
@@ -909,7 +911,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../symptoms-guides/norovirus-symptoms.html">
+        <a class="hub-article-card" href="../conditions/norovirus-symptoms-recovery-hydration.html">
           <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Norovirus Symptoms: Contagious Timeline &amp; Home Hydration</span>
@@ -917,23 +919,23 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../symptoms-guides/strep-throat-symptoms.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Strep Throat Symptoms: When to Test &amp; When to See a Doctor</span>
             <span class="hub-article-desc">Typical signs, testing options, antibiotic timing, and complications to watch for.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../symptoms-guides/diarrhea-symptoms.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Diarrhea: Causes, Hydration &amp; When to Seek Urgent Care</span>
             <span class="hub-article-desc">Acute versus persistent diarrhea, rehydration strategies, and red-flag warning signs.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../symptoms-guides/dizziness-vertigo.html">
+        <a class="hub-article-card" href="../symptoms-guides/dizziness-lightheadedness-common-causes-warning-signs.html">
           <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Dizziness Causes &amp; Vertigo: What Your Symptoms May Mean</span>
@@ -941,29 +943,29 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../symptoms-guides/stomach-bloating.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Stomach Bloating: Common Causes &amp; When to See a Doctor</span>
             <span class="hub-article-desc">IBS, SIBO, food intolerances, and warning signs that suggest a medical evaluation.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../symptoms-guides/chest-pain-emergency-signs.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Chest Pain Emergency Signs: When to Call 911 or 999</span>
             <span class="hub-article-desc">Cardiac versus non-cardiac chest pain and the red flags that mean call for help now.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../symptoms-guides/night-sweats.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Night Sweats: Common Causes &amp; When to Get Checked</span>
             <span class="hub-article-desc">Hormonal, infectious, and medication causes, plus red flags like fever or weight loss.</span>
           </span>
-        </a>
+        </div>
       </div>
     </div>
   </section>
@@ -988,7 +990,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../conditions/lipoprotein-a.html">
+        <a class="hub-article-card" href="../conditions/lipoprotein-a-levels-testing-and-what-to-do.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Lipoprotein(a) Explained: Why This Heart Marker Matters</span>
@@ -996,7 +998,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../conditions/cholesterol-numbers.html">
+        <a class="hub-article-card" href="../conditions/cholesterol-numbers-explained.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Cholesterol Numbers Explained (US &amp; UK): LDL, HDL &amp; Triglycerides</span>
@@ -1004,7 +1006,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../conditions/high-blood-pressure.html">
+        <a class="hub-article-card" href="../briefs/understanding-high-blood-pressure.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">High Blood Pressure (Hypertension): Normal Ranges &amp; Home Monitoring</span>
@@ -1028,21 +1030,21 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../conditions/adhd.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">ADHD: Signs, Evaluation Pathways &amp; Practical Support</span>
             <span class="hub-article-desc">Core symptoms across the lifespan, diagnostic routes, and everyday management strategies.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../conditions/aphasia.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--violet-light); color: var(--violet);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Aphasia: Causes, Communication Challenges &amp; Support Strategies</span>
             <span class="hub-article-desc">Stroke-related language changes, therapy options, and practical tips for family caregivers.</span>
           </span>
-        </a>
+        </div>
       </div>
     </div>
   </section>
@@ -1059,7 +1061,7 @@
       </div>
 
       <div class="hub-article-grid">
-        <a class="hub-article-card" href="../symptoms-guides/ferritin-blood-test.html">
+        <a class="hub-article-card" href="../symptoms-guides/low-ferritin-symptoms.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Ferritin Blood Test Ranges (ng/mL &amp; µg/L)</span>
@@ -1075,15 +1077,15 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../symptoms-guides/a1c-test.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">A1C (HbA1c) Test Explained (% and mmol/mol)</span>
             <span class="hub-article-desc">How to interpret your 3-month blood sugar average and what changes actually move it.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../symptoms-guides/routine-blood-tests.html">
+        <a class="hub-article-card" href="../medical-updates/understanding-routine-blood-tests-cbc-basic-panels.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Routine Blood Tests Explained (CBC/FBC, Metabolic Panels &amp; Lipids)</span>
@@ -1091,15 +1093,15 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../prevention/tdap-vaccine.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Tdap Vaccine: Who Needs It &amp; When to Get Boosted</span>
             <span class="hub-article-desc">Adult and pregnancy schedules, side effects, and US vs UK booster timing.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../prevention/health-screenings-by-age.html">
+        <a class="hub-article-card" href="../briefs/routine-health-screenings-by-age.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--green-light); color: var(--green);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Routine Health Screenings by Age (US &amp; UK Guidelines)</span>
@@ -1122,7 +1124,7 @@
       </div>
 
       <div class="hub-article-grid">
-        <a class="hub-article-card" href="../wellness/gut-health.html">
+        <a class="hub-article-card" href="../wellness/how-to-improve-gut-health.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">How to Improve Gut Health: Evidence-Based Steps</span>
@@ -1130,7 +1132,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../wellness/dietary-fiber-guide.html">
+        <a class="hub-article-card" href="../wellness/fiber-hydration-everyday-gut-health.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Dietary Fiber Guide: Daily Grams &amp; Soluble vs Insoluble</span>
@@ -1138,7 +1140,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../wellness/mental-health.html">
+        <a class="hub-article-card" href="../conditions/mental-health-meaning-and-examples.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Mental Health: Meaning, Everyday Examples &amp; Support</span>
@@ -1146,7 +1148,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../wellness/sleep-hygiene.html">
+        <a class="hub-article-card" href="../wellness/better-sleep-hygiene-practical-habits-restful-nights.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Sleep Hygiene Tips: Practical Habits for Deeper Sleep</span>
@@ -1154,15 +1156,15 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../wellness/circadian-rhythm.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Circadian Rhythm Explained: How Light Shapes Energy &amp; Sleep</span>
             <span class="hub-article-desc">How morning light, evening screens, and shift work affect metabolism and mood.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../wellness/magnesium-benefits.html">
+        <a class="hub-article-card" href="../wellness/magnesium-health-benefits.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Magnesium Benefits, Food Sources &amp; Types</span>
@@ -1170,21 +1172,21 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../wellness/creatine.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Creatine: Evidence, Safety &amp; Who Benefits Most</span>
             <span class="hub-article-desc">What the research actually says about strength, cognition, and everyday use.</span>
           </span>
-        </a>
+        </div>
 
-        <a class="hub-article-card" href="../wellness/ashwagandha.html">
+        <div class="hub-article-card unavailable">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--amber-light); color: var(--amber);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Ashwagandha: Benefits, Safety &amp; Medication Interactions</span>
             <span class="hub-article-desc">Evidence-based benefits, who should avoid it, and interactions with thyroid, sedatives, and more.</span>
           </span>
-        </a>
+        </div>
       </div>
     </div>
   </section>
@@ -1201,7 +1203,7 @@
       </div>
 
       <div class="hub-article-grid">
-        <a class="hub-article-card" href="../care-navigation/primary-care-vs-urgent-care-vs-er.html">
+        <a class="hub-article-card" href="../symptoms-guides/primary-care-vs-urgent-care-vs-er.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Primary Care vs Urgent Care vs ER: Where to Go</span>
@@ -1209,7 +1211,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../care-navigation/home-health-care.html">
+        <a class="hub-article-card" href="../symptoms-guides/what-is-home-health-care.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M3 12l9-9 9 9M5 10v10h14V10"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">What Is Home Health Care? Services, Costs &amp; When to Choose It</span>
@@ -1217,7 +1219,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../care-navigation/home-health-vs-hospice.html">
+        <a class="hub-article-card" href="../conditions/home-health-care-vs-hospice-key-differences.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Home Health Care vs Hospice Care: Key Differences</span>
@@ -1225,7 +1227,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../care-navigation/home-health-vs-long-term-care.html">
+        <a class="hub-article-card" href="../wellness/home-health-care-vs-long-term-care.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.2 7.6 8 9 4.8-1.4 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Home Health Care vs Long-Term Care: Which Fits?</span>
@@ -1233,7 +1235,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../prevention/advance-healthcare-directive.html">
+        <a class="hub-article-card" href="../prevention/what-is-an-advance-healthcare-directive.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">What Is an Advance Healthcare Directive? Living Wills &amp; Medical Proxies</span>
@@ -1241,7 +1243,7 @@
           </span>
         </a>
 
-        <a class="hub-article-card" href="../prevention/medical-disclaimer-guide.html">
+        <a class="hub-article-card" href="../medical-disclaimer/medical-disclaimer-guide.html">
           <span class="hub-article-icon" aria-hidden="true" style="background: var(--danger-light); color: var(--danger);"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v.01M11 12h1v4h1"/></svg></span>
           <span class="hub-article-body">
             <span class="hub-article-title">Medical Disclaimer: What It Means &amp; How to Read Health Content Safely</span>
