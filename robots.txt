@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /articles/article-template/
 
-Sitemap: https://healthdocbrief.com/sitemap.xml
+Sitemap: https://www.healthdocbrief.com/sitemap.xml

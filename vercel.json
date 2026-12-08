@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "healthdocbrief.com" }],
+      "destination": "https://www.healthdocbrief.com/:path*",
+      "permanent": true
+    }
+  ]
+}
