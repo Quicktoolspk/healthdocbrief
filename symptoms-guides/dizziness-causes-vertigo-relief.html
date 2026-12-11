@@ -532,6 +532,22 @@
   .cause-card.c-teal .cause-answer { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
   .cause-card.c-pink .cause-answer { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
 
+  #medical-causes .cause-card {
+    background: #ffffff;
+    border-color: var(--border-light);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  }
+  #medical-causes .cause-card:hover {
+    background: #ffffff;
+    border-color: #cbd5e1;
+  }
+  #medical-causes .cause-card h3 { color: var(--text-dark) !important; }
+  #medical-causes .cause-card p { color: var(--text-main); }
+  #medical-causes .cause-card p strong { color: var(--text-dark); }
+  #medical-causes .cause-card:nth-child(5) { grid-column: 1 / -1; }
+
   /* Diagnosis Card Grid (on DARK) */
   .diagnosis-grid {
     display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1066,7 +1082,7 @@
       </div>
 
       <figure class="hero-figure">
-        <img src="../assets/images/blog/vertigo-dizziness-causes-hero.jpg"
+        <img src="../assets/images/blog/vertigo-dizziness-causes-hero.avif"
              alt="A person sitting on the edge of a bed feeling dizzy, illustrating the difference between vertigo and lightheadedness"
              width="1200" height="600" loading="eager">
         <figcaption>Not all dizziness is the same — vertigo, lightheadedness, disequilibrium, and non-specific dizziness each point to different body systems.</figcaption>
@@ -1268,35 +1284,35 @@
       </div>
 
       <div class="cause-grid">
-        <article class="cause-card c-green" style="background:#ffffff; border-color:var(--border-light);">
+        <article class="cause-card c-green">
           <span class="cause-answer" style="background:var(--green-light); color:var(--green);">Nutrient Deficiency</span>
           <span class="cause-icon-wrap" style="background:var(--green-light); color:var(--green);" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20c0-8 6-16 16-16 0 10-8 16-16 16z"/><path d="M4 20 14 10"/></svg></span>
           <h3>Iron, B12 &amp; Vitamin D Deficiencies</h3>
           <p><strong>Low iron/ferritin</strong> reduces oxygen transport → exertional lightheadedness. <strong>Severe B12 deficiency</strong> can impair nerve function and balance. <strong>Low vitamin D</strong> is associated with recurrent BPPV (association ≠ causation). <strong>Low blood sugar &lt;70 mg/dL</strong> (3.9 mmol/L) causes shakiness, sweating, confusion, and lightheadedness.</p>
         </article>
 
-        <article class="cause-card c-teal" style="background:#ffffff; border-color:var(--border-light);">
+        <article class="cause-card c-teal">
           <span class="cause-answer" style="background:var(--teal-light); color:var(--teal);">Environmental</span>
           <span class="cause-icon-wrap" style="background:var(--teal-light); color:var(--teal);" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 8c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 20c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg></span>
           <h3>Motion Sickness</h3>
           <p>Conflicting motion signals between your <strong>eyes and inner ear</strong> while riding in cars, boats, or planes can trigger nausea, cold sweats, and dizziness.</p>
         </article>
 
-        <article class="cause-card c-pink" style="background:#ffffff; border-color:var(--border-light);">
+        <article class="cause-card c-pink">
           <span class="cause-answer" style="background:var(--pink-light); color:var(--pink);">Cardiac</span>
           <span class="cause-icon-wrap" style="background:var(--pink-light); color:var(--pink);" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
           <h3>Heart Rhythm Abnormalities</h3>
           <p>A heartbeat that is <strong>too fast, too slow, or irregular</strong> (such as atrial fibrillation) can temporarily reduce blood flow to the brain, causing lightheadedness or near-fainting.</p>
         </article>
 
-        <article class="cause-card c-violet" style="background:#ffffff; border-color:var(--border-light);">
+        <article class="cause-card c-violet">
           <span class="cause-answer" style="background:var(--violet-light); color:var(--violet);">Chronic Functional</span>
           <span class="cause-icon-wrap" style="background:var(--violet-light); color:var(--violet);" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19c2.5-4 5-8 8-8s5.5 4 8 8"/><path d="M4 13c2.5-4 5-8 8-8s5.5 4 8 8"/></svg></span>
           <h3>PPPD (Persistent Postural-Perceptual Dizziness)</h3>
           <p>A chronic functional balance disorder causing <strong>non-spinning dizziness, rocking, or unsteadiness</strong> for 3 months or longer — often worse in busy visual environments (like supermarkets) and frequently triggered after an initial inner ear event or stressful illness.</p>
         </article>
 
-        <article class="cause-card c-blue" style="background:#ffffff; border-color:var(--border-light); grid-column: 1 / -1;">
+        <article class="cause-card c-blue">
           <span class="cause-answer" style="background:var(--primary-light); color:var(--primary);">Rare</span>
           <span class="cause-icon-wrap" style="background:var(--primary-light); color:var(--primary);" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 8.5a6 6 0 0 1 12 0c0 3-2 4-3 5.5s-1 3-3 3"/><path d="M9 9a3 3 0 0 1 3-3"/><circle cx="19" cy="5" r="2"/></svg></span>
           <h3>Vestibular Schwannoma (Acoustic Neuroma)</h3>
@@ -1622,7 +1638,7 @@
 
         <a class="related-card" href="../symptoms-guides/primary-care-vs-urgent-care-vs-er.html">
           <div class="related-card-thumb">
-            <img src="../assets/images/blog/primary-vs-urgent-vs-er-hero.jpg"
+            <img src="../assets/images/blog/primary-vs-urgent-vs-er-hero.jfif"
                  alt="Primary Care vs Urgent Care vs ER article cover"
                  loading="lazy" width="600" height="338">
             <span class="related-cat-badge">Symptoms &amp; Guides</span>
@@ -1637,7 +1653,7 @@
           </div>
         </a>
 
-        <a class="related-card" href="../conditions/iron-deficiency-symptoms.html">
+        <a class="related-card" href="../conditions/iron-deficiency-symptoms-ferritin-levels-treatment.html">
           <div class="related-card-thumb">
             <img src="../assets/images/blog/iron-deficiency-symptoms-hero.jpg"
                  alt="Iron Deficiency Symptoms article cover"
