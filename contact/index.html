@@ -151,107 +151,157 @@
   }
 
   /* =========================================================
-     CONTACT FORM (TOP SECTION)
+     EMAIL CONTACT (TOP SECTION)
      ========================================================= */
-  .contact-form-section {
-    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
-    padding: 48px 24px 80px;
+  .contact-email-section {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+    padding: 56px 24px 80px;
   }
-  .contact-form-inner {
-    max-width: 760px;
+  .contact-email-section::before {
+    position: absolute;
+    top: -180px;
+    right: max(-100px, calc((100vw - 1200px) / 2));
+    width: 360px;
+    aspect-ratio: 1;
+    border: 1px solid rgba(59, 130, 246, 0.1);
+    border-radius: 50%;
+    box-shadow: 0 0 0 32px rgba(59, 130, 246, 0.035), 0 0 0 72px rgba(59, 130, 246, 0.025);
+    content: "";
+    pointer-events: none;
+  }
+  .contact-email-inner {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 0.72fr);
+    align-items: center;
+    gap: clamp(32px, 6vw, 72px);
+    max-width: 1000px;
     margin: 0 auto;
     background: #ffffff;
     border: 1px solid var(--border-light);
     border-radius: 24px;
-    padding: 48px;
-    box-shadow: 0 12px 32px rgba(15,23,42,.06);
+    padding: clamp(32px, 5vw, 56px);
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
   }
-  .contact-form-inner h2 {
-    font-size: clamp(28px, 3.5vw, 36px);
-    margin: 0 0 12px;
+  .contact-email-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
   }
-  .contact-form-inner .form-intro {
+  .contact-email-eyebrow svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+  }
+  .contact-email-inner h2 {
+    font-size: clamp(30px, 4vw, 40px);
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+  .contact-email-copy > p {
     font-size: 16.5px;
     color: var(--text-muted);
     line-height: 1.7;
-    margin: 0 0 32px;
+    margin: 0 0 20px;
+    max-width: 560px;
   }
-  .form-group {
-    margin-bottom: 24px;
-  }
-  .form-group label {
-    display: block;
+  .contact-email-address {
+    color: var(--primary);
     font-size: 15px;
     font-weight: 700;
-    color: var(--text-dark);
-    margin-bottom: 8px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
   }
-  .form-group input,
-  .form-group select,
-  .form-group textarea {
-    width: 100%;
-    padding: 14px 16px;
-    border: 1px solid var(--border-light);
-    border-radius: 12px;
-    font-size: 16px;
-    color: var(--text-main);
-    background: #ffffff;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    box-sizing: border-box;
+  .contact-email-address:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
-  .form-group input:focus,
-  .form-group select:focus,
-  .form-group textarea:focus {
-    outline: none;
-    border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.1);
+  .contact-email-action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+    border: 1px solid #dbeafe;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #f0f7ff 0%, #f8fbff 100%);
   }
-  .form-group textarea {
-    resize: vertical;
-    min-height: 140px;
-  }
-  .form-row {
+  .contact-email-icon {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 20px;
+    place-items: center;
+    border-radius: 15px;
+    background: #ffffff;
+    color: var(--primary);
+    box-shadow: 0 4px 12px rgba(29, 78, 216, 0.1);
   }
-  .form-note {
-    font-size: 14px;
-    color: var(--text-muted);
-    line-height: 1.6;
-    margin: 0 0 24px;
-    padding: 14px 18px;
-    background: #f8fafc;
-    border: 1px solid var(--border-light);
-    border-radius: 12px;
+  .contact-email-icon svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
   }
-  .btn-submit {
+  .contact-email-action-label {
+    margin-bottom: 14px;
+    color: var(--text-dark);
+    font-size: 17px;
+    font-weight: 800;
+  }
+  .email-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    padding: 16px 32px;
-    background: var(--primary);
-    color: #ffffff;
-    border: none;
-    border-radius: 12px;
-    font-size: 16px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background 0.2s ease, transform 0.2s ease;
     width: 100%;
+    gap: 10px;
+    padding: 15px 20px;
+    border: 1px solid var(--primary);
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: #ffffff;
+    border-radius: 13px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
   }
-  .btn-submit:hover {
-    background: #1e40af;
+  .email-button:hover {
+    box-shadow: 0 8px 18px rgba(29, 78, 216, 0.24);
     transform: translateY(-2px);
   }
-  .btn-submit:focus-visible {
+  .email-button:focus-visible {
     outline: 3px solid #93c5fd;
     outline-offset: 2px;
   }
+  .contact-email-hint {
+    margin: 12px 0 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.5;
+  }
   @media (max-width: 640px) {
-    .contact-form-inner { padding: 32px 24px; }
-    .form-row { grid-template-columns: 1fr; }
+    .contact-email-section { padding: 32px 20px 56px; }
+    .contact-email-inner {
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding: 30px 24px;
+    }
+    .contact-email-action { padding: 24px; }
   }
 
   /* =========================================================
@@ -638,7 +688,7 @@
   @media (max-width: 768px) {
     .cond-section { padding: 64px 20px; }
     .contact-hero { padding: 100px 20px 32px; }
-    .contact-form-section { padding: 32px 20px 56px; }
+    .contact-email-section { padding: 32px 20px 56px; }
     .contact-details-card { padding: 32px 24px; }
     .process-step { flex-direction: column; gap: 16px; }
     .faq-q { padding: 18px 24px; font-size: 17px; }
@@ -708,57 +758,29 @@
     </div>
   </section>
 
-  <!-- CONTACT FORM (TOP SECTION) -->
-  <section class="contact-form-section">
-    <div class="contact-form-inner">
-      <h2>Our Contact Form</h2>
-      <p class="form-intro">Prefer sending your message through the website? Use the contact form to provide your name, email address, enquiry category, subject, and message. Please provide enough information for us to understand your request.</p>
-
-      <form action="https://formspree.io/f/contact.healthdocbrief@gmail.com" method="POST" novalidate>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="contact-name">Your Name</label>
-            <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="Full name">
-          </div>
-          <div class="form-group">
-            <label for="contact-email">Email Address</label>
-            <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="you@example.com">
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="contact-category">Enquiry Category</label>
-          <select id="contact-category" name="category" required>
-            <option value="">Select a category</option>
-            <option value="General Reader Enquiry">General Reader Enquiry</option>
-            <option value="Article Correction Request">Article Correction Request</option>
-            <option value="Medical Content Feedback">Medical Content Feedback</option>
-            <option value="Healthcare Professional Enquiry">Healthcare Professional Enquiry</option>
-            <option value="Guest Post Submission">Guest Post Submission</option>
-            <option value="Advertising and Sponsorship Enquiry">Advertising and Sponsorship Enquiry</option>
-            <option value="Media and Research Enquiry">Media and Research Enquiry</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="contact-subject">Subject</label>
-          <input type="text" id="contact-subject" name="subject" required placeholder="Brief subject line">
-        </div>
-
-        <div class="form-group">
-          <label for="contact-message">Message</label>
-          <textarea id="contact-message" name="message" required placeholder="Please provide enough information for us to understand your request."></textarea>
-        </div>
-
-        <p class="form-note">
-          <strong>Please note:</strong> Avoid including medical records, test results, prescription details, insurance information, or other sensitive personal health information in your message. Our contact form is intended for general communication, not secure medical consultations.
-        </p>
-
-        <button type="submit" class="btn-submit">
-          Send Message
+  <!-- EMAIL CONTACT (TOP SECTION) -->
+  <section class="contact-email-section">
+    <div class="contact-email-inner">
+      <div class="contact-email-copy">
+        <span class="contact-email-eyebrow">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          Get in touch
+        </span>
+        <h2>Let's start a conversation</h2>
+        <p>Have a question, correction, or collaboration in mind? Send us a note. We'd love to hear from you.</p>
+        <a class="contact-email-address" href="mailto:contact.healthdocbrief@gmail.com">contact.healthdocbrief@gmail.com</a>
+      </div>
+      <div class="contact-email-action">
+        <span class="contact-email-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </span>
+        <span class="contact-email-action-label">We're one email away</span>
+        <a class="email-button" href="mailto:contact.healthdocbrief@gmail.com">
+          Write an email
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
-        </button>
-      </form>
+        </a>
+        <p class="contact-email-hint">Opens Gmail or your default email app.</p>
+      </div>
     </div>
   </section>
 
@@ -981,7 +1003,7 @@
       <p>Please provide only the information necessary to explain your enquiry.</p>
 
       <div class="highlight-box" style="border-color: #dbeafe; background: #eff6ff;">
-        <p style="margin: 0; font-size: 16.5px; color: var(--text-main); line-height: 1.7;"><strong>Please do not send</strong> passwords, financial information, private medical records, identification documents, or confidential patient information through our general contact form or email.</p>
+        <p style="margin: 0; font-size: 16.5px; color: var(--text-main); line-height: 1.7;"><strong>Please do not send</strong> passwords, financial information, private medical records, identification documents, or confidential patient information through our general contact email.</p>
       </div>
 
       <p>Information submitted through our contact channels is handled according to our <a href="../privacy-policy/" style="color: var(--primary); font-weight: 600;">Privacy Policy</a> and applicable data protection requirements.</p>
@@ -1023,7 +1045,7 @@
       <div style="margin-top: 40px;">
         <details class="faq-item" name="faq">
           <summary class="faq-q">How can I contact HealthDocBrief? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
-          <div class="faq-a">You can contact HealthDocBrief through the website contact form or directly at contact.healthdocbrief@gmail.com.</div>
+          <div class="faq-a">Use the email button on this page or write directly to contact.healthdocbrief@gmail.com.</div>
         </details>
         <details class="faq-item" name="faq">
           <summary class="faq-q">Can I request a correction to a published health article? <span style="color:var(--primary); font-size:24px; transition: transform 0.3s ease;">+</span></summary>
