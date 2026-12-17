@@ -133,6 +133,7 @@
       ['What infections cause night sweats: flu duration and red flags','symptoms-guides/what-infections-cause-night-sweats.html','Symptoms & Guides','infections night sweats flu fever tuberculosis tb endocarditis hiv bacterial viral how long'],
       ['Cold sweats at night: causes, stress and low blood sugar','symptoms-guides/what-causes-cold-sweats-at-night.html','Symptoms & Guides','cold sweats night clammy stress anxiety low blood sugar hypoglycemia sleep apnea cold sweaty feet diaphoresis'],
       ['How to manage night sweats: cooling relief, alcohol, cannabis and magnesium','symptoms-guides/how-to-manage-night-sweats.html','Symptoms & Guides','manage night sweats deal hot while sleep alcohol cannabis withdrawal magnesium cooling bedroom'],
+      ['Night sweats in men and low testosterone: causes, testing and red flags','symptoms-guides/night-sweats-in-men-low-testosterone.html','Symptoms & Guides','night sweats men low testosterone hypogonadism male hot flashes testosterone testing sleep apnea thyroid'],
       ['What is an advance healthcare directive?','prevention/what-is-an-advance-healthcare-directive.html','Prevention','advance directive living will'],
       ['Fiber and hydration for everyday gut health','wellness/fiber-hydration-everyday-gut-health.html','Wellness','fiber hydration gut digestion'],
       ['How to improve gut health','wellness/how-to-improve-gut-health.html','Wellness','gut health digestion microbiome'],
