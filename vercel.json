@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/conditions/prediabetes.html",
+      "destination": "/conditions/prediabetes-numbers-symptoms-how-to-reverse-it.html",
+      "permanent": true
+    },
+    {
       "source": "/symptoms-guides/low-ferritin-symptoms.html",
       "destination": "/conditions/iron-deficiency-symptoms-ferritin-levels-treatment.html",
       "permanent": true
@@ -32,7 +37,12 @@
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "healthdocbrief.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "healthdocbrief.com"
+        }
+      ],
       "destination": "https://www.healthdocbrief.com/:path*",
       "permanent": true
     }
