@@ -1,6 +1,36 @@
 {
   "redirects": [
     {
+      "source": "/symptoms-guides/low-ferritin-symptoms.html",
+      "destination": "/conditions/iron-deficiency-symptoms-ferritin-levels-treatment.html",
+      "permanent": true
+    },
+    {
+      "source": "/guest-post-guidelines/submit-a-health-guest-post.html",
+      "destination": "/guest-post-guidelines/",
+      "permanent": true
+    },
+    {
+      "source": "/conditions/iron-deficiency-symptoms.html",
+      "destination": "/conditions/iron-deficiency-symptoms-ferritin-levels-treatment.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms-guides/headaches-symptoms.html",
+      "destination": "/symptoms-guides/headaches-symptoms-types-causes-red-flags.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms-guides/home-health-care-clinical-care-at-home.html",
+      "destination": "/symptoms-guides/what-is-home-health-care.html",
+      "permanent": true
+    },
+    {
+      "source": "/briefs/type-2-diabetes-early-signs-blood-sugar-daily-care.html",
+      "destination": "/conditions/type-2-diabetes-early-signs-blood-sugar-daily-care.html",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "healthdocbrief.com" }],
       "destination": "https://www.healthdocbrief.com/:path*",
