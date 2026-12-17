@@ -367,3 +367,17 @@ form.card h2{font-size:1.5rem;margin-bottom:.3em}
 .topic-group span{display:block;color:var(--muted);font-size:.9rem;line-height:1.5;margin-top:2px}
 @media (max-width:1020px){.topic-groups{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.topic-groups{grid-template-columns:1fr}}
+
+/* Social media icons (footer + contact, same brand palette) */
+.footer-social{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:36px}
+.footer-social>span{color:#fff;font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.social-icons{display:flex;gap:10px;flex-wrap:wrap}
+.social-icons a,.social-icons .social-icon-soon{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgba(255,255,255,.28);border-radius:50%;color:#CBD5E1;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.social-icons a:hover{background:var(--sky);border-color:var(--sky);color:var(--navy);text-decoration:none}
+.social-icons svg{width:18px;height:18px;fill:currentColor}
+.social-icons--light a,.social-icons--light .social-icon-soon{border-color:var(--line);color:var(--navy);background:#fff}
+.social-icons--light a:hover{background:var(--sky);border-color:var(--sky);color:var(--navy)}
+.social-icons--named{margin-top:18px}
+.social-icons--named a,.social-icons--named .social-icon-soon{width:auto;height:auto;border-radius:999px;padding:9px 16px;gap:8px;font-weight:700;font-size:.95rem}
+
+.social-icons .social-icon-soon{opacity:.55;cursor:default}
