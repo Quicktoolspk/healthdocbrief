@@ -355,3 +355,15 @@ form.card h2{font-size:1.5rem;margin-bottom:.3em}
   .header-inner{gap:12px}
   .brand img{height:32px}
 }
+
+/* Popular health topics (homepage SEO content, same brand palette) */
+.topic-groups{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.topic-group{background:var(--sky-50);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.topic-group h3{font-size:1.08rem;margin:0 0 14px;color:var(--navy)}
+.topic-group ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.topic-group li{margin:0}
+.topic-group a{color:var(--navy);font-weight:700;text-decoration:none;line-height:1.4}
+.topic-group a:hover{color:var(--link);text-decoration:underline}
+.topic-group span{display:block;color:var(--muted);font-size:.9rem;line-height:1.5;margin-top:2px}
+@media (max-width:1020px){.topic-groups{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.topic-groups{grid-template-columns:1fr}}
