@@ -128,6 +128,7 @@
       ['How to stop stomach bloating','symptoms-guides/how-to-stop-stomach-bloating.html','Symptoms & Guides','bloating stomach relief'],
       ['Menstrual bloating relief','symptoms-guides/menstrual-bloating-relief.html','Symptoms & Guides','period menstrual bloating'],
       ['Night time sweats menopause: causes and cooling relief','symptoms-guides/night-time-sweats-menopause.html','Symptoms & Guides','menopause night sweats perimenopause hot flashes thyroid vasomotor'],
+      ['Night sweats pregnancy: early signs, causes and cooling relief','symptoms-guides/night-sweats-pregnancy.html','Symptoms & Guides','pregnancy night sweats early pregnancy sweating sign progesterone fever'],
       ['What is an advance healthcare directive?','prevention/what-is-an-advance-healthcare-directive.html','Prevention','advance directive living will'],
       ['Fiber and hydration for everyday gut health','wellness/fiber-hydration-everyday-gut-health.html','Wellness','fiber hydration gut digestion'],
       ['How to improve gut health','wellness/how-to-improve-gut-health.html','Wellness','gut health digestion microbiome'],
