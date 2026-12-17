@@ -131,6 +131,7 @@
       ['Night sweats pregnancy: early signs, causes and cooling relief','symptoms-guides/night-sweats-pregnancy.html','Symptoms & Guides','pregnancy night sweats early pregnancy sweating sign progesterone fever'],
       ['Zoloft, Lexapro and Prozac night sweats: SSRI sweating','symptoms-guides/ssri-antidepressant-night-sweats.html','Symptoms & Guides','zoloft lexapro prozac ssri antidepressant night sweats sertraline escitalopram fluoxetine serotonin'],
       ['What infections cause night sweats: flu duration and red flags','symptoms-guides/what-infections-cause-night-sweats.html','Symptoms & Guides','infections night sweats flu fever tuberculosis tb endocarditis hiv bacterial viral how long'],
+      ['Cold sweats at night: causes, stress and low blood sugar','symptoms-guides/what-causes-cold-sweats-at-night.html','Symptoms & Guides','cold sweats night clammy stress anxiety low blood sugar hypoglycemia sleep apnea cold sweaty feet diaphoresis'],
       ['What is an advance healthcare directive?','prevention/what-is-an-advance-healthcare-directive.html','Prevention','advance directive living will'],
       ['Fiber and hydration for everyday gut health','wellness/fiber-hydration-everyday-gut-health.html','Wellness','fiber hydration gut digestion'],
       ['How to improve gut health','wellness/how-to-improve-gut-health.html','Wellness','gut health digestion microbiome'],
