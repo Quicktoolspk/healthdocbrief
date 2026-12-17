@@ -87,4 +87,103 @@
     banner.querySelector('.accept').addEventListener('click', function () { setChoice('accepted'); banner.hidden = true; window.hdbOnConsent(); });
     banner.querySelector('.decline').addEventListener('click', function () { setChoice('declined'); banner.hidden = true; });
   }
+
+  // ---- Homepage search over published briefs (client-side, no backend) ----
+  var searchInput = document.getElementById('site-search');
+  var searchResults = document.getElementById('search-results');
+  var searchForm = document.getElementById('site-search-form');
+  if (searchInput && searchResults) {
+    var BRIEFS = [
+      ['Understanding high blood pressure','briefs/understanding-high-blood-pressure.html','Conditions','hypertension bp systolic diastolic'],
+      ['Routine health screenings by age','briefs/routine-health-screenings-by-age.html','Prevention','checkup screening age'],
+      ['Type 2 diabetes: early signs, blood sugar and daily care','conditions/type-2-diabetes-early-signs-blood-sugar-daily-care.html','Conditions','diabetes glucose sugar'],
+      ['High cholesterol: what the numbers mean','conditions/high-cholesterol-what-numbers-mean-heart-healthy-habits.html','Conditions','cholesterol ldl hdl heart'],
+      ['Lipoprotein(a): what your numbers mean and heart risk','conditions/lipoprotein-a-what-numbers-mean-heart-risk.html','Conditions','lpa lipoprotein heart'],
+      ['Iron deficiency: symptoms, ferritin levels and treatment','conditions/iron-deficiency-symptoms-ferritin-levels-treatment.html','Conditions','iron ferritin anemia fatigue'],
+      ['Prediabetes: what your numbers mean and what to do','conditions/prediabetes-numbers-symptoms-how-to-reverse-it.html','Conditions','prediabetes glucose a1c'],
+      ['Norovirus: symptoms, recovery and hydration','conditions/norovirus-symptoms-recovery-hydration.html','Conditions','norovirus stomach flu vomiting'],
+      ['PCOS symptoms','conditions/pcos-symptoms.html','Conditions','pcos polycystic ovary'],
+      ['Thyroid symptoms','conditions/thyroid-symptoms.html','Conditions','thyroid tsh hypothyroid'],
+      ['Vitamin D deficiency: symptoms, levels and safe dosage','conditions/vitamin-d-deficiency.html','Conditions','vitamin d deficiency supplement'],
+      ['Mental health: meaning and examples','conditions/mental-health-meaning-and-examples.html','Conditions','mental health wellbeing'],
+      ['Home health care vs hospice care','conditions/home-health-care-vs-hospice-care.html','Conditions','hospice home care'],
+      ['Shortness of breath: when it is mild vs urgent','symptoms-guides/shortness-of-breath-when-it-is-mild-vs-urgent.html','Symptoms & Guides','breath breathing urgent'],
+      ['Dizziness and lightheadedness: causes and warning signs','symptoms-guides/dizziness-lightheadedness-common-causes-warning-signs.html','Symptoms & Guides','dizzy vertigo lightheaded'],
+      ['RSV symptoms in babies, children and adults','symptoms-guides/rsv-symptoms-babies-children-adults.html','Symptoms & Guides','rsv respiratory virus'],
+      ['Headaches: types, causes and red flags','symptoms-guides/headaches-symptoms-types-causes-red-flags.html','Symptoms & Guides','headache migraine'],
+      ['Fatigue: causes','symptoms-guides/fatigue-causes.html','Symptoms & Guides','fatigue tired'],
+      ['Primary care vs urgent care vs ER','symptoms-guides/primary-care-vs-urgent-care-vs-er.html','Symptoms & Guides','urgent care emergency er doctor'],
+      ['What is home health care?','symptoms-guides/what-is-home-health-care.html','Symptoms & Guides','home health care'],
+      ['Bloated stomach: causes and relief','symptoms-guides/bloated-stomach-and-hard.html','Symptoms & Guides','bloating stomach gas'],
+      ['Can anxiety cause dizziness?','symptoms-guides/can-anxiety-cause-dizziness.html','Symptoms & Guides','anxiety dizziness'],
+      ['Can a UTI cause bloating?','symptoms-guides/can-uti-cause-bloating.html','Symptoms & Guides','uti bloating urinary'],
+      ['Can sinus problems cause dizziness?','symptoms-guides/can-sinus-cause-dizziness.html','Symptoms & Guides','sinus dizziness'],
+      ['Dizziness causes and vertigo relief','symptoms-guides/dizziness-causes-vertigo-relief.html','Symptoms & Guides','vertigo dizziness'],
+      ['Does coffee cause bloating?','symptoms-guides/does-coffee-cause-bloating.html','Symptoms & Guides','coffee bloating'],
+      ['Does creatine make you bloated?','symptoms-guides/does-creatine-make-you-bloated.html','Symptoms & Guides','creatine bloating'],
+      ['Does dehydration cause dizziness?','symptoms-guides/does-dehydration-cause-dizziness.html','Symptoms & Guides','dehydration dizziness water'],
+      ['Does high blood pressure cause dizziness?','symptoms-guides/does-high-blood-pressure-cause-dizziness.html','Symptoms & Guides','blood pressure dizziness hypertension'],
+      ['Foods that help with bloating','symptoms-guides/foods-that-help-with-bloating.html','Symptoms & Guides','bloating foods diet'],
+      ['How to stop dizziness','symptoms-guides/how-to-stop-dizziness.html','Symptoms & Guides','dizziness stop relief'],
+      ['How to stop stomach bloating','symptoms-guides/how-to-stop-stomach-bloating.html','Symptoms & Guides','bloating stomach relief'],
+      ['Menstrual bloating relief','symptoms-guides/menstrual-bloating-relief.html','Symptoms & Guides','period menstrual bloating'],
+      ['What is an advance healthcare directive?','prevention/what-is-an-advance-healthcare-directive.html','Prevention','advance directive living will'],
+      ['Fiber and hydration for everyday gut health','wellness/fiber-hydration-everyday-gut-health.html','Wellness','fiber hydration gut digestion'],
+      ['How to improve gut health','wellness/how-to-improve-gut-health.html','Wellness','gut health digestion microbiome'],
+      ['Better sleep hygiene: habits for restful nights','wellness/better-sleep-hygiene-practical-habits-restful-nights.html','Wellness','sleep insomnia rest'],
+      ['Is hot water good for health?','wellness/is-hot-water-good-for-health.html','Wellness','hot water hydration'],
+      ['Magnesium: health benefits','wellness/magnesium-health-benefits.html','Wellness','magnesium supplement'],
+      ['Health and wellbeing: what it means','wellness/health-and-wellbeing-what-it-means.html','Wellness','wellbeing wellness'],
+      ['Home health care vs long-term care','wellness/home-health-care-vs-long-term-care.html','Wellness','home care long term'],
+      ['Understanding routine blood tests','medical-updates/understanding-routine-blood-tests-cbc-basic-panels.html','Medical Updates','blood test cbc lab results']
+    ];
+    var closeResults = function () {
+      searchResults.hidden = true;
+      searchInput.setAttribute('aria-expanded', 'false');
+    };
+    var renderResults = function () {
+      var q = searchInput.value.trim().toLowerCase();
+      if (q.length < 2) { closeResults(); return; }
+      var matches = BRIEFS.filter(function (b) {
+        return (b[0] + ' ' + b[2] + ' ' + b[3]).toLowerCase().indexOf(q) !== -1;
+      }).slice(0, 6);
+      searchResults.innerHTML = '';
+      if (!matches.length) {
+        var li = document.createElement('li');
+        li.className = 'sr-none';
+        li.textContent = 'No briefs match "' + searchInput.value.trim() + '". Try another term, or browse all briefs.';
+        searchResults.appendChild(li);
+      } else {
+        matches.forEach(function (b) {
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = b[1];
+          a.setAttribute('role', 'option');
+          var cat = document.createElement('span');
+          cat.className = 'sr-cat';
+          cat.textContent = b[2];
+          a.appendChild(cat);
+          a.appendChild(document.createTextNode(b[0]));
+          li.appendChild(a);
+          searchResults.appendChild(li);
+        });
+      }
+      searchResults.hidden = false;
+      searchInput.setAttribute('aria-expanded', 'true');
+    };
+    searchInput.addEventListener('input', renderResults);
+    searchInput.addEventListener('focus', renderResults);
+    searchInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeResults();
+    });
+    document.addEventListener('click', function (e) {
+      if (!searchResults.contains(e.target) && e.target !== searchInput) closeResults();
+    });
+    if (searchForm) {
+      searchForm.addEventListener('submit', function (e) {
+        var first = searchResults.querySelector('a');
+        if (first) { e.preventDefault(); window.location.href = first.href; }
+      });
+    }
+  }
 })();
