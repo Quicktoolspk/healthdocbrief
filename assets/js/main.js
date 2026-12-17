@@ -127,6 +127,7 @@
       ['How to stop dizziness','symptoms-guides/how-to-stop-dizziness.html','Symptoms & Guides','dizziness stop relief'],
       ['How to stop stomach bloating','symptoms-guides/how-to-stop-stomach-bloating.html','Symptoms & Guides','bloating stomach relief'],
       ['Menstrual bloating relief','symptoms-guides/menstrual-bloating-relief.html','Symptoms & Guides','period menstrual bloating'],
+      ['Night time sweats menopause: causes and cooling relief','symptoms-guides/night-time-sweats-menopause.html','Symptoms & Guides','menopause night sweats perimenopause hot flashes thyroid vasomotor'],
       ['What is an advance healthcare directive?','prevention/what-is-an-advance-healthcare-directive.html','Prevention','advance directive living will'],
       ['Fiber and hydration for everyday gut health','wellness/fiber-hydration-everyday-gut-health.html','Wellness','fiber hydration gut digestion'],
       ['How to improve gut health','wellness/how-to-improve-gut-health.html','Wellness','gut health digestion microbiome'],
