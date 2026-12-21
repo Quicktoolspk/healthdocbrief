@@ -104,7 +104,7 @@
       ['Norovirus: symptoms, recovery and hydration','conditions/norovirus-symptoms-recovery-hydration.html','Conditions','norovirus stomach flu vomiting'],
       ['PCOS symptoms','conditions/pcos-symptoms.html','Conditions','pcos polycystic ovary'],
       ['Thyroid symptoms','conditions/thyroid-symptoms.html','Conditions','thyroid tsh hypothyroid'],
-      ['Vitamin D deficiency: symptoms, levels and safe dosage','conditions/vitamin-d-deficiency.html','Conditions','vitamin d deficiency supplement'],
+      ['What are the symptoms of vitamin D deficiency? Signs and testing','conditions/vitamin-d-deficiency.html','Conditions','what is a symptom of vitamin d deficiency what are the symptoms signs low vitamin d bone pain muscle weakness tiredness blood test levels ng ml nmol supplement'],
       ['Mental health: meaning and examples','conditions/mental-health-meaning-and-examples.html','Conditions','mental health wellbeing'],
       ['Home health care vs hospice care','conditions/home-health-care-vs-hospice-care.html','Conditions','hospice home care'],
       ['Shortness of breath: when it is mild vs urgent','symptoms-guides/shortness-of-breath-when-it-is-mild-vs-urgent.html','Symptoms & Guides','breath breathing urgent'],
