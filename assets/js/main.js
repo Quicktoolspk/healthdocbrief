@@ -120,7 +120,7 @@
       ['Can sinus problems cause dizziness?','symptoms-guides/can-sinus-cause-dizziness.html','Symptoms & Guides','sinus dizziness'],
       ['Dizziness causes and vertigo relief','symptoms-guides/dizziness-causes-vertigo-relief.html','Symptoms & Guides','vertigo dizziness'],
       ['Does coffee cause bloating?','symptoms-guides/does-coffee-cause-bloating.html','Symptoms & Guides','coffee bloating'],
-      ['Does creatine make you bloated?','symptoms-guides/does-creatine-make-you-bloated.html','Symptoms & Guides','creatine bloating'],
+      ['Why does creatine cause bloating? Water retention explained','symptoms-guides/does-creatine-make-you-bloated.html','Symptoms & Guides','why does creatine cause bloating water retention loading stomach discomfort weight gain'],
       ['Does dehydration cause dizziness?','symptoms-guides/does-dehydration-cause-dizziness.html','Symptoms & Guides','dehydration dizziness water'],
       ['Does high blood pressure cause dizziness?','symptoms-guides/does-high-blood-pressure-cause-dizziness.html','Symptoms & Guides','blood pressure dizziness hypertension'],
       ['Foods that help with bloating','symptoms-guides/foods-that-help-with-bloating.html','Symptoms & Guides','bloating foods diet'],
