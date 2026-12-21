@@ -138,6 +138,7 @@
       ['Night sweats and lymphoma: symptoms, cancer warning signs and testing','symptoms-guides/night-sweats-lymphoma-cancer-warning-signs.html','Symptoms & Guides','night sweats lymphoma cancer warning signs B symptoms swollen lymph nodes drenching night sweats Hodgkin non-Hodgkin'],
       ['Why am I so bloated I look pregnant? Causes, relief and red flags','symptoms-guides/why-am-i-so-bloated-i-look-pregnant.html','Symptoms & Guides','bloated look pregnant stomach swelling distension gas constipation IBS hormones period bloating women'],
       ['Can vitamin D deficiency cause weight gain?','conditions/can-vitamin-d-deficiency-cause-weight-gain.html','Conditions','vitamin d deficiency weight gain obesity supplements lose weight low vitamin d fat'],
+      ['Why am I bloated after eating? Causes, triggers and relief','symptoms-guides/why-am-i-bloated-after-eating.html','Symptoms & Guides','bloated after eating meals food gas stomach swelling portion constipation IBS'],
       ['What is an advance healthcare directive?','prevention/what-is-an-advance-healthcare-directive.html','Prevention','advance directive living will'],
       ['Fiber and hydration for everyday gut health','wellness/fiber-hydration-everyday-gut-health.html','Wellness','fiber hydration gut digestion'],
       ['How to improve gut health','wellness/how-to-improve-gut-health.html','Wellness','gut health digestion microbiome'],
