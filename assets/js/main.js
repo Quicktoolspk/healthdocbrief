@@ -143,6 +143,8 @@
       ['Why am I bloated all the time? Causes, tests and relief','symptoms-guides/why-am-i-bloated-all-the-time.html','Symptoms & Guides','bloated all the time constant bloating morning constipation IBS coeliac persistent'],
       ['What causes bloating in women? Hormones, gut and red flags','symptoms-guides/what-causes-bloating-in-women.html','Symptoms & Guides','what causes bloating in women hormones period menopause endometriosis PCOS ovarian'],
       ['What causes night sweats in men over 60? Causes and red flags','symptoms-guides/night-sweats-men-over-60.html','Symptoms & Guides','night sweats men over 60 older men testosterone sleep apnoea medicines'],
+      ['Circadian Rhythm: Body Clock, Sleep Cycle and Reset','wellness/circadian-rhythm.html','Wellness','circadian rhythm body clock sleep wake cycle melatonin light shift work jet lag reset'],
+      ['A1C (HbA1c) Test Explained: Ranges in % and mmol/mol','conditions/a1c-hba1c-test-explained.html','Conditions','a1c hba1c test normal prediabetes diabetes range mmol/mol percent lower'],
       ['Best Bedding for Night Sweats: Breathable Materials','symptoms-guides/best-bedding-for-night-sweats.html','Symptoms & Guides','best bedding night sweats cotton linen bamboo breathable sheets duvet'],
       ['Ideal Room Temperature for Night Sweats','symptoms-guides/ideal-room-temperature-for-night-sweats.html','Symptoms & Guides','ideal room temperature night sweats bedroom temperature sleep cool fan'],
       ['Chest Pain: Causes, Red Flags and Emergency Signs','symptoms-guides/chest-pain.html','Symptoms & Guides','chest pain heart attack emergency angina pressure squeezing'],
