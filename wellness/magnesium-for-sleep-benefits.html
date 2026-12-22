@@ -869,6 +869,27 @@
     .emergency-grid { grid-template-columns: 1fr; }
     .emergency-number { font-size: 34px; }
   }
+
+  /* Premium section design upgrade (UI fix) */
+  .md-section{padding:64px 24px}
+  .md-section .section-kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#ecfeff;border:1px solid #a5f3fc;color:#0e7490;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+  .md-section .section-title{position:relative;padding-left:18px;margin:16px 0 26px}
+  .md-section .section-title::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:5px;border-radius:99px;background:linear-gradient(180deg,#0891b2,#22d3ee)}
+  .md-section .content-block{background:#fff;border:1px solid #e2e8f0;border-radius:24px;padding:34px 36px;box-shadow:0 18px 44px rgba(15,23,42,.07)}
+  .md-section.light-alt .content-block{box-shadow:0 18px 44px rgba(8,145,178,.09)}
+  .md-section .content-block>p:first-child{font-size:18px}
+  .md-section .content-block table{width:100%;border-collapse:separate;border-spacing:0;margin:26px 0;border:1px solid #bae6fd;border-radius:16px;overflow:hidden;font-size:15.5px;line-height:1.6}
+  .md-section .content-block thead th{background:linear-gradient(90deg,#0F172A,#0e7490);color:#fff;text-align:left;padding:15px 18px;font-weight:800}
+  .md-section .content-block tbody td{padding:14px 18px;border-top:1px solid #e2e8f0;color:#334155;vertical-align:top}
+  .md-section .content-block tbody tr:nth-child(even) td{background:#f0fdff}
+  .md-section .content-block tbody tr:hover td{background:#ecfeff}
+  .md-section .content-block ul,.md-section .content-block ol{display:grid;gap:12px;margin:22px 0;padding:0;list-style:none}
+  .md-section .content-block ul li,.md-section .content-block ol li{position:relative;padding:16px 18px 16px 48px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;line-height:1.75;color:#334155}
+  .md-section .content-block ul li::before{content:"";position:absolute;left:18px;top:22px;width:12px;height:12px;border-radius:50%;background:#ecfeff;border:3px solid #0891b2}
+  .md-section .content-block h3{margin:28px 0 12px;font-size:23px}
+  .side-icon{opacity:.10}
+  @media(max-width:700px){.md-section{padding:48px 16px}.md-section .content-block{padding:24px 20px;border-radius:18px}.md-section .content-block table{display:block;overflow-x:auto;white-space:normal}.md-section .content-block thead th,.md-section .content-block tbody td{padding:12px 14px;font-size:14px}}
+  @media(prefers-reduced-motion:reduce){.side-icon{animation:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -1002,6 +1023,12 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="side-animations" aria-hidden="true">
+<div class="side-icon" style="top:10%;left:3%;width:140px;height:140px;color:#0891b2;animation-delay:0s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></div>
+<div class="side-icon" style="top:42%;left:5%;width:105px;height:105px;color:#22d3ee;animation-delay:2.5s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.4l6.1-.8z"/></svg></div>
+<div class="side-icon" style="top:24%;right:4%;width:120px;height:120px;color:#0e7490;animation-delay:1.5s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+<div class="side-icon" style="top:70%;right:3%;width:130px;height:130px;color:#6366f1;animation-delay:3.5s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 12 4 20 4c0 8-6 15-15 15z"/><path d="M5 19c3-6 7-10 11-12"/></svg></div>
+</div>
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="../" aria-label="HealthDocBrief home"><img src="../assets/images/logo/healthdocbrief-horizontal.svg" alt="HealthDocBrief" width="208" height="40"></a>
