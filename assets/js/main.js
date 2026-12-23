@@ -173,6 +173,9 @@
       ['Health and wellbeing: what it means','wellness/health-and-wellbeing-what-it-means.html','Wellness','wellbeing wellness'],
       ['Home health care vs long-term care','wellness/home-health-care-vs-long-term-care.html','Wellness','home care long term'],
       ['Understanding routine blood tests','medical-updates/understanding-routine-blood-tests-cbc-basic-panels.html','Medical Updates','blood test cbc lab results']
+      ['Why Am I Still Tired After Sleeping 8 Hours?','wellness/tired-after-sleeping-8-hours.html','Wellness','still tired after sleeping 8 hours tired after 8 hours sleep wake up tired unrefreshing sleep sleep apnoea fatigue causes thyroid iron deficiency sleep quality'],
+      ['Can Thyroid Problems Cause Hair Loss?','conditions/can-thyroid-cause-hair-loss.html','Conditions','can thyroid cause hair loss thyroid hair loss hypothyroidism hair loss hyperthyroidism hair thinning thyroid symptoms hair shedding TSH free T4'],
+      ['Low Ferritin Symptoms: Signs Iron Stores Are Low','conditions/low-ferritin-symptoms.html','Conditions','low ferritin symptoms ferritin levels low iron stores ferritin hair loss restless legs iron deficiency without anaemia ferritin test fatigue'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
