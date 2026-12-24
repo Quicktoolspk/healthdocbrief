@@ -410,4 +410,35 @@ form.card h2{font-size:1.5rem;margin-bottom:.3em}
 @media (max-width:1020px){.christmas-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.christmas-grid{grid-template-columns:1fr}.christmas-home{padding:48px 0}}
 @media (prefers-reduced-motion:reduce){.christmas-snow{animation:none}.christmas-card{transition:none}}
+
+/* christmas-touch: temporary festive touches on existing homepage sections, remove with this whole christmas block */
+.christmas-touch-eyebrow{background:#FEE2E2;color:#991B1B}
+.christmas-touch-featured{position:relative}
+.christmas-touch-featured::before{content:"";position:absolute;right:14px;top:-16px;width:44px;height:33px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Cpath d='M12 38Q14 14 34 8Q48 4 54 14Q44 12 40 20Q30 14 24 38Z' fill='%23D92B2B'/%3E%3Ccircle cx='55' cy='15' r='6' fill='%23FFFFFF'/%3E%3Crect x='8' y='36' width='38' height='9' rx='4.5' fill='%23FFFFFF'/%3E%3C/svg%3E") center/contain no-repeat;transform:rotate(14deg);pointer-events:none;z-index:3}
+.christmas-touch-tag{background:#FEF3C7;color:#92400E}
+.christmas-touch-trust{position:relative}
+.christmas-touch-trust::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:repeating-linear-gradient(90deg,#D92B2B 0 26px,#F5C542 26px 52px,#38BDF8 52px 78px,#fff 78px 104px)}
+.christmas-touch-trust .trust-grid strong::before{content:"\2605 ";color:#D92B2B}
+.christmas-touch-cats .section-head h2,.christmas-touch-latest .section-head h2,.christmas-touch-popular .section-head h2,.christmas-touch-write .section-head h2,.christmas-touch-faq .section-head h2{position:relative;padding-bottom:14px}
+.christmas-touch-cats .section-head h2::after,.christmas-touch-latest .section-head h2::after,.christmas-touch-popular .section-head h2::after,.christmas-touch-write .section-head h2::after,.christmas-touch-faq .section-head h2::after{content:"";position:absolute;left:0;bottom:0;width:120px;height:5px;border-radius:99px;background:repeating-linear-gradient(90deg,#D92B2B 0 26px,#F5C542 26px 52px,#38BDF8 52px 78px,#fff 78px 104px)}
+.christmas-touch-cats .cat-card{position:relative}
+.christmas-touch-cats .cat-card::before{content:"\2744";position:absolute;top:14px;right:16px;color:#38BDF8;font-size:1rem;pointer-events:none}
+.christmas-touch-cats .cat-icon{background:#FEF3C7;color:#991B1B}
+.christmas-touch-latest .post{border-top:4px solid #D92B2B}
+.christmas-touch-latest .post:nth-child(3n+2){border-top-color:#F5C542}
+.christmas-touch-latest .post:nth-child(3n){border-top-color:#38BDF8}
+.christmas-touch-popular .topic-group{border-top:4px solid #F5C542;padding-top:16px}
+.christmas-touch-popular .topic-group h3::before{content:"\2605 ";color:#D92B2B}
+.christmas-touch-write .std{border-top:4px solid #38BDF8}
+.christmas-touch-write .std .num{color:#D92B2B}
+.christmas-touch-write .std:nth-child(2) .num{color:#D97706}
+.christmas-touch-write .std:nth-child(3) .num{color:#0284C7}
+.christmas-touch-write .std:nth-child(4) .num{color:#B91C1C}
+.christmas-touch-faq details{border-left:5px solid #D92B2B !important}
+.christmas-touch-faq details:nth-of-type(even){border-left-color:#F5C542 !important}
+.christmas-touch-faq summary::before{content:"\2605 ";color:#D97706}
+.christmas-touch-cta{position:relative;overflow:hidden}
+.christmas-touch-cta::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,#D92B2B 0 26px,#F5C542 26px 52px,#38BDF8 52px 78px,#fff 78px 104px)}
+.christmas-touch-cta-badge{margin-bottom:14px}
+@media (max-width:560px){.christmas-touch-featured::before{width:36px;height:27px;top:-13px;right:10px}}
 /* christmas-cap end */
