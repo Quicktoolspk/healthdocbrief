@@ -2,37 +2,37 @@
   "redirects": [
     {
       "source": "/conditions/prediabetes.html",
-      "destination": "/conditions/prediabetes-numbers-symptoms-how-to-reverse-it.html",
+      "destination": "https://www.healthdocbrief.com/conditions/prediabetes-numbers-symptoms-how-to-reverse-it.html",
       "permanent": true
     },
     {
       "source": "/symptoms-guides/low-ferritin-symptoms.html",
-      "destination": "/conditions/iron-deficiency-symptoms-ferritin-levels-treatment.html",
+      "destination": "https://www.healthdocbrief.com/conditions/low-ferritin-symptoms.html",
       "permanent": true
     },
     {
       "source": "/guest-post-guidelines/submit-a-health-guest-post.html",
-      "destination": "/guest-post-guidelines/",
+      "destination": "https://www.healthdocbrief.com/guest-post-guidelines/",
       "permanent": true
     },
     {
       "source": "/conditions/iron-deficiency-symptoms.html",
-      "destination": "/conditions/iron-deficiency-symptoms-ferritin-levels-treatment.html",
+      "destination": "https://www.healthdocbrief.com/conditions/iron-deficiency-symptoms-ferritin-levels-treatment.html",
       "permanent": true
     },
     {
       "source": "/symptoms-guides/headaches-symptoms.html",
-      "destination": "/symptoms-guides/headaches-symptoms-types-causes-red-flags.html",
+      "destination": "https://www.healthdocbrief.com/symptoms-guides/headaches-symptoms-types-causes-red-flags.html",
       "permanent": true
     },
     {
       "source": "/symptoms-guides/home-health-care-clinical-care-at-home.html",
-      "destination": "/symptoms-guides/what-is-home-health-care.html",
+      "destination": "https://www.healthdocbrief.com/symptoms-guides/what-is-home-health-care.html",
       "permanent": true
     },
     {
       "source": "/briefs/type-2-diabetes-early-signs-blood-sugar-daily-care.html",
-      "destination": "/conditions/type-2-diabetes-early-signs-blood-sugar-daily-care.html",
+      "destination": "https://www.healthdocbrief.com/conditions/type-2-diabetes-early-signs-blood-sugar-daily-care.html",
       "permanent": true
     },
     {
