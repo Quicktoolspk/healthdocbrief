@@ -184,6 +184,7 @@
       ['What Causes Hair Loss in Women?','conditions/what-causes-hair-loss-in-women.html','Conditions','what causes hair loss in women what hormone causes hair loss in women female hair loss dht androgenetic alopecia telogen effluvium ferritin thyroid menopause hair thinning'],
       ['Are Pickles Good for Gut Health?','wellness/are-pickles-good-for-gut-health.html','Wellness','are pickles good for gut health fermented pickles probiotics pickles gut health vinegar pickles kimchi sauerkraut sodium fermented foods'],
       ['Is Greek Yogurt Good for Gut Health?','wellness/is-greek-yogurt-good-for-gut-health.html','Wellness','is greek yogurt good for gut health greek yogurt probiotics live cultures yogurt gut health plain yogurt protein lactose fermented foods'],
+      ['Christmas Health Guide','wellness/christmas-health-guide.html','Wellness','christmas health guide healthy christmas holiday health tips christmas bloating christmas overeating alcohol sleep stress flu season blood sugar leftovers food safety'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
