@@ -103,7 +103,7 @@
       ['How to Reverse Prediabetes: Practical Action Plan','conditions/prediabetes-numbers-symptoms-how-to-reverse-it.html','Conditions','how to reverse prediabetes reverse prediabetes prediabetes diet a1c 5.7 6.4 borderline diabetes blood sugar plan'],
       ['Norovirus: symptoms, recovery and hydration','conditions/norovirus-symptoms-recovery-hydration.html','Conditions','norovirus stomach flu vomiting'],
       ['PCOS symptoms','conditions/pcos-symptoms.html','Conditions','pcos polycystic ovary'],
-      ['Thyroid symptoms','conditions/thyroid-symptoms.html','Conditions','thyroid tsh hypothyroid'],
+      ['How Can I Tell If I Have Thyroid Problems?','conditions/thyroid-symptoms.html','Conditions','how can i tell if i have thyroid problems thyroid symptoms signs of thyroid problems underactive thyroid overactive thyroid tsh test hypothyroidism hyperthyroidism'],
       ['What are the symptoms of vitamin D deficiency? Signs and testing','conditions/vitamin-d-deficiency.html','Conditions','what is a symptom of vitamin d deficiency what are the symptoms signs low vitamin d bone pain muscle weakness tiredness blood test levels ng ml nmol supplement'],
       ['Mental health: meaning and examples','conditions/mental-health-meaning-and-examples.html','Conditions','mental health wellbeing'],
       ['Home health care vs hospice care','conditions/home-health-care-vs-hospice-care.html','Conditions','hospice home care'],
@@ -179,6 +179,8 @@
       ['Why Am I Still Tired After Sleeping 8 Hours?','wellness/tired-after-sleeping-8-hours.html','Wellness','still tired after sleeping 8 hours tired after 8 hours sleep wake up tired unrefreshing sleep sleep apnoea fatigue causes thyroid iron deficiency sleep quality'],
       ['Can Thyroid Problems Cause Hair Loss?','conditions/can-thyroid-cause-hair-loss.html','Conditions','can thyroid cause hair loss thyroid hair loss hypothyroidism hair loss hyperthyroidism hair thinning thyroid symptoms hair shedding TSH free T4'],
       ['Low Ferritin Symptoms: Signs Iron Stores Are Low','conditions/low-ferritin-symptoms.html','Conditions','low ferritin symptoms ferritin levels low iron stores ferritin hair loss restless legs iron deficiency without anaemia ferritin test fatigue'],
+      ['Can High Cholesterol Cause Fatigue?','conditions/can-high-cholesterol-cause-fatigue.html','Conditions','can high cholesterol cause fatigue high cholesterol fatigue cholesterol tiredness statin fatigue cholesterol symptoms ldl heart health'],
+      ['Does Perimenopause Cause Fatigue?','symptoms-guides/does-perimenopause-cause-fatigue.html','Symptoms & Guides','does perimenopause cause fatigue perimenopause fatigue perimenopause tiredness menopause fatigue night sweats brain fog hormone fatigue women over 40'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
