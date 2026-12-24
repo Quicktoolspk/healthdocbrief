@@ -185,6 +185,9 @@
       ['Are Pickles Good for Gut Health?','wellness/are-pickles-good-for-gut-health.html','Wellness','are pickles good for gut health fermented pickles probiotics pickles gut health vinegar pickles kimchi sauerkraut sodium fermented foods'],
       ['Is Greek Yogurt Good for Gut Health?','wellness/is-greek-yogurt-good-for-gut-health.html','Wellness','is greek yogurt good for gut health greek yogurt probiotics live cultures yogurt gut health plain yogurt protein lactose fermented foods'],
       ['Christmas Health Guide','wellness/christmas-health-guide.html','Wellness','christmas health guide healthy christmas holiday health tips christmas bloating christmas overeating alcohol sleep stress flu season blood sugar leftovers food safety'],
+      ['Holiday Heart Syndrome at Christmas','wellness/holiday-heart-syndrome-christmas.html','Wellness','holiday heart syndrome heart attacks christmas christmas eve heart attack risk alcohol atrial fibrillation irregular heartbeat christmas chest pain warning signs cold weather heart'],
+      ['Christmas Depression and Holiday Blues','wellness/christmas-depression-holiday-blues.html','Wellness','christmas depression holiday blues why do i feel sad at christmas feeling depressed at christmas christmas loneliness seasonal affective disorder sad winter depression christmas stress grief at christmas mental health christmas'],
+      ['How to Avoid Weight Gain at Christmas','wellness/how-to-avoid-weight-gain-at-christmas.html','Wellness','how to avoid weight gain at christmas how much weight do you gain over christmas christmas weight gain holiday weight gain winter weight watch christmas diet tips avoid gaining weight holidays'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
