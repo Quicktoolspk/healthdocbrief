@@ -169,7 +169,7 @@
       ['What are the benefits of magnesium threonate? Evidence and safety','wellness/magnesium-threonate-benefits.html','Wellness','magnesium threonate Magtein memory focus brain sleep'],
       ['What is an advance healthcare directive?','prevention/what-is-an-advance-healthcare-directive.html','Prevention','advance directive living will'],
       ['Fiber and hydration for everyday gut health','wellness/fiber-hydration-everyday-gut-health.html','Wellness','fiber hydration gut digestion'],
-      ['How to improve gut health','wellness/how-to-improve-gut-health.html','Wellness','gut health digestion microbiome'],
+      ['How to Increase Gut Health','wellness/how-to-improve-gut-health.html','Wellness','how to increase gut health how to improve gut health gut health foods fibre fermented foods microbiome bloating digestion probiotics prebiotics'],
       ['Better sleep hygiene: habits for restful nights','wellness/better-sleep-hygiene-practical-habits-restful-nights.html','Wellness','sleep insomnia rest'],
       ['Is hot water good for health?','wellness/is-hot-water-good-for-health.html','Wellness','hot water hydration'],
       ['Magnesium: health benefits','wellness/magnesium-health-benefits.html','Wellness','magnesium supplement'],
@@ -182,6 +182,8 @@
       ['Can High Cholesterol Cause Fatigue?','conditions/can-high-cholesterol-cause-fatigue.html','Conditions','can high cholesterol cause fatigue high cholesterol fatigue cholesterol tiredness statin fatigue cholesterol symptoms ldl heart health'],
       ['Does Perimenopause Cause Fatigue?','symptoms-guides/does-perimenopause-cause-fatigue.html','Symptoms & Guides','does perimenopause cause fatigue perimenopause fatigue perimenopause tiredness menopause fatigue night sweats brain fog hormone fatigue women over 40'],
       ['What Causes Hair Loss in Women?','conditions/what-causes-hair-loss-in-women.html','Conditions','what causes hair loss in women what hormone causes hair loss in women female hair loss dht androgenetic alopecia telogen effluvium ferritin thyroid menopause hair thinning'],
+      ['Are Pickles Good for Gut Health?','wellness/are-pickles-good-for-gut-health.html','Wellness','are pickles good for gut health fermented pickles probiotics pickles gut health vinegar pickles kimchi sauerkraut sodium fermented foods'],
+      ['Is Greek Yogurt Good for Gut Health?','wellness/is-greek-yogurt-good-for-gut-health.html','Wellness','is greek yogurt good for gut health greek yogurt probiotics live cultures yogurt gut health plain yogurt protein lactose fermented foods'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
