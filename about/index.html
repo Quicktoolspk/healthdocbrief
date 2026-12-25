@@ -398,12 +398,49 @@
   @media (max-width: 1200px) { .side-animations { display: none; } }
 </style>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.healthdocbrief.com/#organization",
+      "name": "HealthDocBrief",
+      "url": "https://www.healthdocbrief.com/",
+      "logo": "https://www.healthdocbrief.com/assets/images/logo/healthdocbrief-horizontal.png",
+      "email": "contact.healthdocbrief@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/healthdocbrief/",
+        "https://www.facebook.com/healthdocbrief",
+        "https://www.linkedin.com/company/healthdocbrief/",
+        "https://www.youtube.com/@healthdocbrief",
+        "https://www.pinterest.com/healthdocbrief/",
+        "https://medium.com/@healthdocbrief"
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://www.healthdocbrief.com/about/#webpage",
+      "url": "https://www.healthdocbrief.com/about/",
+      "name": "About HealthDocBrief",
+      "description": "HealthDocBrief explains health topics in clear, plain language, using reliable sources and a transparent editorial policy.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.healthdocbrief.com/#website"
+      },
+      "about": {
+        "@id": "https://www.healthdocbrief.com/#organization"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../" aria-label="HealthDocBrief home"><img src="../assets/images/logo/healthdocbrief-horizontal.svg" alt="HealthDocBrief" width="208" height="40"></a>
+    <a class="brand" href="../" aria-label="HealthDocBrief home"><img src="../assets/images/logo/healthdocbrief-horizontal.svg" alt="HealthDocBrief" width="208" height="40" decoding="async"></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
     <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../briefs/">Briefs</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../symptoms-guides/">Symptoms</a></li><li><a href="../wellness/">Wellness</a></li><li><a href="../about/" aria-current="page">About</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
   </div>
@@ -689,7 +726,7 @@
       </div>
       
       <p style="font-family: 'Newsreader', serif; font-style: italic; font-size: 28px; color: #60a5fa; margin-top: 48px; font-weight: 600;">
-        HealthDocBrief — Making Health Information Easier to Understand.
+        HealthDocBrief, Making Health Information Easier to Understand.
       </p>
     </div>
   </section>
@@ -721,7 +758,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <img src="../assets/images/logo/healthdocbrief-horizontal-light.svg" alt="HealthDocBrief" width="198" height="38">
+        <img src="../assets/images/logo/healthdocbrief-horizontal-light.svg" alt="HealthDocBrief" width="198" height="38" decoding="async">
         <p>HealthDocBrief explains health topics in clear, plain language. Our content is for education only and never replaces advice from a qualified healthcare professional.</p>
       </div>
       <div><h4>Categories</h4><ul><li><a href="../conditions/">Conditions</a></li><li><a href="../symptoms-guides/">Symptoms &amp; Guides</a></li><li><a href="../prevention/">Prevention</a></li><li><a href="../wellness/">Wellness</a></li><li><a href="../medical-updates/">Medical Updates</a></li></ul></div>
