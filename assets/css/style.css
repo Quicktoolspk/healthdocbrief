@@ -444,3 +444,14 @@ form.card h2{font-size:1.5rem;margin-bottom:.3em}
 .christmas-touch-cta-badge{margin-bottom:14px}
 @media (max-width:560px){.christmas-touch-featured::before{width:36px;height:27px;top:-13px;right:10px}}
 /* christmas-cap end */
+
+/* Mobile and speed polish, 25 Dec 2026: prevent sideways scroll from wide tables and long words, bigger tap targets */
+html,body{overflow-x:hidden}
+.content-block table,.article-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+p,li,td,th{overflow-wrap:break-word}
+@media (max-width:560px){
+  .nav a{padding:12px 14px}
+  .btn{min-height:48px}
+  .faq-q{min-height:48px}
+  body{font-size:16.5px}
+}
