@@ -200,6 +200,12 @@
       ['When Are You No Longer Contagious With the Flu?','symptoms-guides/when-are-you-no-longer-contagious-with-flu.html','Symptoms & Guides','when are you no longer contagious with the flu how long are you contagious with flu flu contagious period fever free 24 hours return to work flu return to school flu cdc respiratory virus guidance flu mask hygiene'],
       ['COVID-19 in 2026: Symptoms, Testing and Isolation','symptoms-guides/covid-19-symptoms-testing-2026.html','Symptoms & Guides','covid 19 covid-19 symptoms 2026 covid testing rapid antigen test covid isolation how long contagious covid vs flu vs cold covid antiviral long covid covid vaccine when to seek care'],
       ['What Are Peptides? Supplements, Injections and Safety','wellness/what-are-peptides-are-they-safe.html','Wellness','peptide what are peptides peptide supplements are peptides safe collagen peptides BPC-157 TB-500 peptide injections growth hormone secretagogues GLP-1 creatine peptide'],
+      ['Does High Blood Pressure Cause Fatigue?','conditions/does-high-blood-pressure-cause-fatigue.html','Conditions','does high blood pressure cause fatigue high blood pressure tiredness hypertension fatigue blood pressure medicine tired sleep apnoea fatigue'],
+      ['Can Thyroid Eye Disease Go Away?','conditions/can-thyroid-eye-disease-go-away.html','Conditions','can thyroid eye disease go away thyroid eye disease treatment graves eye disease how long thyroid eye disease lasts teprotumumab'],
+      ['How Long Does Brain Fog Last?','symptoms-guides/how-long-does-brain-fog-last.html','Symptoms & Guides','how long does brain fog last brain fog duration brain fog recovery long covid brain fog menopause brain fog brain fog treatment'],
+      ['Can Allergies Cause Brain Fog?','symptoms-guides/can-allergies-cause-brain-fog.html','Symptoms & Guides','can allergies cause brain fog hay fever brain fog allergy fatigue antihistamine drowsiness allergic rhinitis concentration'],
+      ['Is Coffee Good for Gut Health?','wellness/is-coffee-good-for-gut-health.html','Wellness','is coffee good for gut health coffee gut microbiome coffee polyphenols decaf gut health coffee reflux ibs'],
+      ['Are Eggs Good for Gut Health?','wellness/are-eggs-good-for-gut-health.html','Wellness','are eggs good for gut health eggs gut microbiome choline tmao egg intolerance eggs bloating'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
