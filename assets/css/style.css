@@ -433,3 +433,28 @@ p,li,td,th{overflow-wrap:break-word}
 @media(prefers-reduced-motion:reduce){.home-premium *{transition:none!important}}
 
 .home-premium .cta-band p,.home-premium .cta-band a{color:#dbeafe}.home-premium .cta-band .btn{background:#38bdf8;color:#082f49}
+
+/* Homepage responsive fix Dec 2026: prevent squeezed 4-across cards on mobile and desktop-view widths */
+@media(max-width:1080px){
+  .home-premium .hero-grid{grid-template-columns:1fr;gap:40px}
+  .home-premium .hero h1{max-width:14ch}
+  .home-premium .featured-brief{max-width:560px;width:100%;transform:none}
+  .home-premium .trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-premium .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-premium .post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-premium .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .home-premium .hero{padding:52px 0 64px}
+  .home-premium .hero h1{font-size:clamp(2.35rem,11vw,3.2rem);max-width:12ch}
+  .home-premium .hero p.lead{font-size:1.08rem}
+  .home-premium .hero-search{flex-direction:column;border-radius:24px}
+  .home-premium .hero-search .btn{justify-content:center;width:100%}
+  .home-premium .hero-actions .btn{flex:1 1 100%;justify-content:center;text-align:center}
+  .home-premium .trust-grid{grid-template-columns:1fr}
+  .home-premium .trust-grid>div{padding:20px}
+  .home-premium .cat-grid{grid-template-columns:1fr}
+  .home-premium .post-grid{grid-template-columns:1fr}
+  .home-premium .topic-grid{grid-template-columns:1fr}
+  .home-premium section{padding-top:52px;padding-bottom:52px}
+}
