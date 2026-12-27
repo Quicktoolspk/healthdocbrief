@@ -206,6 +206,12 @@
       ['Can Allergies Cause Brain Fog?','symptoms-guides/can-allergies-cause-brain-fog.html','Symptoms & Guides','can allergies cause brain fog hay fever brain fog allergy fatigue antihistamine drowsiness allergic rhinitis concentration'],
       ['Is Coffee Good for Gut Health?','wellness/is-coffee-good-for-gut-health.html','Wellness','is coffee good for gut health coffee gut microbiome coffee polyphenols decaf gut health coffee reflux ibs'],
       ['Are Eggs Good for Gut Health?','wellness/are-eggs-good-for-gut-health.html','Wellness','are eggs good for gut health eggs gut microbiome choline tmao egg intolerance eggs bloating'],
+      ['Can Allergies Cause Dizziness?','symptoms-guides/can-allergies-cause-dizziness.html','Symptoms','can allergies cause dizziness allergies dizziness hay fever dizzy sinus pressure dizziness allergy medicine dizziness'],
+      ['Can a Pinched Nerve Cause Dizziness?','symptoms-guides/can-a-pinched-nerve-cause-dizziness.html','Symptoms','can a pinched nerve cause dizziness pinched nerve neck dizziness cervical radiculopathy dizziness neck pain dizzy'],
+      ['Does Dehydration Cause Fatigue?','symptoms-guides/does-dehydration-cause-fatigue.html','Symptoms','does dehydration cause fatigue dehydration tiredness signs of dehydration fatigue how much water fatigue'],
+      ['Is Sourdough Good for Gut Health?','wellness/is-sourdough-good-for-gut-health.html','Wellness','is sourdough good for gut health sourdough digestion benefits fermented bread gut sourdough bloating'],
+      ['Can Low Iron Cause Brain Fog?','conditions/can-low-iron-cause-brain-fog.html','Conditions','can low iron cause brain fog low ferritin brain fog iron deficiency concentration low iron symptoms'],
+      ['Do Statins Cause Brain Fog?','conditions/do-statins-cause-brain-fog.html','Conditions','do statins cause brain fog statin memory problems statin side effects brain fog cholesterol medicine fog'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
