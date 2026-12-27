@@ -152,7 +152,7 @@
       ['How to Lower A1C in 3 Months: Practical Plan','conditions/how-to-lower-a1c.html','Conditions','how to lower a1c lower hba1c in 3 months prediabetes diet exercise blood sugar control a1c target'],
       ['Vitamin B12 Deficiency Symptoms: Signs, Causes and Tests','conditions/vitamin-b12-deficiency-symptoms.html','Conditions','vitamin b12 deficiency symptoms low b12 signs pins and needles sore tongue tiredness pernicious anaemia b12 blood test'],
       ['Magnesium Deficiency Symptoms: Cramps, Twitching and Tests','conditions/magnesium-deficiency-symptoms.html','Conditions','magnesium deficiency symptoms low magnesium signs muscle cramps twitching magnesium blood test foods high in magnesium'],
-      ['What Helps With Brain Fog?','symptoms-guides/brain-fog-causes.html','Symptoms & Guides','what helps with brain fog brain fog causes how to clear brain fog brain fog treatment mentally foggy poor concentration forgetfulness menopause thyroid b12'],
+      ['How to Combat Brain Fog','symptoms-guides/brain-fog-causes.html','Symptoms & Guides','how to combat brain fog what helps with brain fog brain fog causes how to clear brain fog brain fog treatment mentally foggy poor concentration'],
       ['Circadian Rhythm: Body Clock, Sleep Cycle and Reset','wellness/circadian-rhythm.html','Wellness','circadian rhythm body clock sleep wake cycle melatonin light shift work jet lag reset'],
       ['A1C (HbA1c) Test Explained: Ranges in % and mmol/mol','conditions/a1c-hba1c-test-explained.html','Conditions','a1c hba1c test normal prediabetes diabetes range mmol/mol percent lower'],
       ['Best Bedding for Night Sweats: Breathable Materials','symptoms-guides/best-bedding-for-night-sweats.html','Symptoms & Guides','best bedding night sweats cotton linen bamboo breathable sheets duvet'],
@@ -169,7 +169,7 @@
       ['What are the benefits of magnesium threonate? Evidence and safety','wellness/magnesium-threonate-benefits.html','Wellness','magnesium threonate Magtein memory focus brain sleep'],
       ['What is an advance healthcare directive?','prevention/what-is-an-advance-healthcare-directive.html','Prevention','advance directive living will'],
       ['Fiber and hydration for everyday gut health','wellness/fiber-hydration-everyday-gut-health.html','Wellness','fiber hydration gut digestion'],
-      ['How to Increase Gut Health','wellness/how-to-improve-gut-health.html','Wellness','how to increase gut health how to improve gut health gut health foods fibre fermented foods microbiome bloating digestion probiotics prebiotics'],
+      ['Why Is Gut Health Important?','wellness/how-to-improve-gut-health.html','Wellness','why is gut health important how do i fix my gut health how to improve gut health how to increase gut health gut health foods fibre fermented foods microbiome'],
       ['Better sleep hygiene: habits for restful nights','wellness/better-sleep-hygiene-practical-habits-restful-nights.html','Wellness','sleep insomnia rest'],
       ['Is hot water good for health?','wellness/is-hot-water-good-for-health.html','Wellness','hot water hydration'],
       ['Magnesium: health benefits','wellness/magnesium-health-benefits.html','Wellness','magnesium supplement'],
@@ -181,7 +181,7 @@
       ['Low Ferritin Symptoms: Signs Iron Stores Are Low','conditions/low-ferritin-symptoms.html','Conditions','low ferritin symptoms ferritin levels low iron stores ferritin hair loss restless legs iron deficiency without anaemia ferritin test fatigue'],
       ['Can High Cholesterol Cause Fatigue?','conditions/can-high-cholesterol-cause-fatigue.html','Conditions','can high cholesterol cause fatigue high cholesterol fatigue cholesterol tiredness statin fatigue cholesterol symptoms ldl heart health'],
       ['Does Perimenopause Cause Fatigue?','symptoms-guides/does-perimenopause-cause-fatigue.html','Symptoms & Guides','does perimenopause cause fatigue perimenopause fatigue perimenopause tiredness menopause fatigue night sweats brain fog hormone fatigue women over 40'],
-      ['What Causes Hair Loss in Women?','conditions/what-causes-hair-loss-in-women.html','Conditions','what causes hair loss in women what hormone causes hair loss in women female hair loss dht androgenetic alopecia telogen effluvium ferritin thyroid menopause hair thinning'],
+      ['How to Treat Hair Loss in Women','conditions/what-causes-hair-loss-in-women.html','Conditions','how to treat hair loss in women can low iron cause hair loss in women what causes hair loss in women female hair loss ferritin hair shedding minoxidil'],
       ['Are Pickles Good for Gut Health?','wellness/are-pickles-good-for-gut-health.html','Wellness','are pickles good for gut health fermented pickles probiotics pickles gut health vinegar pickles kimchi sauerkraut sodium fermented foods'],
       ['Is Greek Yogurt Good for Gut Health?','wellness/is-greek-yogurt-good-for-gut-health.html','Wellness','is greek yogurt good for gut health greek yogurt probiotics live cultures yogurt gut health plain yogurt protein lactose fermented foods'],
       ['Christmas Health Guide','wellness/christmas-health-guide.html','Wellness','christmas health guide healthy christmas holiday health tips christmas bloating christmas overeating alcohol sleep stress flu season blood sugar leftovers food safety'],
@@ -212,6 +212,8 @@
       ['Is Sourdough Good for Gut Health?','wellness/is-sourdough-good-for-gut-health.html','Wellness','is sourdough good for gut health sourdough digestion benefits fermented bread gut sourdough bloating'],
       ['Can Low Iron Cause Brain Fog?','conditions/can-low-iron-cause-brain-fog.html','Conditions','can low iron cause brain fog low ferritin brain fog iron deficiency concentration low iron symptoms'],
       ['Do Statins Cause Brain Fog?','conditions/do-statins-cause-brain-fog.html','Conditions','do statins cause brain fog statin memory problems statin side effects brain fog cholesterol medicine fog'],
+      ['Can Anemia Cause Brain Fog?','conditions/can-anemia-cause-brain-fog.html','Conditions','can anemia cause brain fog anaemia brain fog anemia symptoms concentration low haemoglobin fatigue iron deficiency anemia b12 anemia'],
+      ['Does Medicare Cover GLP-1 for Prediabetes?','conditions/does-medicare-cover-glp-1-for-prediabetes.html','Conditions','does medicare cover glp-1 for prediabetes medicare glp-1 bridge prediabetes bmi 27 wegovy zepbound medicare weight loss coverage'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
