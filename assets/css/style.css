@@ -458,3 +458,13 @@ p,li,td,th{overflow-wrap:break-word}
   .home-premium .topic-grid{grid-template-columns:1fr}
   .home-premium section{padding-top:52px;padding-bottom:52px}
 }
+
+/* Homepage sections premium Dec 2026 */
+.home-premium section{position:relative}
+.home-premium .section-head h2{position:relative;padding-top:18px}
+.home-premium .section-head h2:before{content:"";position:absolute;top:0;left:0;width:56px;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--navy),var(--sky))}
+.home-premium .cat-card,.home-premium .post,.home-premium .info-card{overflow:hidden;position:relative}
+.home-premium .cat-card:before,.home-premium .post:before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--navy),var(--sky));opacity:.9}
+.home-premium .faq-item,.home-premium details{background:#fff;border:1px solid rgba(226,232,240,.95);border-radius:18px;box-shadow:0 8px 24px rgba(15,23,42,.05);margin-bottom:14px;padding:20px 22px}
+.home-premium .cta-band{border-radius:28px;box-shadow:0 24px 60px rgba(15,23,42,.22)}
+@media(max-width:640px){.home-premium .section-head h2{font-size:1.9rem}.home-premium .faq-item,.home-premium details{padding:17px}}
