@@ -482,3 +482,23 @@ p,li,td,th{overflow-wrap:break-word}
 .process-strip span{color:#CBD5E1;font-size:.92rem;line-height:1.45}
 @media(max-width:1080px){.trend-grid{grid-template-columns:repeat(2,1fr)}.process-strip{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.trend-grid,.process-strip{grid-template-columns:1fr}}
+
+/* Homepage stronger sections Dec 2026 */
+.need-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.need-card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid #E2E8F0;border-top:4px solid #0891b2;border-radius:18px;padding:22px;text-decoration:none;color:#0F172A;box-shadow:0 14px 34px rgba(15,23,42,.08);transition:transform .2s,box-shadow .2s}
+.need-card:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(15,23,42,.13)}
+.need-tag{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#0891b2}
+.need-card strong{font-size:1.08rem;line-height:1.35}
+.need-card small{color:#475569;line-height:1.55}
+.number-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.number-card{background:linear-gradient(135deg,#0F172A,#155e75);border-radius:16px;padding:20px;text-decoration:none;color:#fff;box-shadow:0 14px 30px rgba(15,23,42,.16)}
+.number-card strong{display:block;font-size:1.12rem;margin-bottom:6px}
+.number-card small{color:#bae6fd;line-height:1.5}
+.redflag-band{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;background:#fff7ed;border:1px solid #fed7aa;border-left:6px solid #ea580c;border-radius:20px;padding:28px}
+.redflag-band h2{margin:0 0 10px;color:#7c2d12}
+.redflag-band p{color:#431407;line-height:1.65;margin:0}
+.redflag-links{display:flex;flex-direction:column;gap:12px;justify-content:center}
+.redflag-links a{background:#fff;border:1px solid #fed7aa;border-radius:12px;padding:13px 16px;font-weight:700;color:#9a3412;text-decoration:none}
+.source-strip{margin:20px 0 0;text-align:center;color:#475569}
+@media(max-width:1080px){.need-grid,.number-grid{grid-template-columns:repeat(2,1fr)}.redflag-band{grid-template-columns:1fr}}
+@media(max-width:640px){.need-grid,.number-grid{grid-template-columns:1fr}}
