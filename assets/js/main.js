@@ -217,6 +217,12 @@
       ['Flu vs COVID vs RSV Symptoms','symptoms-guides/flu-vs-covid-vs-rsv-symptoms.html','Symptoms & Guides','flu vs covid vs rsv symptoms difference between flu covid rsv flu or covid rsv symptoms adults covid symptoms flu symptoms'],
       ['What Does Dry January Mean?','wellness/what-does-dry-january-mean.html','Wellness','what does dry january mean dry january benefits dry january liver alcohol free january benefits of not drinking for a month'],
       ['Creatine for Women','wellness/creatine-for-women.html','Wellness','creatine for women how much creatine should a woman take is creatine good for women is creatine safe for women creatine weight gain women'],
+      ['GLP-1 Supplements','wellness/glp-1-supplements.html','Wellness','glp-1 supplements do glp-1 supplements work natural glp-1 supplement berberine glp-1 glp-1 support supplement best glp-1 supplement without prescription'],
+      ['Magnesium Glycinate Benefits','wellness/magnesium-glycinate-benefits.html','Wellness','magnesium glycinate benefits magnesium glycinate for sleep how much magnesium glycinate should i take magnesium glycinate vs citrate magnesium glycinate side effects best time to take magnesium glycinate'],
+      ['Ceylon Cinnamon Benefits','wellness/ceylon-cinnamon-benefits.html','Wellness','ceylon cinnamon benefits ceylon vs cassia cinnamon coumarin cinnamon blood sugar how much ceylon cinnamon per day true cinnamon'],
+      ['What Is Fibermaxxing?','wellness/what-is-fibermaxxing.html','Wellness','what is fibermaxxing fibermaxxing benefits how much fibre per day high fibre diet bloating fibre foods gut health'],
+      ['Cortisol Face','wellness/cortisol-face.html','Wellness','cortisol face what is cortisol face puffy face stress high cortisol symptoms moon face cortisol face how to fix'],
+      ['How Much Protein Per Day?','wellness/how-much-protein-per-day.html','Wellness','how much protein per day how much protein do i need protein per day grams protein intake calculator needs muscle building protein older adults'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
