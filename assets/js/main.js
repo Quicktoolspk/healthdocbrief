@@ -214,6 +214,9 @@
       ['Do Statins Cause Brain Fog?','conditions/do-statins-cause-brain-fog.html','Conditions','do statins cause brain fog statin memory problems statin side effects brain fog cholesterol medicine fog'],
       ['Can Anemia Cause Brain Fog?','conditions/can-anemia-cause-brain-fog.html','Conditions','can anemia cause brain fog anaemia brain fog anemia symptoms concentration low haemoglobin fatigue iron deficiency anemia b12 anemia'],
       ['Does Medicare Cover GLP-1 for Prediabetes?','conditions/does-medicare-cover-glp-1-for-prediabetes.html','Conditions','does medicare cover glp-1 for prediabetes medicare glp-1 bridge prediabetes bmi 27 wegovy zepbound medicare weight loss coverage'],
+      ['Flu vs COVID vs RSV Symptoms','symptoms-guides/flu-vs-covid-vs-rsv-symptoms.html','Symptoms & Guides','flu vs covid vs rsv symptoms difference between flu covid rsv flu or covid rsv symptoms adults covid symptoms flu symptoms'],
+      ['What Does Dry January Mean?','wellness/what-does-dry-january-mean.html','Wellness','what does dry january mean dry january benefits dry january liver alcohol free january benefits of not drinking for a month'],
+      ['Creatine for Women','wellness/creatine-for-women.html','Wellness','creatine for women how much creatine should a woman take is creatine good for women is creatine safe for women creatine weight gain women'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
