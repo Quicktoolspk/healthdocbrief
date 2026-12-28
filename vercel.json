@@ -36,6 +36,16 @@
       "permanent": true
     },
     {
+      "source": "/conditions/lipoprotein-a-lp-a-levels-testing-what-to-do.html",
+      "destination": "https://www.healthdocbrief.com/conditions/lipoprotein-a-what-numbers-mean-heart-risk.html",
+      "permanent": true
+    },
+    {
+      "source": "/conditions/headaches-common-types-when-to-seek-help.html",
+      "destination": "https://www.healthdocbrief.com/symptoms-guides/headaches-symptoms-types-causes-red-flags.html",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
