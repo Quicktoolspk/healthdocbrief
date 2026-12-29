@@ -229,6 +229,9 @@
       ['How Long Does Perimenopause Last?','conditions/how-long-does-perimenopause-last.html','Conditions','how long does perimenopause last perimenopause duration average length of perimenopause perimenopause stages early late perimenopause signs perimenopause is ending when does perimenopause start'],
       ['Can You Get Pregnant During Perimenopause?','conditions/can-you-get-pregnant-during-perimenopause.html','Conditions','can you get pregnant during perimenopause perimenopause pregnancy chances fertility perimenopause contraception perimenopause how long pregnancy over 40 risks irregular periods pregnant'],
       ['How Long Do GLP-1 Side Effects Last?','conditions/how-long-do-glp-1-side-effects-last.html','Conditions','how long do glp-1 side effects last how to manage glp-1 side effects when do glp-1 side effects start glp-1 nausea how long semaglutide side effects timeline tirzepatide side effects how long'],
+      ['How to Know If You Have Walking Pneumonia','conditions/how-to-know-if-you-have-walking-pneumonia.html','Conditions','how do you know if you have walking pneumonia symptoms of walking pneumonia walking pneumonia without fever walking pneumonia test mycoplasma pneumonia dry cough tiredness'],
+      ['Walking Pneumonia vs Pneumonia Difference','conditions/walking-pneumonia-vs-pneumonia.html','Conditions','difference between pneumonia and walking pneumonia walking pneumonia vs pneumonia atypical pneumonia mycoplasma pneumonia symptoms fever severity treatment'],
+      ['Can You Die From Walking Pneumonia','conditions/can-you-die-from-walking-pneumonia.html','Conditions','can you die from walking pneumonia is walking pneumonia dangerous will walking pneumonia go away walking pneumonia recovery complications red flags'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
