@@ -552,3 +552,19 @@ p,li,td,th{overflow-wrap:break-word}
   .home-premium .featured-body h2{font-size:1.55rem}
 }
 @media(prefers-reduced-motion:reduce){.home-premium .featured-brief,.home-premium .featured-media img{transition:none}}
+
+/* Homepage hero doctor image and content icons Dec 2026 */
+.home-premium .featured-media{background:linear-gradient(160deg,#0f172a,#075985)}
+.home-premium .featured-media img{object-fit:cover;object-position:center}
+.home-premium .featured-icon-badge{position:absolute;top:14px;right:14px;z-index:2;width:48px;height:48px;display:grid;place-items:center;border-radius:16px;color:#075985;background:rgba(255,255,255,.9);border:1px solid rgba(186,230,253,.9);box-shadow:0 14px 34px rgba(15,23,42,.24);backdrop-filter:blur(8px);animation:featuredIconFloat 3.6s ease-in-out infinite}
+.home-premium .featured-icon-badge svg{width:27px;height:27px}
+.home-premium .featured-icons{display:flex;flex-wrap:wrap;gap:9px;list-style:none;margin:4px 0 2px;padding:0}
+.home-premium .featured-icons li{display:inline-flex;align-items:center;gap:8px;padding:8px 12px 8px 8px;border:1px solid #bae6fd;border-radius:999px;background:linear-gradient(135deg,#f0f9ff,#fff);color:#0f3b57;font-size:.88rem;font-weight:750;line-height:1}
+.home-premium .featured-icons li span{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;color:#fff;background:linear-gradient(135deg,#0f172a,#0891b2);box-shadow:0 7px 16px rgba(8,145,178,.28)}
+.home-premium .featured-icons svg{width:18px;height:18px}
+.home-premium .featured-icons li:nth-child(2) span{animation:featuredIconPulse 2.8s ease-in-out infinite}
+@keyframes featuredIconFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes featuredIconPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@media(max-width:640px){.home-premium .featured-icon-badge{width:42px;height:42px;border-radius:14px}.home-premium .featured-icon-badge svg{width:24px;height:24px}.home-premium .featured-icons{gap:7px}.home-premium .featured-icons li{font-size:.82rem;padding-right:10px}}
+@media(prefers-reduced-motion:reduce){.home-premium .featured-icon-badge,.home-premium .featured-icons li span{animation:none}}
+
