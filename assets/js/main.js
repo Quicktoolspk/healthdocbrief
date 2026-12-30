@@ -232,6 +232,10 @@
       ['How to Know If You Have Walking Pneumonia','conditions/how-to-know-if-you-have-walking-pneumonia.html','Conditions','how do you know if you have walking pneumonia symptoms of walking pneumonia walking pneumonia without fever walking pneumonia test mycoplasma pneumonia dry cough tiredness'],
       ['Walking Pneumonia vs Pneumonia Difference','conditions/walking-pneumonia-vs-pneumonia.html','Conditions','difference between pneumonia and walking pneumonia walking pneumonia vs pneumonia atypical pneumonia mycoplasma pneumonia symptoms fever severity treatment'],
       ['Can You Die From Walking Pneumonia','conditions/can-you-die-from-walking-pneumonia.html','Conditions','can you die from walking pneumonia is walking pneumonia dangerous will walking pneumonia go away walking pneumonia recovery complications red flags'],
+      ['How Long Does Influenza A Last?','conditions/how-long-does-influenza-a-last.html','Conditions','how long does influenza a last influenza a duration flu a recovery how long contagious influenza a fever cough fatigue timeline'],
+      ['Is Influenza A or B Worse?','conditions/is-influenza-a-or-b-worse.html','Conditions','is influenza a or b worse which is worse influenza a or b which influenza is worse a b or c influenza a vs b severity'],
+      ['Difference Between Influenza A and B','conditions/difference-between-influenza-a-and-b.html','Conditions','difference between influenza a and b whats the difference between influenza a and b influenza a vs b subtypes lineages hosts'],
+      ['Difference Between Influenza and a Cold','conditions/difference-between-influenza-and-a-cold.html','Conditions','difference between influenza and a cold whats the difference between influenza and a cold flu vs cold symptoms fever runny nose'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
