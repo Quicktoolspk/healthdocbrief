@@ -236,6 +236,12 @@
       ['Is Influenza A or B Worse?','conditions/is-influenza-a-or-b-worse.html','Conditions','is influenza a or b worse which is worse influenza a or b which influenza is worse a b or c influenza a vs b severity'],
       ['Difference Between Influenza A and B','conditions/difference-between-influenza-a-and-b.html','Conditions','difference between influenza a and b whats the difference between influenza a and b influenza a vs b subtypes lineages hosts'],
       ['Difference Between Influenza and a Cold','conditions/difference-between-influenza-and-a-cold.html','Conditions','difference between influenza and a cold whats the difference between influenza and a cold flu vs cold symptoms fever runny nose'],
+      ['Can Sleep Apnea Kill You?','conditions/can-sleep-apnea-kill-you.html','Conditions','can sleep apnea kill you can you die from sleep apnea sleep apnea death risk untreated sleep apnea dangers cpap'],
+      ['Is Sleep Apnea Genetic?','conditions/is-sleep-apnea-genetic.html','Conditions','is sleep apnea genetic is sleep apnea hereditary sleep apnea family history runs in families genes'],
+      ['Are Pickled Beetroots Good for You?','wellness/are-pickled-beetroots-good-for-you.html','Wellness','are pickled beetroots good for you pickled beetroot benefits salt sodium nitrates folate healthy'],
+      ['What Are the Uses of Beetroot?','wellness/what-are-the-uses-of-beetroot.html','Wellness','what are the uses of beetroot beetroot benefits beetroot juice nitrates blood pressure exercise natural colour'],
+      ['Does Sleep Apnea Cause High Blood Pressure?','conditions/does-sleep-apnea-cause-high-blood-pressure.html','Conditions','does sleep apnea cause high blood pressure sleep apnea hypertension resistant blood pressure cpap lowers blood pressure'],
+      ['Does Psyllium Husk Go Bad?','wellness/does-psyllium-husk-go-bad.html','Wellness','does psyllium husk go bad does psyllium husk expire psyllium shelf life storage spoiled signs'],
     ];
     var closeResults = function () {
       searchResults.hidden = true;
